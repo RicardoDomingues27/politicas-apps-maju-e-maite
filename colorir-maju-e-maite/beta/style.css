@@ -368,3 +368,7 @@ html, body {
 .card img { border-radius: 14% / 18%; }
 .mini img { border-radius: 12% / 16%; }
 .card img, .mini img { object-fit: contain; background: #fff; }
+/* botões da direita: mesmo tamanho dos da esquerda; se faltar espaço, rola (não encolhem) */
+.floater > * { flex: none; }
+[data-layout="b"] .floater { overflow-y: auto; -webkit-overflow-scrolling: touch; align-items: center; }
+[data-layout="b"] .floater .btn { width: var(--btn); height: var(--btn); min-width: var(--btn); min-height: var(--btn); }
