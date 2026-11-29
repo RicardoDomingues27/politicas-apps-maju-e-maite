@@ -136,7 +136,7 @@
     var chalkBtn = document.querySelector('[data-tool="chalk"]'); if (chalkBtn) chalkBtn.innerHTML = crayonIconSVG(COLORS[colorIdx]);
     $('bBucket').hidden = (mode !== 'color');
     $('bUndo').disabled = !undoStack.length; $('bRedo').disabled = !redoStack.length;
-    $('bZoom').hidden = zs <= 1.02;
+    $('bZoom').hidden = true;
     $('bSound').textContent = muted ? '🔇' : '🔊';
     var fs = fsOn(); $('bFull').innerHTML = fs ? ICON_EXIT : ICON_FULL;
   }
@@ -246,11 +246,11 @@
   function restoreSnap(c) { pctx.globalCompositeOperation = 'copy'; pctx.drawImage(c, 0, 0); pctx.globalCompositeOperation = 'source-over'; }
   function resetHistory() { undoStack.forEach(freeSnap); redoStack.forEach(freeSnap); undoStack = []; redoStack = []; }
   function snapshot() {
-    workDirty = true; undoStack.push(takeSnap()); if (undoStack.length > UNDO_MAX) freeSnap(undoStack.shift());
+    workDirty = true; devDirty = true; undoStack.push(takeSnap()); if (undoStack.length > UNDO_MAX) freeSnap(undoStack.shift());
     redoStack.forEach(freeSnap); redoStack = []; refreshUI();
   }
-  function undo() { var s = undoStack.pop(); if (!s) return; workDirty = true; redoStack.push(takeSnap()); restoreSnap(s); freeSnap(s); snd.undo(); refreshUI(); }
-  function redo() { var s = redoStack.pop(); if (!s) return; workDirty = true; undoStack.push(takeSnap()); restoreSnap(s); freeSnap(s); snd.undo(); refreshUI(); }
+  function undo() { var s = undoStack.pop(); if (!s) return; workDirty = true; devDirty = true; redoStack.push(takeSnap()); restoreSnap(s); freeSnap(s); snd.undo(); refreshUI(); }
+  function redo() { var s = redoStack.pop(); if (!s) return; workDirty = true; devDirty = true; undoStack.push(takeSnap()); restoreSnap(s); freeSnap(s); snd.undo(); refreshUI(); }
 
   /* ---------- pincéis ---------- */
   function pos(e) {
@@ -452,7 +452,7 @@
     e.preventDefault();
     ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
     try { stage.setPointerCapture(e.pointerId); } catch (x) {}
-    if (keys().length >= 2) { cancelStroke(); tap = null; blocked = true; startPinch(); return; }
+    if (keys().length >= 2) { cancelStroke(); tap = null; blocked = true; return; }   // sem zoom: dois dedos só param o traço
     if (blocked) return;
     var p = pos(e);
     if (tool === 'bucket') { tap = { x: e.clientX, y: e.clientY, px: p[0], py: p[1] }; return; }
@@ -461,7 +461,6 @@
   stage.addEventListener('pointermove', function (e) {
     var q = ptrs[e.pointerId]; if (!q) return;
     q.x = e.clientX; q.y = e.clientY;
-    if (pinch) { doPinch(); return; }
     if (!drawing || blocked) return;
     e.preventDefault();
     var evs = e.getCoalescedEvents ? e.getCoalescedEvents() : [e];
@@ -655,11 +654,12 @@
       refreshThumbs(); cb && cb();
     }, 'image/png');
   }
+  document.addEventListener('gesturestart', function (e) { e.preventDefault(); });   // iPad/iPhone: sem zoom de pinça
   document.addEventListener('visibilitychange', function () { if (document.hidden && current === 'editor') saveWork(); });
   window.addEventListener('pagehide', function () { if (current === 'editor') saveWork(); });
 
   function openEditor(m, page) {
-    mode = m; curPage = page; pageId = page ? page.id : 'livre'; resetHistory(); workDirty = false;
+    mode = m; curPage = page; pageId = page ? page.id : 'livre'; resetHistory(); workDirty = false; devDirty = false;
     show('editor');   // primeiro mostra a tela, para medir o espaço livre de verdade
     var d = dimsFor(); setDims(d[0], d[1]);
     var rec = saved[pageId], id0 = pageId;
@@ -674,6 +674,7 @@
   }
   var curWorld = null, galScroll = 0, islScroll = 0;
   function leaveEditor() {
+    if (devDirty) saveToDevice(true);
     saveWork();
     if (mode === 'color') { show('gallery'); $('grid').scrollTop = galScroll; } else show('worlds');
   }
@@ -736,14 +737,15 @@
 
   /* ---------- salvar (no celular abre "Salvar imagem" para a galeria) ---------- */
   function toast() { var t = $('toast'); t.hidden = true; void t.offsetWidth; t.hidden = false; setTimeout(function () { t.hidden = true; }, 1000); }
-  $('bSave').addEventListener('click', function () {
+  var devDirty = false;   // há desenho novo que ainda não foi para a galeria do aparelho
+  function saveToDevice(quiet) {
     var c = document.createElement('canvas'); c.width = W; c.height = H;
     var x = c.getContext('2d');
     x.fillStyle = '#fff'; x.fillRect(0, 0, W, H); x.drawImage(paint, 0, 0); x.drawImage(lines, 0, 0);
-    snd.save();
+    devDirty = false;
     if (NATIVE) {   // app Android: salva direto na galeria
       var ok = false; try { ok = window.AndroidApp.saveImage(c.toDataURL('image/png'), 'meu-desenho-' + Date.now() + '.png'); } catch (e) {}
-      if (ok) toast(); return;
+      if (ok && !quiet) toast(); return;
     }
     c.toBlob(function (blob) {
       if (!blob) return;
@@ -751,9 +753,10 @@
       a.href = URL.createObjectURL(blob); a.download = 'meu-desenho.png';
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
-      toast();
+      if (!quiet) toast();
     }, 'image/png');
-  });
+  }
+  $('bSave').addEventListener('click', function () { snd.save(); saveToDevice(false); });
 
   /* ---------- área dos pais: conta e pagamento (versão paga) ---------- */
   var gate = $('gate'), gAns = '', gRes = 0;
