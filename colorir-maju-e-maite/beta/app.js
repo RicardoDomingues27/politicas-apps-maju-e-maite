@@ -450,6 +450,7 @@
   }
   stage.addEventListener('pointerdown', function (e) {
     e.preventDefault();
+    if (e.clientY > window.innerHeight - 12 || e.clientY < 6) return;   // borda do aparelho: gestos do sistema (voltar ao início)
     ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
     try { stage.setPointerCapture(e.pointerId); } catch (x) {}
     if (keys().length >= 2) { cancelStroke(); tap = null; blocked = true; return; }   // sem zoom: dois dedos só param o traço

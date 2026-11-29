@@ -372,3 +372,6 @@ html, body {
 .floater > * { flex: none; }
 [data-layout="b"] .floater { overflow-y: auto; -webkit-overflow-scrolling: touch; align-items: center; }
 [data-layout="b"] .floater .btn { width: var(--btn); height: var(--btn); min-width: var(--btn); min-height: var(--btn); }
+/* iPhone/iPad: o gesto "deslizar de baixo para cima" volta ao início e o app não consegue bloquear.
+   Por isso o desenho não encosta na borda de baixo: sobra uma faixa livre para o dedo da criança. */
+#area { margin-bottom: calc(env(safe-area-inset-bottom, 0px) + 18px); }
