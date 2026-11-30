@@ -35,10 +35,22 @@
     tap: function () { tone(600, 0, .08, 'triangle', .2); },
     place: function () { tone(480, 0, .1, 'square', .1); },
     win: function () { [523, 659, 784, 1047, 784, 1047].forEach(function (f, i) { tone(f, i * .13, .25, 'triangle', .28); }); },
-    draw: function () { tone(392, 0, .2, 'triangle'); tone(330, .2, .3, 'triangle'); }
+    draw: function () { tone(392, 0, .2, 'triangle'); tone(330, .2, .3, 'triangle'); },
+    buzz: function () { tone(180, 0, .22, 'sawtooth', .22); tone(130, .2, .32, 'sawtooth', .22); },
+    cheer: function () { [784, 988, 1175, 1568].forEach(function (f, i) { tone(f, i * .07, .22, 'triangle', .25); }); }
   };
+  /* música de fundo (arquivo próprio, em laço); começa no primeiro toque */
+  var music = null, musicStarted = false;
+  function musicOn() {
+    if (!soundOn) return;
+    try { music = music || new Audio('audio/musica.mp3'); music.loop = true; music.volume = 0.3; var p = music.play(); if (p && p.catch) p.catch(function () {}); musicStarted = true; } catch (e) {}
+  }
+  function musicOff() { try { if (music) music.pause(); } catch (e) {} }
+  document.addEventListener('pointerdown', function () { if (!musicStarted) musicOn(); }, { once: false });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) musicOff(); else if (musicStarted) musicOn(); });
+  window.__androidPause = musicOff;
   function paintSound() { $('bSnd').classList.toggle('off', !soundOn); }
-  $('bSnd').addEventListener('click', function () { soundOn = !soundOn; lsSet('som', soundOn ? '1' : '0'); paintSound(); snd.tap(); });
+  $('bSnd').addEventListener('click', function () { soundOn = !soundOn; lsSet('som', soundOn ? '1' : '0'); paintSound(); if (soundOn) { musicOn(); snd.tap(); } else musicOff(); });
   paintSound();
 
   /* ---------- navegação ---------- */
@@ -61,7 +73,7 @@
 
   /* ---------- menu ---------- */
   var openFor = 'mem';
-  $('goMem').addEventListener('click', function () { snd.tap(); openFor = 'mem'; $('themesHead').textContent = 'Escolha o tema'; renderThemes(); go('themes'); });
+  $('goMem').addEventListener('click', function () { snd.tap(); openFor = 'mem'; renderThemes(); go('themes'); });
   $('goVelha').addEventListener('click', function () { snd.tap(); go('vmode'); });
   $('goSombra').addEventListener('click', function () { snd.tap(); if (!premium) { openGate(); return; } startQuiz('sombra'); go('quiz'); });
   $('goContar').addEventListener('click', function () { snd.tap(); if (!premium) { openGate(); return; } startQuiz('contar'); go('quiz'); });
@@ -76,11 +88,11 @@
     THEMES.forEach(function (t) {
       var b = document.createElement('button');
       b.className = 'island' + (isOpen(t) ? '' : ' locked');
-      b.innerHTML = '<img class="art" src="img/ilhas/' + t.id + '.webp" alt=""><span class="nm">' + t.nome + '</span>' + (isOpen(t) ? '' : lockHTML());
+      b.innerHTML = '<img class="art" src="img/ilhas/' + t.id + '.webp" alt="">' + (isOpen(t) ? '' : lockHTML());
       b.addEventListener('click', function () {
         snd.tap();
         if (!isOpen(t)) { openGate(); return; }
-        theme = t; $('levelHead').textContent = t.nome; go('levels');
+        theme = t; $('levelIsland').src = 'img/ilhas/' + t.id + '.webp'; go('levels');
       });
       g.appendChild(b);
     });
@@ -126,7 +138,7 @@
       setTimeout(function () { a.classList.add('done'); c.classList.add('done'); snd.ok(); }, 380);
       found++; if (found === pairsN) setTimeout(function () {
         var st = moves <= pairsN + 2 ? 3 : moves <= pairsN * 2 ? 2 : 1;
-        showWin('Parabéns!', '⭐'.repeat(st) + '☆'.repeat(3 - st), function () { startMemory(); });
+        showWin('', '⭐'.repeat(st) + '☆'.repeat(3 - st), function () { startMemory(); }, 'trofeu');
       }, 1100);
     } else {
       lock = true;
@@ -137,8 +149,8 @@
 
   /* ---------- vitória ---------- */
   var again = null;
-  function showWin(title, stars, onAgain) {
-    $('winT').textContent = title; $('winS').textContent = stars; again = onAgain;
+  function showWin(title, stars, onAgain, imgName) {
+    $('winImg').src = 'img/ui2/' + (imgName || 'trofeu') + '.webp'; $('winS').textContent = stars; again = onAgain;
     var conf = $('confetti'); conf.innerHTML = ''; var em = ['⭐', '💖', '🎈', '✨', '🌈'];
     for (var i = 0; i < 26; i++) {
       var e = document.createElement('i'); e.textContent = em[i % em.length];
@@ -171,7 +183,7 @@
     SETS.forEach(function (s) {
       var open = s.free || premium, b = document.createElement('button');
       b.className = 'setc' + (open ? '' : ' locked');
-      b.innerHTML = '<div class="pair"><span>' + s.a + '</span><span>' + s.b + '</span></div><span>' + s.nome + '</span>' + (open ? '' : lockHTML());
+      b.innerHTML = '<div class="pair"><span>' + s.a + '</span><span>' + s.b + '</span></div>' + (open ? '' : lockHTML());
       b.addEventListener('click', function () {
         snd.tap(); if (!open) { openGate(); return; }
         set = s; scores = [0, 0]; go('velha'); newVelha();
@@ -181,7 +193,7 @@
   }
   function paintTurn() {
     $('sc1').innerHTML = set.a; $('sc2').innerHTML = set.b;
-    $('turn').innerHTML = over ? '' : '<span class="pc">' + piece(turn) + '</span> <span>é a vez</span>';
+    $('turn').innerHTML = over ? '' : '<span class="pc">' + piece(turn) + '</span>';
     $('turn').style.visibility = over ? 'hidden' : 'visible';
     $('n1').textContent = scores[0]; $('n2').textContent = scores[1];
   }
@@ -206,9 +218,9 @@
     var w = winnerOf(vb);
     if (w) {
       over = true; scores[w.p - 1]++; w.l.forEach(function (k) { $('vboard').children[k].classList.add('w'); }); paintTurn();
-      setTimeout(function () { showWin(mode !== '2p' && w.p === 2 ? 'Quase! Tente de novo' : 'Ganhou!', '🏆', newVelha); }, 900); return;
+      setTimeout(function () { showWin('', '', newVelha, mode !== '2p' && w.p === 2 ? 'triste' : 'trofeu'); }, 900); return;
     }
-    if (vb.every(function (x) { return x; })) { over = true; paintTurn(); snd.draw(); setTimeout(function () { showWin('Empate!', '🤝', newVelha); }, 700); return; }
+    if (vb.every(function (x) { return x; })) { over = true; paintTurn(); snd.draw(); setTimeout(function () { showWin('', '🤝', newVelha, 'estrela'); }, 700); return; }
     turn = turn === 1 ? 2 : 1; paintTurn();
   }
   function empties(b) { var r = []; b.forEach(function (x, i) { if (!x) r.push(i); }); return r; }
@@ -237,20 +249,18 @@
   function startQuiz(kind) { qKind = kind; qRound = 0; qMiss = 0; nextQ(); }
   function nextQ() {
     qLock = false; qRound++;
-    $('qProg').textContent = qRound + ' / ' + QN;
+    var dots = ''; for (var d = 1; d <= QN; d++) dots += '<i' + (d < qRound ? ' class="on"' : '') + '></i>'; $('qProg').innerHTML = dots; $('qSad').hidden = true;
     var stage = $('qStage'), opts = $('qOpts'); stage.innerHTML = ''; opts.innerHTML = '';
     var p = shuffle(pool()), target = p[0];
     if (qKind === 'sombra') {
-      $('qAsk').textContent = 'Qual é a sombra?';
       stage.className = 'q-stage sil'; stage.innerHTML = '<img src="' + target.src + '" alt="">';
       shuffle(p.slice(0, 3)).forEach(function (o) {
-        var b = document.createElement('button'); b.className = 'q-opt'; b.innerHTML = '<img src="' + o.src + '" alt="">';
+        var b = document.createElement('button'); b.className = 'q-opt'; b.innerHTML = '<img class="o" src="' + o.src + '" alt="">';
         b.addEventListener('click', function () { answer(b, o === target, function () { stage.classList.add('show'); }); });
         opts.appendChild(b);
       });
     } else {
       var n = 1 + Math.floor(Math.random() * 5);
-      $('qAsk').textContent = 'Quantos são?';
       stage.className = 'q-stage count';
       for (var i = 0; i < n; i++) stage.innerHTML += '<img src="' + target.src + '" alt="">';
       var nums = [n]; while (nums.length < 3) { var x = 1 + Math.floor(Math.random() * 5); if (nums.indexOf(x) < 0) nums.push(x); }
@@ -263,10 +273,19 @@
   }
   function answer(btn, ok, reveal) {
     if (qLock) return; snd.tap();
-    if (!ok) { qMiss++; btn.classList.add('no'); snd.no(); setTimeout(function () { btn.classList.remove('no'); }, 450); return; }
-    qLock = true; btn.classList.add('yes'); snd.ok(); if (reveal) reveal();
+    if (btn.classList.contains('dim')) return;
+    if (!ok) {
+      qMiss++; btn.classList.add('no'); btn.insertAdjacentHTML('beforeend', '<img class="mark" src="img/ui2/errado.webp" alt="">');
+      var fl = $('flash'); fl.hidden = true; void fl.offsetWidth; fl.hidden = false; setTimeout(function () { fl.hidden = true; }, 650);
+      $('qStage').classList.remove('shake'); void $('qStage').offsetWidth; $('qStage').classList.add('shake');
+      var sad = $('qSad'); sad.hidden = false; setTimeout(function () { sad.hidden = true; }, 1100);
+      snd.buzz(); try { if (navigator.vibrate) navigator.vibrate([90, 50, 90]); } catch (e) {}
+      setTimeout(function () { btn.classList.remove('no'); btn.classList.add('dim'); }, 650);
+      return;
+    }
+    qLock = true; btn.classList.add('yes'); btn.insertAdjacentHTML('beforeend', '<img class="mark" src="img/ui2/certo.webp" alt="">'); snd.ok(); snd.cheer(); if (reveal) reveal();
     setTimeout(function () {
-      if (qRound >= QN) { var st = qMiss <= 1 ? 3 : qMiss <= 4 ? 2 : 1; showWin('Muito bem!', '⭐'.repeat(st) + '☆'.repeat(3 - st), function () { startQuiz(qKind); }); }
+      if (qRound >= QN) { var st = qMiss <= 1 ? 3 : qMiss <= 4 ? 2 : 1; showWin('', '⭐'.repeat(st) + '☆'.repeat(3 - st), function () { startQuiz(qKind); }, 'estrela'); }
       else nextQ();
     }, 1000);
   }
@@ -292,7 +311,7 @@
           if (parseInt(gateAns, 10) === gateA) {
             if (premium) { closeGate(); return; }
             $('gate1').hidden = true; $('gate2').hidden = false;
-            var p = native ? window.AndroidApp.price() : ''; $('gatePrice').textContent = p || 'R$ 14,90'; return;
+            var p = native ? window.AndroidApp.price() : ''; $('gatePrice').textContent = p || 'R$ 29,90'; return;
           }
           gateAns = ''; snd.no();
         } else if (gateAns.length < 2) gateAns += t;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#8fc7ff">
 <title>Jogo da Memória Infantil</title>
@@ -24,10 +24,10 @@
 <main id="menu" class="screen" hidden>
   <img class="gamelogo top" src="img/ui/logo.webp" alt="Jogo da Memória Infantil">
   <div class="menu-grid">
-    <button class="mbtn" id="goMem" aria-label="Jogo da memória"><img src="img/ui/btn-memoria.webp" alt=""><b>Memória</b></button>
-    <button class="mbtn" id="goVelha" aria-label="Jogo da velha"><img src="img/ui/btn-velha.webp" alt=""><b>Jogo da Velha</b></button>
-    <button class="mbtn" id="goSombra" aria-label="Qual é a sombra"><img src="img/ui/btn-sombra.webp" alt=""><b>Sombras</b></button>
-    <button class="mbtn" id="goContar" aria-label="Quantos são"><img src="img/ui/btn-contar.webp" alt=""><b>Quantos?</b></button>
+    <button class="mbtn" id="goMem" aria-label="Jogo da memória"><img src="img/ui2/menu-memoria.webp" alt=""></button>
+    <button class="mbtn" id="goVelha" aria-label="Jogo da velha"><img src="img/ui2/menu-velha.webp" alt=""></button>
+    <button class="mbtn" id="goSombra" aria-label="Qual é a sombra"><img src="img/ui2/menu-sombra.webp" alt=""></button>
+    <button class="mbtn" id="goContar" aria-label="Quantos são"><img src="img/ui2/menu-contar.webp" alt=""></button>
   </div>
   <button class="ibtn tl" id="bSnd" aria-label="Som"><img src="img/ui/som.webp" alt=""><i class="x" id="sndX"></i></button>
   <button class="ibtn tr" id="goGate" aria-label="Área dos pais"><img src="img/ui/cadeado.webp" alt=""></button>
@@ -35,65 +35,67 @@
 
 <main id="themes" class="screen" hidden>
   <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
-  <h2 class="head" id="themesHead">Escolha o tema</h2>
   <div id="themeGrid" class="island-grid"></div>
 </main>
 
 <main id="levels" class="screen" hidden>
   <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
-  <h2 class="head" id="levelHead">Quantas cartas?</h2>
+  <img id="levelIsland" class="level-island" src="" alt="">
   <div class="levels">
-    <button class="lvl l1" data-pairs="4"><b>3 anos</b><span>8 cartas</span><i class="dots"><u></u></i></button>
-    <button class="lvl l2" data-pairs="6"><b>4 anos</b><span>12 cartas</span><i class="dots"><u></u><u></u></i></button>
-    <button class="lvl l3" data-pairs="8"><b>5 anos ou mais</b><span>16 cartas</span><i class="dots"><u></u><u></u><u></u></i></button>
+    <button class="lvl" data-pairs="4" aria-label="8 cartas"><img src="img/ui2/nivel-1.webp" alt=""></button>
+    <button class="lvl" data-pairs="6" aria-label="12 cartas"><img src="img/ui2/nivel-2.webp" alt=""></button>
+    <button class="lvl" data-pairs="8" aria-label="16 cartas"><img src="img/ui2/nivel-3.webp" alt=""></button>
   </div>
 </main>
 
 <main id="game" class="screen" hidden>
   <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
-  <div class="hud"><span id="hudMoves">0</span> <small>jogadas</small></div>
+  <div class="hud"><span id="hudMoves">0</span></div>
   <button class="ibtn tr" id="bRestart" aria-label="Embaralhar de novo"><img src="img/ui/refazer.webp" alt=""></button>
   <div id="board" class="board"></div>
 </main>
 
 <main id="vmode" class="screen" hidden>
   <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
-  <h2 class="head">Jogo da Velha</h2>
   <div class="levels">
-    <button class="lvl l1" data-mode="2p"><b>2 jogadores</b><span>no mesmo aparelho</span></button>
-    <button class="lvl l2" data-mode="easy"><b>Contra o aparelho</b><span>fácil</span></button>
-    <button class="lvl l3" data-mode="hard"><b>Contra o aparelho</b><span>difícil</span></button>
+    <button class="lvl" data-mode="2p" aria-label="2 jogadores"><img src="img/ui2/modo-2p.webp" alt=""></button>
+    <button class="lvl" data-mode="easy" aria-label="Contra o aparelho, fácil"><img src="img/ui2/modo-facil.webp" alt=""></button>
+    <button class="lvl" data-mode="hard" aria-label="Contra o aparelho, difícil"><img src="img/ui2/modo-dificil.webp" alt=""></button>
   </div>
 </main>
 
 <main id="vsets" class="screen" hidden>
   <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
-  <h2 class="head">Escolha as peças</h2>
   <div id="setGrid" class="set-grid"></div>
 </main>
 
 <main id="velha" class="screen" hidden>
   <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
-  <div class="turn" id="turn"></div>
-  <div id="vboard" class="vboard"></div>
-  <div class="score"><span class="pc" id="sc1"></span><b id="n1">0</b><i>x</i><b id="n2">0</b><span class="pc" id="sc2"></span></div>
+  <div class="vwrap">
+    <div class="vturn" id="turn"></div>
+    <div id="vboard" class="vboard"></div>
+    <div class="vscore"><span class="pc" id="sc1"></span><b id="n1">0</b><span class="pc" id="sc2"></span><b id="n2">0</b></div>
+  </div>
 </main>
 
 <main id="quiz" class="screen" hidden>
   <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
-  <div class="hud" id="qProg"></div>
-  <div class="q-ask" id="qAsk"></div>
+  <div class="q-dots" id="qProg"></div>
+  <img class="q-ask" id="qAsk" src="img/ui2/pergunta.webp" alt="">
   <div class="q-stage" id="qStage"></div>
   <div class="q-opts" id="qOpts"></div>
+  <img class="q-sad" id="qSad" src="img/ui2/triste.webp" alt="" hidden>
 </main>
+
+<div id="flash" class="flash" hidden></div>
 
 <div id="win" class="overlay" hidden>
   <div class="win-card">
-    <div class="win-t" id="winT">Parabéns!</div>
+    <img class="win-img" id="winImg" src="img/ui2/trofeu.webp" alt="">
     <div class="win-stars" id="winS"></div>
     <div class="win-b">
-      <button class="pill ok" id="winAgain">Jogar de novo</button>
-      <button class="pill" id="winHome">Início</button>
+      <button class="rbtn ok" id="winAgain" aria-label="Jogar de novo"><img src="img/ui/refazer.webp" alt=""></button>
+      <button class="rbtn" id="winHome" aria-label="Início"><img src="img/ui/voltar.webp" alt=""></button>
     </div>
   </div>
   <div class="confetti" id="confetti" aria-hidden="true"></div>
@@ -123,7 +125,7 @@
         </ul>
       </div>
       <div class="gate-right">
-        <div class="gate-price" id="gatePrice">R$ 14,90</div>
+        <div class="gate-price" id="gatePrice">R$ 29,90</div>
         <button class="buy" id="buyBtn">Pagar com a Google Play</button>
         <button class="restore" id="restoreBtn">Já comprei antes</button>
         <div class="gate-msg" id="gateMsg"></div>
