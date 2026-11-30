@@ -1,0 +1,398 @@
+[
+ {
+  "id": "GEN",
+  "nome": "創世記",
+  "abrev": "創世記",
+  "capitulos": 50
+ },
+ {
+  "id": "EXO",
+  "nome": "出エジプト記",
+  "abrev": "出エジプ",
+  "capitulos": 40
+ },
+ {
+  "id": "LEV",
+  "nome": "レビ記",
+  "abrev": "レビ記",
+  "capitulos": 27
+ },
+ {
+  "id": "NUM",
+  "nome": "民数記",
+  "abrev": "民数記",
+  "capitulos": 36
+ },
+ {
+  "id": "DEU",
+  "nome": "申命記",
+  "abrev": "申命記",
+  "capitulos": 34
+ },
+ {
+  "id": "JOS",
+  "nome": "ヨシュア記",
+  "abrev": "ヨシュア",
+  "capitulos": 24
+ },
+ {
+  "id": "JDG",
+  "nome": "士師記",
+  "abrev": "士師記",
+  "capitulos": 21
+ },
+ {
+  "id": "RUT",
+  "nome": "ルツ記",
+  "abrev": "ルツ記",
+  "capitulos": 4
+ },
+ {
+  "id": "1SA",
+  "nome": "サムエル記上",
+  "abrev": "サムエル",
+  "capitulos": 31
+ },
+ {
+  "id": "2SA",
+  "nome": "サムエル記下",
+  "abrev": "サムエル",
+  "capitulos": 24
+ },
+ {
+  "id": "1KI",
+  "nome": "列王紀上",
+  "abrev": "列王紀上",
+  "capitulos": 22
+ },
+ {
+  "id": "2KI",
+  "nome": "列王紀下",
+  "abrev": "列王紀下",
+  "capitulos": 25
+ },
+ {
+  "id": "1CH",
+  "nome": "歴代志上",
+  "abrev": "歴代志上",
+  "capitulos": 29
+ },
+ {
+  "id": "2CH",
+  "nome": "歴代志下",
+  "abrev": "歴代志下",
+  "capitulos": 36
+ },
+ {
+  "id": "EZR",
+  "nome": "エズラ記",
+  "abrev": "エズラ記",
+  "capitulos": 10
+ },
+ {
+  "id": "NEH",
+  "nome": "ネヘミヤ記",
+  "abrev": "ネヘミヤ",
+  "capitulos": 13
+ },
+ {
+  "id": "EST",
+  "nome": "エステル記",
+  "abrev": "エステル",
+  "capitulos": 10
+ },
+ {
+  "id": "JOB",
+  "nome": "ヨブ記",
+  "abrev": "ヨブ記",
+  "capitulos": 42
+ },
+ {
+  "id": "PSA",
+  "nome": "詩篇",
+  "abrev": "詩篇",
+  "capitulos": 150
+ },
+ {
+  "id": "PRO",
+  "nome": "箴言",
+  "abrev": "箴言",
+  "capitulos": 31
+ },
+ {
+  "id": "ECC",
+  "nome": "伝道の書",
+  "abrev": "伝道の書",
+  "capitulos": 12
+ },
+ {
+  "id": "SNG",
+  "nome": "雅歌",
+  "abrev": "雅歌",
+  "capitulos": 8
+ },
+ {
+  "id": "ISA",
+  "nome": "イザヤ書",
+  "abrev": "イザヤ書",
+  "capitulos": 66
+ },
+ {
+  "id": "JER",
+  "nome": "エレミヤ書",
+  "abrev": "エレミヤ",
+  "capitulos": 52
+ },
+ {
+  "id": "LAM",
+  "nome": "哀歌",
+  "abrev": "哀歌",
+  "capitulos": 5
+ },
+ {
+  "id": "EZK",
+  "nome": "エゼキエル書",
+  "abrev": "エゼキエ",
+  "capitulos": 48
+ },
+ {
+  "id": "DAN",
+  "nome": "ダニエル書",
+  "abrev": "ダニエル",
+  "capitulos": 12
+ },
+ {
+  "id": "HOS",
+  "nome": "ホセア書",
+  "abrev": "ホセア書",
+  "capitulos": 14
+ },
+ {
+  "id": "JOL",
+  "nome": "ヨエル書",
+  "abrev": "ヨエル書",
+  "capitulos": 3
+ },
+ {
+  "id": "AMO",
+  "nome": "アモス書",
+  "abrev": "アモス書",
+  "capitulos": 9
+ },
+ {
+  "id": "OBA",
+  "nome": "オバデヤ書",
+  "abrev": "オバデヤ",
+  "capitulos": 1
+ },
+ {
+  "id": "JON",
+  "nome": "ヨナ書",
+  "abrev": "ヨナ書",
+  "capitulos": 4
+ },
+ {
+  "id": "MIC",
+  "nome": "ミカ書",
+  "abrev": "ミカ書",
+  "capitulos": 7
+ },
+ {
+  "id": "NAM",
+  "nome": "ナホム書",
+  "abrev": "ナホム書",
+  "capitulos": 3
+ },
+ {
+  "id": "HAB",
+  "nome": "ハバクク書",
+  "abrev": "ハバクク",
+  "capitulos": 3
+ },
+ {
+  "id": "ZEP",
+  "nome": "ゼパニヤ書",
+  "abrev": "ゼパニヤ",
+  "capitulos": 3
+ },
+ {
+  "id": "HAG",
+  "nome": "ハガイ書",
+  "abrev": "ハガイ書",
+  "capitulos": 2
+ },
+ {
+  "id": "ZEC",
+  "nome": "ゼカリヤ書",
+  "abrev": "ゼカリヤ",
+  "capitulos": 14
+ },
+ {
+  "id": "MAL",
+  "nome": "マラキ書",
+  "abrev": "マラキ書",
+  "capitulos": 4
+ },
+ {
+  "id": "MAT",
+  "nome": "マタイによる福音書",
+  "abrev": "マタイに",
+  "capitulos": 28
+ },
+ {
+  "id": "MRK",
+  "nome": "マルコによる福音書",
+  "abrev": "マルコに",
+  "capitulos": 16
+ },
+ {
+  "id": "LUK",
+  "nome": "ルカによる福音書",
+  "abrev": "ルカによ",
+  "capitulos": 24
+ },
+ {
+  "id": "JHN",
+  "nome": "ヨハネによる福音書",
+  "abrev": "ヨハネに",
+  "capitulos": 21
+ },
+ {
+  "id": "ACT",
+  "nome": "使徒行伝",
+  "abrev": "使徒行伝",
+  "capitulos": 28
+ },
+ {
+  "id": "ROM",
+  "nome": "ローマ人への手紙",
+  "abrev": "ローマ人",
+  "capitulos": 16
+ },
+ {
+  "id": "1CO",
+  "nome": "コリント人への第一の手紙",
+  "abrev": "コリント",
+  "capitulos": 16
+ },
+ {
+  "id": "2CO",
+  "nome": "コリント人への第二の手紙",
+  "abrev": "コリント",
+  "capitulos": 13
+ },
+ {
+  "id": "GAL",
+  "nome": "ガラテヤ人への手紙",
+  "abrev": "ガラテヤ",
+  "capitulos": 6
+ },
+ {
+  "id": "EPH",
+  "nome": "エペソ人への手紙",
+  "abrev": "エペソ人",
+  "capitulos": 6
+ },
+ {
+  "id": "PHP",
+  "nome": "ピリピ人への手紙",
+  "abrev": "ピリピ人",
+  "capitulos": 4
+ },
+ {
+  "id": "COL",
+  "nome": "コロサイ人への手紙",
+  "abrev": "コロサイ",
+  "capitulos": 4
+ },
+ {
+  "id": "1TH",
+  "nome": "テサロニケ人への第一の手紙",
+  "abrev": "テサロニ",
+  "capitulos": 5
+ },
+ {
+  "id": "2TH",
+  "nome": "テサロニケ人への第二の手紙",
+  "abrev": "テサロニ",
+  "capitulos": 3
+ },
+ {
+  "id": "1TI",
+  "nome": "テモテへの第一の手紙",
+  "abrev": "テモテへ",
+  "capitulos": 6
+ },
+ {
+  "id": "2TI",
+  "nome": "テモテへの第二の手紙",
+  "abrev": "テモテへ",
+  "capitulos": 4
+ },
+ {
+  "id": "TIT",
+  "nome": "テトスへの手紙",
+  "abrev": "テトスへ",
+  "capitulos": 3
+ },
+ {
+  "id": "PHM",
+  "nome": "ピレモンへの手紙",
+  "abrev": "ピレモン",
+  "capitulos": 1
+ },
+ {
+  "id": "HEB",
+  "nome": "ヘブル人への手紙",
+  "abrev": "ヘブル人",
+  "capitulos": 13
+ },
+ {
+  "id": "JAS",
+  "nome": "ヤコブの手紙",
+  "abrev": "ヤコブの",
+  "capitulos": 5
+ },
+ {
+  "id": "1PE",
+  "nome": "ペテロの第一の手紙",
+  "abrev": "ペテロの",
+  "capitulos": 5
+ },
+ {
+  "id": "2PE",
+  "nome": "ペテロの第二の手紙",
+  "abrev": "ペテロの",
+  "capitulos": 3
+ },
+ {
+  "id": "1JN",
+  "nome": "ヨハネの第一の手紙",
+  "abrev": "ヨハネの",
+  "capitulos": 5
+ },
+ {
+  "id": "2JN",
+  "nome": "ヨハネの第二の手紙",
+  "abrev": "ヨハネの",
+  "capitulos": 1
+ },
+ {
+  "id": "3JN",
+  "nome": "ヨハネの第三の手紙",
+  "abrev": "ヨハネの",
+  "capitulos": 1
+ },
+ {
+  "id": "JUD",
+  "nome": "ユダの手紙",
+  "abrev": "ユダの手",
+  "capitulos": 1
+ },
+ {
+  "id": "REV",
+  "nome": "ヨハネの黙示録",
+  "abrev": "ヨハネの",
+  "capitulos": 22
+ }
+]

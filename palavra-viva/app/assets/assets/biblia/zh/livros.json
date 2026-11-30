@@ -1,0 +1,398 @@
+[
+ {
+  "id": "GEN",
+  "nome": "创世记",
+  "abrev": "创世记",
+  "capitulos": 50
+ },
+ {
+  "id": "EXO",
+  "nome": "出埃及记",
+  "abrev": "出埃及记",
+  "capitulos": 40
+ },
+ {
+  "id": "LEV",
+  "nome": "利未记",
+  "abrev": "利未记",
+  "capitulos": 27
+ },
+ {
+  "id": "NUM",
+  "nome": "民数记",
+  "abrev": "民数记",
+  "capitulos": 36
+ },
+ {
+  "id": "DEU",
+  "nome": "申命记",
+  "abrev": "申命记",
+  "capitulos": 34
+ },
+ {
+  "id": "JOS",
+  "nome": "约书亚记",
+  "abrev": "约书亚记",
+  "capitulos": 24
+ },
+ {
+  "id": "JDG",
+  "nome": "士师记",
+  "abrev": "士师记",
+  "capitulos": 21
+ },
+ {
+  "id": "RUT",
+  "nome": "路得记",
+  "abrev": "路得记",
+  "capitulos": 4
+ },
+ {
+  "id": "1SA",
+  "nome": "撒母耳记上",
+  "abrev": "撒母耳记",
+  "capitulos": 31
+ },
+ {
+  "id": "2SA",
+  "nome": "撒母耳记下",
+  "abrev": "撒母耳记",
+  "capitulos": 24
+ },
+ {
+  "id": "1KI",
+  "nome": "列王纪上",
+  "abrev": "列王纪上",
+  "capitulos": 22
+ },
+ {
+  "id": "2KI",
+  "nome": "列王纪下",
+  "abrev": "列王纪下",
+  "capitulos": 25
+ },
+ {
+  "id": "1CH",
+  "nome": "历代志上",
+  "abrev": "历代志上",
+  "capitulos": 29
+ },
+ {
+  "id": "2CH",
+  "nome": "历代志下",
+  "abrev": "历代志下",
+  "capitulos": 36
+ },
+ {
+  "id": "EZR",
+  "nome": "以斯拉记",
+  "abrev": "以斯拉记",
+  "capitulos": 10
+ },
+ {
+  "id": "NEH",
+  "nome": "尼希米记",
+  "abrev": "尼希米记",
+  "capitulos": 13
+ },
+ {
+  "id": "EST",
+  "nome": "以斯帖记",
+  "abrev": "以斯帖记",
+  "capitulos": 10
+ },
+ {
+  "id": "JOB",
+  "nome": "约伯记",
+  "abrev": "约伯记",
+  "capitulos": 42
+ },
+ {
+  "id": "PSA",
+  "nome": "诗篇",
+  "abrev": "诗篇",
+  "capitulos": 150
+ },
+ {
+  "id": "PRO",
+  "nome": "箴言",
+  "abrev": "箴言",
+  "capitulos": 31
+ },
+ {
+  "id": "ECC",
+  "nome": "传道书",
+  "abrev": "传道书",
+  "capitulos": 12
+ },
+ {
+  "id": "SNG",
+  "nome": "雅歌",
+  "abrev": "雅歌",
+  "capitulos": 8
+ },
+ {
+  "id": "ISA",
+  "nome": "以赛亚书",
+  "abrev": "以赛亚书",
+  "capitulos": 66
+ },
+ {
+  "id": "JER",
+  "nome": "耶利米书",
+  "abrev": "耶利米书",
+  "capitulos": 52
+ },
+ {
+  "id": "LAM",
+  "nome": "耶利米哀歌",
+  "abrev": "耶利米哀",
+  "capitulos": 5
+ },
+ {
+  "id": "EZK",
+  "nome": "以西结书",
+  "abrev": "以西结书",
+  "capitulos": 48
+ },
+ {
+  "id": "DAN",
+  "nome": "但以理书",
+  "abrev": "但以理书",
+  "capitulos": 12
+ },
+ {
+  "id": "HOS",
+  "nome": "何西阿书",
+  "abrev": "何西阿书",
+  "capitulos": 14
+ },
+ {
+  "id": "JOL",
+  "nome": "约珥书",
+  "abrev": "约珥书",
+  "capitulos": 3
+ },
+ {
+  "id": "AMO",
+  "nome": "阿摩司书",
+  "abrev": "阿摩司书",
+  "capitulos": 9
+ },
+ {
+  "id": "OBA",
+  "nome": "俄巴底亚书",
+  "abrev": "俄巴底亚",
+  "capitulos": 1
+ },
+ {
+  "id": "JON",
+  "nome": "约拿书",
+  "abrev": "约拿书",
+  "capitulos": 4
+ },
+ {
+  "id": "MIC",
+  "nome": "弥迦书",
+  "abrev": "弥迦书",
+  "capitulos": 7
+ },
+ {
+  "id": "NAM",
+  "nome": "那鸿书",
+  "abrev": "那鸿书",
+  "capitulos": 3
+ },
+ {
+  "id": "HAB",
+  "nome": "哈巴谷书",
+  "abrev": "哈巴谷书",
+  "capitulos": 3
+ },
+ {
+  "id": "ZEP",
+  "nome": "西番雅书",
+  "abrev": "西番雅书",
+  "capitulos": 3
+ },
+ {
+  "id": "HAG",
+  "nome": "哈该书",
+  "abrev": "哈该书",
+  "capitulos": 2
+ },
+ {
+  "id": "ZEC",
+  "nome": "撒迦利亚书",
+  "abrev": "撒迦利亚",
+  "capitulos": 14
+ },
+ {
+  "id": "MAL",
+  "nome": "玛拉基书",
+  "abrev": "玛拉基书",
+  "capitulos": 4
+ },
+ {
+  "id": "MAT",
+  "nome": "马太福音",
+  "abrev": "马太福音",
+  "capitulos": 28
+ },
+ {
+  "id": "MRK",
+  "nome": "马可福音",
+  "abrev": "马可福音",
+  "capitulos": 16
+ },
+ {
+  "id": "LUK",
+  "nome": "路加福音",
+  "abrev": "路加福音",
+  "capitulos": 24
+ },
+ {
+  "id": "JHN",
+  "nome": "约翰福音",
+  "abrev": "约翰福音",
+  "capitulos": 21
+ },
+ {
+  "id": "ACT",
+  "nome": "使徒行传",
+  "abrev": "使徒行传",
+  "capitulos": 28
+ },
+ {
+  "id": "ROM",
+  "nome": "罗马书",
+  "abrev": "罗马书",
+  "capitulos": 16
+ },
+ {
+  "id": "1CO",
+  "nome": "哥林多前书",
+  "abrev": "哥林多前",
+  "capitulos": 16
+ },
+ {
+  "id": "2CO",
+  "nome": "哥林多后书",
+  "abrev": "哥林多后",
+  "capitulos": 13
+ },
+ {
+  "id": "GAL",
+  "nome": "加拉太书",
+  "abrev": "加拉太书",
+  "capitulos": 6
+ },
+ {
+  "id": "EPH",
+  "nome": "以弗所书",
+  "abrev": "以弗所书",
+  "capitulos": 6
+ },
+ {
+  "id": "PHP",
+  "nome": "腓立比书",
+  "abrev": "腓立比书",
+  "capitulos": 4
+ },
+ {
+  "id": "COL",
+  "nome": "歌罗西书",
+  "abrev": "歌罗西书",
+  "capitulos": 4
+ },
+ {
+  "id": "1TH",
+  "nome": "帖撒罗尼迦前书",
+  "abrev": "帖撒罗尼",
+  "capitulos": 5
+ },
+ {
+  "id": "2TH",
+  "nome": "帖撒罗尼迦后书",
+  "abrev": "帖撒罗尼",
+  "capitulos": 3
+ },
+ {
+  "id": "1TI",
+  "nome": "提摩太前书",
+  "abrev": "提摩太前",
+  "capitulos": 6
+ },
+ {
+  "id": "2TI",
+  "nome": "提摩太后书",
+  "abrev": "提摩太后",
+  "capitulos": 4
+ },
+ {
+  "id": "TIT",
+  "nome": "提多书",
+  "abrev": "提多书",
+  "capitulos": 3
+ },
+ {
+  "id": "PHM",
+  "nome": "腓利门书",
+  "abrev": "腓利门书",
+  "capitulos": 1
+ },
+ {
+  "id": "HEB",
+  "nome": "希伯来书",
+  "abrev": "希伯来书",
+  "capitulos": 13
+ },
+ {
+  "id": "JAS",
+  "nome": "雅各书",
+  "abrev": "雅各书",
+  "capitulos": 5
+ },
+ {
+  "id": "1PE",
+  "nome": "彼得前书",
+  "abrev": "彼得前书",
+  "capitulos": 5
+ },
+ {
+  "id": "2PE",
+  "nome": "彼得后书",
+  "abrev": "彼得后书",
+  "capitulos": 3
+ },
+ {
+  "id": "1JN",
+  "nome": "约翰一书",
+  "abrev": "约翰一书",
+  "capitulos": 5
+ },
+ {
+  "id": "2JN",
+  "nome": "约翰二书",
+  "abrev": "约翰二书",
+  "capitulos": 1
+ },
+ {
+  "id": "3JN",
+  "nome": "约翰三书",
+  "abrev": "约翰三书",
+  "capitulos": 1
+ },
+ {
+  "id": "JUD",
+  "nome": "犹大书",
+  "abrev": "犹大书",
+  "capitulos": 1
+ },
+ {
+  "id": "REV",
+  "nome": "啟示錄",
+  "abrev": "啟示錄",
+  "capitulos": 22
+ }
+]
