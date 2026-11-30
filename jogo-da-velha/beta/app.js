@@ -1,0 +1,337 @@
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var native = window.AndroidApp && window.AndroidApp.isApp && window.AndroidApp.isApp();
+  var THEMES = window.THEMES || [];
+
+  function lsGet(k, d) { try { var v = localStorage.getItem(k); return v === null ? d : v; } catch (e) { return d; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function img(theme, name) { return 'img/cartas/' + theme.pasta + '/' + name + '.webp'; }
+
+  /* ---------- compra única ---------- */
+  /* versão web de testes: tudo liberado (use ?lock=1 para ver o bloqueio e a área dos pais) */
+  var premium = native ? !!window.AndroidApp.isPremium() : (location.search.indexOf('lock=1') < 0);
+  window.__premium = function (b) { premium = !!b; if (b) { $('gateMsg').textContent = ''; closeGate(); renderThemes(); } };
+  window.__gateMsg = function (t) { $('gateMsg').textContent = t; };
+
+  /* ---------- som sintetizado ---------- */
+  var actx = null, soundOn = lsGet('som', '1') === '1';
+  function tone(f, t0, d, type, vol) {
+    if (!soundOn) return;
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = type || 'sine'; o.frequency.value = f;
+      var t = actx.currentTime + t0;
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol || 0.25, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + d);
+      o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t + d + 0.05);
+    } catch (e) {}
+  }
+  var snd = {
+    flip: function () { tone(520, 0, .09, 'triangle', .2); },
+    ok: function () { tone(660, 0, .14, 'sine'); tone(880, .1, .2, 'sine'); },
+    no: function () { tone(220, 0, .18, 'triangle', .18); },
+    tap: function () { tone(600, 0, .08, 'triangle', .2); },
+    place: function () { tone(480, 0, .1, 'square', .1); },
+    win: function () { [523, 659, 784, 1047, 784, 1047].forEach(function (f, i) { tone(f, i * .13, .25, 'triangle', .28); }); },
+    draw: function () { tone(392, 0, .2, 'triangle'); tone(330, .2, .3, 'triangle'); }
+  };
+  function paintSound() { $('bSnd').classList.toggle('off', !soundOn); }
+  $('bSnd').addEventListener('click', function () { soundOn = !soundOn; lsSet('som', soundOn ? '1' : '0'); paintSound(); snd.tap(); });
+  paintSound();
+
+  /* ---------- navegação ---------- */
+  var SCREENS = ['splash', 'menu', 'themes', 'levels', 'game', 'vmode', 'vsets', 'velha', 'quiz'];
+  var stack = ['menu'], current = 'splash';
+  function show(id) { SCREENS.forEach(function (s) { $(s).hidden = s !== id; }); current = id; }
+  function go(id) { stack.push(id); show(id); }
+  function back() {
+    if (!$('gate').hidden) { closeGate(); return true; }
+    if (!$('win').hidden) $('win').hidden = true;
+    if (current === 'menu' || current === 'splash') return false;
+    stack.pop(); var to = stack[stack.length - 1] || 'menu';
+    if (to === 'game' || to === 'velha' || to === 'quiz') to = stack[stack.length - 2] || 'menu';
+    show(to); if (to === 'menu') stack = ['menu'];
+    return true;
+  }
+  document.querySelectorAll('[data-back]').forEach(function (b) { b.addEventListener('click', function () { snd.tap(); back(); }); });
+  window.__androidBack = function () { return back(); };
+  setTimeout(function () { if (current === 'splash') show('menu'); }, 2600);
+
+  /* ---------- menu ---------- */
+  var openFor = 'mem';
+  $('goMem').addEventListener('click', function () { snd.tap(); openFor = 'mem'; $('themesHead').textContent = 'Escolha o tema'; renderThemes(); go('themes'); });
+  $('goVelha').addEventListener('click', function () { snd.tap(); go('vmode'); });
+  $('goSombra').addEventListener('click', function () { snd.tap(); if (!premium) { openGate(); return; } startQuiz('sombra'); go('quiz'); });
+  $('goContar').addEventListener('click', function () { snd.tap(); if (!premium) { openGate(); return; } startQuiz('contar'); go('quiz'); });
+  $('goGate').addEventListener('click', function () { snd.tap(); openGate(); });
+
+  /* ---------- temas da memória ---------- */
+  var theme = null;
+  function isOpen(t) { return t.free || premium; }
+  function lockHTML() { return '<span class="lk"><img src="img/ui/cadeado.webp" alt=""></span>'; }
+  function renderThemes() {
+    var g = $('themeGrid'); g.innerHTML = '';
+    THEMES.forEach(function (t) {
+      var b = document.createElement('button');
+      b.className = 'island' + (isOpen(t) ? '' : ' locked');
+      b.innerHTML = '<img class="art" src="img/ilhas/' + t.id + '.webp" alt=""><span class="nm">' + t.nome + '</span>' + (isOpen(t) ? '' : lockHTML());
+      b.addEventListener('click', function () {
+        snd.tap();
+        if (!isOpen(t)) { openGate(); return; }
+        theme = t; $('levelHead').textContent = t.nome; go('levels');
+      });
+      g.appendChild(b);
+    });
+  }
+
+  /* ---------- memória ---------- */
+  document.querySelectorAll('[data-pairs]').forEach(function (b) {
+    b.addEventListener('click', function () { snd.tap(); go('game'); startMemory(parseInt(b.getAttribute('data-pairs'), 10)); });
+  });
+  var pairsN = 4, first = null, lock = false, moves = 0, found = 0;
+  function startMemory(pairs) {
+    if (pairs) pairsN = pairs;
+    first = null; lock = false; moves = 0; found = 0; $('hudMoves').textContent = '0';
+    var items = shuffle(theme.itens.slice()).slice(0, pairsN);
+    var deck = shuffle(items.concat(items));
+    var board = $('board'); board.innerHTML = '';
+    deck.forEach(function (name) {
+      var c = document.createElement('div');
+      c.className = 'card'; c.setAttribute('data-n', name); c.setAttribute('role', 'button'); c.setAttribute('aria-label', 'Carta');
+      c.innerHTML = '<div class="in"><div class="face back"><img src="img/ui/costas.webp" alt=""></div><div class="face front"><img src="' + img(theme, name) + '" alt=""></div></div>';
+      c.addEventListener('click', function () { flip(c); });
+      board.appendChild(c);
+    });
+    layoutBoard(deck.length);
+  }
+  function layoutBoard(n) {
+    var b = $('board'), W = b.clientWidth, H = b.clientHeight, gap = Math.min(W, H) * 0.02, best = { s: 0, c: 2 };
+    for (var c = 2; c <= n; c++) {
+      var r = Math.ceil(n / c), s = Math.min((W - gap * (c - 1)) / c, (H - gap * (r - 1)) / r);
+      if (s > best.s) best = { s: s, c: c };
+    }
+    var s = Math.floor(best.s * 0.96);
+    b.style.gridTemplateColumns = 'repeat(' + best.c + ',' + s + 'px)'; b.style.gridAutoRows = s + 'px'; b.style.gap = gap + 'px';
+  }
+  window.addEventListener('resize', function () { if (!$('game').hidden) layoutBoard($('board').children.length); });
+  function flip(c) {
+    if (lock || c.classList.contains('up') || c.classList.contains('done')) return;
+    c.classList.add('up'); snd.flip();
+    if (!first) { first = c; return; }
+    moves++; $('hudMoves').textContent = moves;
+    var a = first; first = null;
+    if (a.getAttribute('data-n') === c.getAttribute('data-n')) {
+      setTimeout(function () { a.classList.add('done'); c.classList.add('done'); snd.ok(); }, 380);
+      found++; if (found === pairsN) setTimeout(function () {
+        var st = moves <= pairsN + 2 ? 3 : moves <= pairsN * 2 ? 2 : 1;
+        showWin('Parabéns!', '⭐'.repeat(st) + '☆'.repeat(3 - st), function () { startMemory(); });
+      }, 1100);
+    } else {
+      lock = true;
+      setTimeout(function () { a.classList.remove('up'); c.classList.remove('up'); snd.no(); lock = false; }, 950);
+    }
+  }
+  $('bRestart').addEventListener('click', function () { snd.tap(); startMemory(); });
+
+  /* ---------- vitória ---------- */
+  var again = null;
+  function showWin(title, stars, onAgain) {
+    $('winT').textContent = title; $('winS').textContent = stars; again = onAgain;
+    var conf = $('confetti'); conf.innerHTML = ''; var em = ['⭐', '💖', '🎈', '✨', '🌈'];
+    for (var i = 0; i < 26; i++) {
+      var e = document.createElement('i'); e.textContent = em[i % em.length];
+      e.style.left = Math.random() * 100 + '%'; e.style.fontSize = 18 + Math.random() * 26 + 'px';
+      e.style.animationDuration = 2.4 + Math.random() * 2.4 + 's'; e.style.animationDelay = Math.random() * 1.2 + 's';
+      conf.appendChild(e);
+    }
+    $('win').hidden = false; snd.win();
+  }
+  $('winAgain').addEventListener('click', function () { $('win').hidden = true; snd.tap(); if (again) again(); });
+  $('winHome').addEventListener('click', function () { $('win').hidden = true; snd.tap(); stack = ['menu']; show('menu'); });
+
+  /* ---------- jogo da velha (peças: coração/estrela grátis; personagens só na versão paga) ---------- */
+  var HEART = '<svg viewBox="0 0 64 64"><path d="M32 56C10 40 6 28 6 20 6 12 12 7 19 7c6 0 10 3 13 8 3-5 7-8 13-8 7 0 13 5 13 13 0 8-4 20-26 36z" fill="#ff5fa8" stroke="#c9306f" stroke-width="3" stroke-linejoin="round"/><ellipse cx="20" cy="22" rx="5" ry="3.5" fill="#fff" opacity=".6" transform="rotate(-30 20 22)"/></svg>';
+  var STAR = '<svg viewBox="0 0 64 64"><path d="M32 5l8.5 17.6 19.3 2.6-14 13.4 3.5 19.2L32 48.8 14.7 57.8l3.5-19.2-14-13.4 19.3-2.6z" fill="#ffc72c" stroke="#c98a00" stroke-width="3" stroke-linejoin="round"/><ellipse cx="25" cy="23" rx="4.5" ry="3" fill="#fff" opacity=".6" transform="rotate(-30 25 23)"/></svg>';
+  var PAIRS = { bichos: ['coelho', 'gato'], frutas: ['maca', 'banana'], fazenda: ['vaca', 'porco'], veiculos: ['carro', 'aviao'], mar: ['golfinho', 'baleia'], princesas: ['princesa', 'unicornio'], dinos: ['trex', 'tricerato'] };
+  var SETS = [{ id: 'classic', nome: 'Coração e estrela', free: true, a: HEART, b: STAR }];
+  THEMES.forEach(function (t) {
+    var p = PAIRS[t.id]; if (!p || t.itens.indexOf(p[0]) < 0) return;
+    SETS.push({ id: t.id, nome: t.nome, free: false, a: '<img src="' + img(t, p[0]) + '" alt="">', b: '<img src="' + img(t, p[1]) + '" alt="">' });
+  });
+  var set = SETS[0], vb = [], turn = 1, mode = '2p', over = false, scores = [0, 0], busy = false;
+  var LINES = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+  function piece(p) { return p === 1 ? set.a : set.b; }
+  document.querySelectorAll('[data-mode]').forEach(function (b) {
+    b.addEventListener('click', function () { snd.tap(); mode = b.getAttribute('data-mode'); renderSets(); go('vsets'); });
+  });
+  function renderSets() {
+    var g = $('setGrid'); g.innerHTML = '';
+    SETS.forEach(function (s) {
+      var open = s.free || premium, b = document.createElement('button');
+      b.className = 'setc' + (open ? '' : ' locked');
+      b.innerHTML = '<div class="pair"><span>' + s.a + '</span><span>' + s.b + '</span></div><span>' + s.nome + '</span>' + (open ? '' : lockHTML());
+      b.addEventListener('click', function () {
+        snd.tap(); if (!open) { openGate(); return; }
+        set = s; scores = [0, 0]; go('velha'); newVelha();
+      });
+      g.appendChild(b);
+    });
+  }
+  function paintTurn() {
+    $('sc1').innerHTML = set.a; $('sc2').innerHTML = set.b;
+    $('turn').innerHTML = over ? '' : '<span class="pc">' + piece(turn) + '</span> <span>é a vez</span>';
+    $('turn').style.visibility = over ? 'hidden' : 'visible';
+    $('n1').textContent = scores[0]; $('n2').textContent = scores[1];
+  }
+  function newVelha() {
+    vb = [0,0,0,0,0,0,0,0,0]; turn = 1; over = false; busy = false;
+    var el = $('vboard'); el.innerHTML = '';
+    for (var i = 0; i < 9; i++) (function (i) {
+      var c = document.createElement('button'); c.className = 'cell'; c.setAttribute('aria-label', 'Casa ' + (i + 1));
+      c.addEventListener('click', function () { play(i); }); el.appendChild(c);
+    })(i);
+    paintTurn();
+  }
+  function winnerOf(b) { for (var i = 0; i < LINES.length; i++) { var l = LINES[i]; if (b[l[0]] && b[l[0]] === b[l[1]] && b[l[1]] === b[l[2]]) return { p: b[l[0]], l: l }; } return null; }
+  function play(i) {
+    if (over || busy || vb[i]) return;
+    if (mode !== '2p' && turn === 2) return;
+    put(i);
+    if (!over && mode !== '2p' && turn === 2) { busy = true; setTimeout(function () { busy = false; put(ai()); }, 650); }
+  }
+  function put(i) {
+    vb[i] = turn; $('vboard').children[i].innerHTML = piece(turn); snd.place();
+    var w = winnerOf(vb);
+    if (w) {
+      over = true; scores[w.p - 1]++; w.l.forEach(function (k) { $('vboard').children[k].classList.add('w'); }); paintTurn();
+      setTimeout(function () { showWin(mode !== '2p' && w.p === 2 ? 'Quase! Tente de novo' : 'Ganhou!', '🏆', newVelha); }, 900); return;
+    }
+    if (vb.every(function (x) { return x; })) { over = true; paintTurn(); snd.draw(); setTimeout(function () { showWin('Empate!', '🤝', newVelha); }, 700); return; }
+    turn = turn === 1 ? 2 : 1; paintTurn();
+  }
+  function empties(b) { var r = []; b.forEach(function (x, i) { if (!x) r.push(i); }); return r; }
+  function findWin(p) { var e = empties(vb); for (var k = 0; k < e.length; k++) { vb[e[k]] = p; var w = winnerOf(vb); vb[e[k]] = 0; if (w) return e[k]; } return null; }
+  function minimax(b, max, d) {
+    var w = winnerOf(b); if (w) return w.p === 2 ? 10 - d : d - 10;
+    var e = empties(b); if (!e.length) return 0;
+    var best = max ? -99 : 99;
+    e.forEach(function (i) { b[i] = max ? 2 : 1; var s = minimax(b, !max, d + 1); b[i] = 0; best = max ? Math.max(best, s) : Math.min(best, s); });
+    return best;
+  }
+  function ai() {
+    var e = empties(vb);
+    if (mode === 'easy') { var m = findWin(2); if (m !== null && Math.random() < .5) return m; return e[Math.floor(Math.random() * e.length)]; }
+    var best = -99, pick = e[0];
+    e.forEach(function (i) { vb[i] = 2; var s = minimax(vb, false, 0); vb[i] = 0; if (s > best) { best = s; pick = i; } });
+    return pick;
+  }
+
+  /* ---------- minijogos: sombras e contar (só na versão paga) ---------- */
+  var qKind = 'sombra', qRound = 0, qMiss = 0, QN = 8, qLock = false;
+  function pool() {
+    var out = []; THEMES.forEach(function (t) { if (isOpen(t)) t.itens.forEach(function (n) { out.push({ t: t, n: n, src: img(t, n) }); }); });
+    return out;
+  }
+  function startQuiz(kind) { qKind = kind; qRound = 0; qMiss = 0; nextQ(); }
+  function nextQ() {
+    qLock = false; qRound++;
+    $('qProg').textContent = qRound + ' / ' + QN;
+    var stage = $('qStage'), opts = $('qOpts'); stage.innerHTML = ''; opts.innerHTML = '';
+    var p = shuffle(pool()), target = p[0];
+    if (qKind === 'sombra') {
+      $('qAsk').textContent = 'Qual é a sombra?';
+      stage.className = 'q-stage sil'; stage.innerHTML = '<img src="' + target.src + '" alt="">';
+      shuffle(p.slice(0, 3)).forEach(function (o) {
+        var b = document.createElement('button'); b.className = 'q-opt'; b.innerHTML = '<img src="' + o.src + '" alt="">';
+        b.addEventListener('click', function () { answer(b, o === target, function () { stage.classList.add('show'); }); });
+        opts.appendChild(b);
+      });
+    } else {
+      var n = 1 + Math.floor(Math.random() * 5);
+      $('qAsk').textContent = 'Quantos são?';
+      stage.className = 'q-stage count';
+      for (var i = 0; i < n; i++) stage.innerHTML += '<img src="' + target.src + '" alt="">';
+      var nums = [n]; while (nums.length < 3) { var x = 1 + Math.floor(Math.random() * 5); if (nums.indexOf(x) < 0) nums.push(x); }
+      shuffle(nums).forEach(function (v) {
+        var b = document.createElement('button'); b.className = 'q-opt'; b.textContent = v;
+        b.addEventListener('click', function () { answer(b, v === n); });
+        opts.appendChild(b);
+      });
+    }
+  }
+  function answer(btn, ok, reveal) {
+    if (qLock) return; snd.tap();
+    if (!ok) { qMiss++; btn.classList.add('no'); snd.no(); setTimeout(function () { btn.classList.remove('no'); }, 450); return; }
+    qLock = true; btn.classList.add('yes'); snd.ok(); if (reveal) reveal();
+    setTimeout(function () {
+      if (qRound >= QN) { var st = qMiss <= 1 ? 3 : qMiss <= 4 ? 2 : 1; showWin('Muito bem!', '⭐'.repeat(st) + '☆'.repeat(3 - st), function () { startQuiz(qKind); }); }
+      else nextQ();
+    }, 1000);
+  }
+
+  /* ---------- área dos pais: conta simples, depois o pagamento único ---------- */
+  var gateAns = '', gateA = 0;
+  function openGate() {
+    var a = 6 + Math.floor(Math.random() * 5), b = 5 + Math.floor(Math.random() * 5);
+    gateA = a + b; gateAns = ''; $('gateQ').textContent = a + ' + ' + b + ' = ?'; $('gateAns').innerHTML = '&nbsp;';
+    $('gateMsg').textContent = ''; $('gate1').hidden = false; $('gate2').hidden = true; $('gate').hidden = false;
+  }
+  function closeGate() { $('gate').hidden = true; }
+  $('gateClose').addEventListener('click', function () { snd.tap(); closeGate(); });
+  (function keys() {
+    var k = $('gateKeys'); k.innerHTML = '';
+    ['1','2','3','4','5','6','7','8','9','⌫','0','✔'].forEach(function (t) {
+      var b = document.createElement('button'); b.textContent = t;
+      if (t === '⌫') b.className = 'del'; if (t === '✔') b.className = 'okk';
+      b.addEventListener('click', function () {
+        snd.tap();
+        if (t === '⌫') gateAns = gateAns.slice(0, -1);
+        else if (t === '✔') {
+          if (parseInt(gateAns, 10) === gateA) {
+            if (premium) { closeGate(); return; }
+            $('gate1').hidden = true; $('gate2').hidden = false;
+            var p = native ? window.AndroidApp.price() : ''; $('gatePrice').textContent = p || 'R$ 14,90'; return;
+          }
+          gateAns = ''; snd.no();
+        } else if (gateAns.length < 2) gateAns += t;
+        $('gateAns').innerHTML = gateAns || '&nbsp;';
+      });
+      k.appendChild(b);
+    });
+  })();
+  $('buyBtn').addEventListener('click', function () { if (native) window.AndroidApp.buy(); else $('gateMsg').textContent = 'A compra está disponível no aplicativo da Google Play.'; });
+  $('restoreBtn').addEventListener('click', function () { if (native) window.AndroidApp.restore(); else $('gateMsg').textContent = 'Disponível no aplicativo da Google Play.'; });
+
+
+  /* ---------- versão web: versão fixa, procurar atualização e jogar offline ---------- */
+  var VER = window.APP_VERSION || '?', verBtn = $('verBtn'), verTxt = $('verTxt'), newVer = null, verTimer = null;
+  function verLabel() { verBtn.classList.remove('new'); verTxt.textContent = 'Versão ' + VER + ' · 🔄 Atualizar'; }
+  function verSay(t, ms) { verTxt.textContent = t; clearTimeout(verTimer); if (ms) verTimer = setTimeout(function () { newVer ? verNew() : verLabel(); }, ms); }
+  function verNew() { verBtn.classList.add('new'); verTxt.textContent = '🆕 Versão ' + newVer + ' · Toque para instalar'; }
+  function checkVersion(quiet) {
+    if (!/^https?:$/.test(location.protocol)) { if (!quiet) verSay('Abra pelo site para atualizar', 3000); return; }
+    if (!quiet) verSay('Procurando…');
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+      if (j && j.versao && j.versao !== VER) { newVer = j.versao; verNew(); }
+      else if (!quiet) verSay('Versão ' + VER + ' · ✓ em dia', 2500);
+    }).catch(function () { if (!quiet) verSay('Sem internet', 2500); });
+  }
+  function installNew() {
+    verSay('Atualizando…');
+    var done = function () { location.reload(); }, p = [];
+    if (navigator.serviceWorker) p.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }));
+    if (window.caches) p.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
+    Promise.all(p).then(done, done);
+  }
+  if (!native) {
+    verBtn.hidden = false;
+    verBtn.addEventListener('click', function () { if (newVer) installNew(); else checkVersion(false); });
+    verLabel(); checkVersion(true);
+    if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(function () {});
+  }
+
+  document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
+  document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+})();
