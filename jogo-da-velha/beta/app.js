@@ -151,7 +151,7 @@
   var again = null;
   function showWin(title, stars, onAgain, imgName) {
     $('winImg').src = 'img/ui2/' + (imgName || 'trofeu') + '.webp'; $('winS').textContent = stars; again = onAgain;
-    var conf = $('confetti'); conf.innerHTML = ''; var em = ['⭐', '💖', '🎈', '✨', '🌈'];
+    var conf = $('confetti'); conf.innerHTML = ''; var em = ['⭐', '🎈', '✨', '🌈', '🔵'];
     for (var i = 0; i < 26; i++) {
       var e = document.createElement('i'); e.textContent = em[i % em.length];
       e.style.left = Math.random() * 100 + '%'; e.style.fontSize = 18 + Math.random() * 26 + 'px';
@@ -164,15 +164,15 @@
   $('winHome').addEventListener('click', function () { $('win').hidden = true; snd.tap(); stack = ['menu']; show('menu'); });
 
   /* ---------- jogo da velha (peças: coração/estrela grátis; personagens só na versão paga) ---------- */
-  var HEART = '<svg viewBox="0 0 64 64"><path d="M32 56C10 40 6 28 6 20 6 12 12 7 19 7c6 0 10 3 13 8 3-5 7-8 13-8 7 0 13 5 13 13 0 8-4 20-26 36z" fill="#ff5fa8" stroke="#c9306f" stroke-width="3" stroke-linejoin="round"/><ellipse cx="20" cy="22" rx="5" ry="3.5" fill="#fff" opacity=".6" transform="rotate(-30 20 22)"/></svg>';
+  var BALL = '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="25" fill="#2f8cff" stroke="#1456b8" stroke-width="3"/><ellipse cx="23" cy="21" rx="8" ry="5" fill="#fff" opacity=".6" transform="rotate(-35 23 21)"/></svg>';
   var STAR = '<svg viewBox="0 0 64 64"><path d="M32 5l8.5 17.6 19.3 2.6-14 13.4 3.5 19.2L32 48.8 14.7 57.8l3.5-19.2-14-13.4 19.3-2.6z" fill="#ffc72c" stroke="#c98a00" stroke-width="3" stroke-linejoin="round"/><ellipse cx="25" cy="23" rx="4.5" ry="3" fill="#fff" opacity=".6" transform="rotate(-30 25 23)"/></svg>';
   var PAIRS = { bichos: ['coelho', 'gato'], frutas: ['maca', 'banana'], fazenda: ['vaca', 'porco'], veiculos: ['carro', 'aviao'], mar: ['golfinho', 'baleia'], princesas: ['princesa', 'unicornio'], dinos: ['trex', 'tricerato'] };
-  var SETS = [{ id: 'classic', nome: 'Coração e estrela', free: true, a: HEART, b: STAR }];
+  var SETS = [{ id: 'classic', nome: 'Bola e estrela', free: true, a: BALL, b: STAR }];
   THEMES.forEach(function (t) {
     var p = PAIRS[t.id]; if (!p || t.itens.indexOf(p[0]) < 0) return;
     SETS.push({ id: t.id, nome: t.nome, free: false, a: '<img src="' + img(t, p[0]) + '" alt="">', b: '<img src="' + img(t, p[1]) + '" alt="">' });
   });
-  var CX = [15.3, 40.1, 64.8], CY = [21.0, 44.4, 68.0];
+  var CX = [13.7, 39.0, 64.3], CY = [15.5, 40.5, 65.2];
   var set = SETS[0], vb = [], turn = 1, mode = '2p', over = false, scores = [0, 0], busy = false;
   var LINES = [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
   function piece(p) { return p === 1 ? set.a : set.b; }
@@ -192,11 +192,12 @@
       g.appendChild(b);
     });
   }
+  function digs(n) { return String(n).split('').map(function (c) { return '<img src="img/num/' + c + '.webp" alt="">'; }).join(''); }
   function paintTurn() {
     $('sc1').innerHTML = set.a; $('sc2').innerHTML = set.b;
     $('turnPc').innerHTML = over ? '' : piece(turn);
     $('turn').style.visibility = over ? 'hidden' : 'visible';
-    $('n1').textContent = scores[0]; $('n2').textContent = scores[1];
+    $('n1').innerHTML = digs(scores[0]); $('n2').innerHTML = digs(scores[1]);
   }
   function newVelha() {
     vb = [0,0,0,0,0,0,0,0,0]; turn = 1; over = false; busy = false;
@@ -255,19 +256,19 @@
     var stage = $('qStage'), opts = $('qOpts'); stage.innerHTML = ''; opts.innerHTML = '';
     var p = shuffle(pool()), target = p[0];
     if (qKind === 'sombra') {
-      stage.className = 'q-stage sil'; stage.innerHTML = '<img class="stage-cloud" src="img/ui3/nuvem.webp" alt=""><img class="it" src="' + target.src + '" alt="">';
+      stage.className = 'q-stage sil'; stage.innerHTML = '<div class="plat"><img class="base" src="img/ui3/nuvem.webp" alt=""><div class="on"><img src="' + target.src + '" alt=""></div></div>';
       shuffle(p.slice(0, 3)).forEach(function (o) {
-        var b = document.createElement('button'); b.className = 'q-opt'; b.innerHTML = '<img class="pedestal" src="img/ui3/nuvem.webp" alt=""><img class="o" src="' + o.src + '" alt="">';
+        var b = document.createElement('button'); b.className = 'q-opt'; b.innerHTML = '<div class="plat"><img class="base" src="img/ui3/nuvem.webp" alt=""><div class="on"><img src="' + o.src + '" alt=""></div></div>';
         b.addEventListener('click', function () { answer(b, o === target, function () { stage.classList.add('show'); }); });
         opts.appendChild(b);
       });
     } else {
       var n = 1 + Math.floor(Math.random() * 5);
-      stage.className = 'q-stage count'; stage.innerHTML = '<img class="stage-cloud" src="img/ui3/nuvem.webp" alt="">';
-      for (var i = 0; i < n; i++) stage.innerHTML += '<img class="it" src="' + target.src + '" alt="">';
+      stage.className = 'q-stage count'; var items = ''; for (var i = 0; i < n; i++) items += '<img src="' + target.src + '" alt="">';
+      stage.innerHTML = '<div class="plat"><img class="base" src="img/ui3/nuvem.webp" alt=""><div class="on">' + items + '</div></div>';
       var nums = [n]; while (nums.length < 3) { var x = 1 + Math.floor(Math.random() * 5); if (nums.indexOf(x) < 0) nums.push(x); }
       shuffle(nums).forEach(function (v, vi) {
-        var b = document.createElement('button'); b.className = 'q-opt num'; b.innerHTML = '<img class="bub" src="img/ui3/balao-' + (vi % 2 ? 'azul' : 'rosa') + '.webp" alt=""><span class="t">' + v + '</span>';
+        var b = document.createElement('button'); b.className = 'q-opt num'; b.innerHTML = String(v).split('').map(function (c) { return '<img class="dg" src="img/num/' + c + '.webp" alt="">'; }).join('');
         b.addEventListener('click', function () { answer(b, v === n); });
         opts.appendChild(b);
       });
