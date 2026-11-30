@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jogo da Velha — Maju e Maitê</title>
+<title>Jogo da Memória Infantil — Maju e Maitê</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Libre+Franklin:wght@400;500;600;700&display=swap">
 <style>
@@ -144,6 +144,11 @@
   }
   footer a { color: var(--accent-ink); font-weight: 600; text-decoration: none; }
   footer a:hover { opacity: 0.8; }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+  .beta-link { display: inline-block; padding: 10px 20px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; font-size: 15px; text-decoration: none; }
+  .beta-link:hover { opacity: .9; }
+  .status-note.beta { background: #fff6dd; border-color: #f0dc9b; }
+  .status-note.beta strong { color: #8a5a00; }
 </style>
 </head>
 <body>
@@ -152,44 +157,44 @@
   <a class="back" href="../index.html">← Todos os apps</a>
 
   <div class="hero">
-    <img class="icon" src="assets/card_velha.webp" alt="Ícone do Jogo da Velha — Maju e Maitê">
+    <img class="icon" src="assets/icone_memoria.webp" alt="Ícone do Jogo da Memória Infantil">
     <div>
-      <h1>Jogo da Velha</h1>
-      <p class="tagline">Um clássico jogo da velha, do jeitinho da Maju e da Maitê — feito pra crianças pequenas jogarem sozinhas ou em dupla.</p>
+      <h1>Jogo da Memória Infantil</h1>
+      <p class="tagline">Memória, jogo da velha, sombras e contar — para crianças de 3 a 6 anos jogarem sozinhas ou em dupla. Sem anúncios.</p>
     </div>
   </div>
 
-  <div class="pair">
-    <img src="assets/icon_heart.webp" alt="Coração da Maju">
-    <span>Maju</span>
-    <span class="vs">×</span>
-    <img src="assets/icon_star.webp" alt="Estrela da Maitê">
-    <span>Maitê</span>
-  </div>
-
   <section>
-    <h2>Sobre o jogo</h2>
-    <p>Cada jogadora escolhe seu símbolo — coração rosa pra Maju, estrela roxa pra Maitê — e reveza jogadas no tabuleiro 3×3 até alguém formar uma linha. Visual colorido, botões grandes e sons animados, pensado pra ser fácil de entender de primeira, sem precisar ler nada.</p>
+    <div class="status-note beta">
+      <strong>🧪 Versão beta para testar no navegador:</strong> dá para experimentar a versão 2.0 agora, no celular, tablet ou computador, e ela funciona até sem internet depois da primeira vez que abrir.
+      <div class="btns"><a class="beta-link" href="beta/">Testar a versão beta no navegador</a></div>
+      <p style="font-size:14px;color:var(--text-muted);margin:10px 0 0;max-width:none">No iPad ou iPhone, abra pelo Safari e use Compartilhar → "Adicionar à Tela de Início" para instalar como app de tela cheia. No canto da tela o botão <em>Versão · Atualizar</em> procura atualizações. Na versão web tudo vem liberado para teste; para ver o bloqueio e a área dos pais, abra <a href="beta/?lock=1">a beta com o bloqueio</a>.</p>
+    </div>
   </section>
 
   <section>
-    <h2>Como jogar</h2>
+    <h2>Sobre o jogo</h2>
+    <p>Um jogo bem colorido e fácil de entender de primeira, com botões grandes, sem tempo e sem pressão: a criança joga no próprio ritmo, sem precisar saber ler. Começa grátis, e os pais podem liberar tudo com um único pagamento, sem assinatura.</p>
+  </section>
+
+  <section>
+    <h2>O que tem dentro</h2>
     <div class="grid">
       <div class="feature">
-        <p class="label"><img src="assets/icon_heart.webp" alt="">Duas jogadoras</p>
-        <p>Revezem o tabuleiro no mesmo aparelho — ótimo pra jogar em dupla.</p>
+        <p class="label"><img src="assets/icon_heart.webp" alt="">Jogo da memória</p>
+        <p>Vire as cartas e ache os pares, com 8, 12 ou 16 cartas (3, 4 ou 5 anos ou mais). 7 temas: bichinhos, frutas, fazenda, veículos, fundo do mar, princesas e dinossauros.</p>
       </div>
       <div class="feature">
-        <p class="label"><img src="assets/icon_star.webp" alt="">Contra o computador</p>
-        <p>Modo fácil pra treinar, ou difícil — nesse, o computador não perde uma partida.</p>
+        <p class="label"><img src="assets/icon_star.webp" alt="">Jogo da velha</p>
+        <p>Em dupla no mesmo aparelho ou contra o computador (fácil ou difícil). Coração e estrela grátis; outras peças de personagens na versão completa.</p>
       </div>
       <div class="feature">
-        <p class="label"><img src="assets/icon_heart.webp" alt="">Placar guardado</p>
-        <p>O placar de vitórias fica salvo no aparelho, mesmo depois de fechar o app.</p>
+        <p class="label"><img src="assets/icon_heart.webp" alt="">Qual é a sombra?</p>
+        <p>A criança descobre qual figurinha combina com a silhueta.</p>
       </div>
       <div class="feature">
-        <p class="label"><img src="assets/icon_star.webp" alt="">Comemoração animada</p>
-        <p>Toda vitória vem com uma festinha de estrelinhas na linha vencedora.</p>
+        <p class="label"><img src="assets/icon_star.webp" alt="">Quantos são?</p>
+        <p>Contar de 1 a 5 com as figurinhas do jogo.</p>
       </div>
     </div>
   </section>
@@ -198,39 +203,30 @@
     <h2>Veja o jogo</h2>
     <div class="prints">
       <figure>
-        <img src="assets/print_inicial.webp" width="360" height="753" loading="lazy" alt="Tela inicial do app, com a Maju e a Maitê e os cards para escolher o jogo da velha ou o jogo da memória">
+        <img src="assets/novo_inicial.webp" width="360" height="640" loading="lazy" alt="Tela inicial com os quatro jogos: memória, jogo da velha, sombras e quantos">
         <figcaption>Tela inicial: escolha o jogo</figcaption>
       </figure>
       <figure>
-        <img src="assets/print_velha.webp" width="360" height="753" loading="lazy" alt="Jogo da velha em andamento, com corações e estrelas no tabuleiro">
-        <figcaption>Jogo da velha, em dupla ou contra o computador</figcaption>
+        <img src="assets/novo_temas.webp" width="360" height="640" loading="lazy" alt="Ilhas de temas da memória, com dois liberados e cinco com cadeado">
+        <figcaption>Temas da memória</figcaption>
       </figure>
       <figure>
-        <img src="assets/print_memoria.webp" width="360" height="753" loading="lazy" alt="Jogo da memória com cartas de bichinhos viradas">
-        <figcaption>Jogo da memória: ache os 8 pares</figcaption>
+        <img src="assets/novo_velha.webp" width="360" height="640" loading="lazy" alt="Jogo da velha com corações e estrelas">
+        <figcaption>Jogo da velha</figcaption>
       </figure>
       <figure>
-        <img src="assets/print_pais.webp" width="360" height="753" loading="lazy" alt="Portal dos pais, com uma continha de soma e teclado de números">
-        <figcaption>Portal dos pais: uma continha antes de sair do app</figcaption>
+        <img src="assets/novo_pecas.webp" width="360" height="640" loading="lazy" alt="Escolha das peças do jogo da velha: coração e estrela, bichinhos, frutas, fazenda e mais">
+        <figcaption>Peças do jogo da velha</figcaption>
       </figure>
     </div>
-  </section>
-
-  <section>
-    <h2>Um segundo jogo, no mesmo app</h2>
-    <div class="cards-preview">
-      <img src="assets/card_velha.webp" alt="Card do Jogo da Velha">
-      <img src="assets/card_memoria.webp" alt="Card do Jogo da Memória">
-    </div>
-    <p style="text-align:center; margin-top: 16px;">O app também traz um <strong>jogo da memória</strong> com 8 pares de cartas — cachorro, gato, coelho, urso, borboleta, sol, arco-íris e estrela — pensado pra crianças de 3 a 5 anos: sem tempo, sem "perder", só achar os pares no próprio ritmo.</p>
   </section>
 
   <section>
     <div class="status-note ok">
-      <strong>Disponibilidade:</strong> o app já está disponível na Google Play Store, de graça. <a class="play-link" href="https://play.google.com/store/apps/details?id=com.majuemaite.jogodavelha" target="_blank" rel="noopener">Baixar na Google Play →</a>
+      <strong>Disponibilidade:</strong> o app está na Google Play Store, de graça para começar. A versão 2.0 (sem anúncios, com a compra única para liberar tudo) está em análise pela Google e chega em breve. <a class="play-link" href="https://play.google.com/store/apps/details?id=com.majuemaite.jogodavelha" target="_blank" rel="noopener">Ver na Google Play →</a>
     </div>
     <div class="status-note info" style="margin-top: 12px;">
-      <strong>Anúncios e privacidade:</strong> o app tem um banner de anúncio discreto na parte de baixo (Google AdMob, sempre não personalizado e próprio para crianças) e usa medição básica e anônima de uso (Google Firebase). Não tem cadastro nem login. Saiba mais na <a href="privacidade.html">Política de Privacidade</a>.
+      <strong>Privacidade:</strong> a versão 2.0 não tem anúncios, cadastro, login nem coleta de dados, e funciona sem internet. A compra só aparece na área dos pais, depois de uma continha de soma. Saiba mais na <a href="privacidade.html">Política de Privacidade</a>.
     </div>
   </section>
 
