@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Japamala 108 Hooponopono</title>
+<meta name="description" content="Como o app Japamala trata dados: histórico local, medição anônima de uso (Firebase) e anúncios (AdMob).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Libre+Franklin:wght@400;500;600;700&display=swap">
+<style>
+  :root {
+    --bg: #f8f1e5;
+    --surface: #fbf6ee;
+    --text: #1e3222;
+    --text-muted: #6b6455;
+    --accent: #35563a;
+    --accent-ink: #26402b;
+    --accent-soft: #eee4d6;
+    --gold: #b8893b;
+    --gold-soft: #f3e7cf;
+    --border: #e6dbc9;
+    --good: #2f8f6f;
+    --good-soft: #e6f5ef;
+
+    --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+    --font-body: 'Libre Franklin', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141c15; --surface: #1c261d; --text: #ece5d6; --text-muted: #b3ad9a;
+      --accent: #9fc4a3; --accent-ink: #cfe6d1; --accent-soft: #263528;
+      --gold: #d9b166; --gold-soft: #2f2a1b; --border: #2d3a2e;
+      --good: #7fd6b8; --good-soft: #1c3630;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #141c15; --surface: #1c261d; --text: #ece5d6; --text-muted: #b3ad9a;
+    --accent: #9fc4a3; --accent-ink: #cfe6d1; --accent-soft: #263528;
+    --gold: #d9b166; --gold-soft: #2f2a1b; --border: #2d3a2e;
+    --good: #7fd6b8; --good-soft: #1c3630;
+  }
+
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+  }
+
+  .page { max-width: 700px; margin: 0 auto; padding: 56px 24px 96px; }
+
+  a.back {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 14px; color: var(--text-muted); text-decoration: none; margin-bottom: 28px;
+  }
+  a.back:hover { color: var(--accent-ink); }
+
+  header.doc-head {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 18px;
+    margin-bottom: 40px;
+  }
+
+  .mark { display: flex; align-items: center; gap: 10px; }
+  .mark img { display: block; width: 30px; height: 30px; border-radius: 8px; }
+  .mark span {
+    font-family: var(--font-body); font-weight: 700; font-size: 14px;
+    letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted);
+  }
+
+  h1 {
+    font-family: var(--font-display); font-weight: 600;
+    font-size: clamp(28px, 4.4vw, 38px); line-height: 1.15; margin: 0;
+    text-wrap: balance; color: var(--text);
+  }
+
+  .doc-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--text-muted); }
+  .doc-meta strong { color: var(--text); font-weight: 600; }
+
+  .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 7px 13px; border-radius: 100px;
+    background: var(--good-soft); color: var(--good);
+    font-size: 13px; font-weight: 600; border: 1px solid transparent;
+  }
+  .badge svg { flex: none; }
+
+  .callout {
+    background: var(--accent-soft); border: 1px solid var(--border);
+    border-radius: 14px; padding: 22px 24px; margin: 8px 0 44px;
+    display: flex; gap: 16px; align-items: flex-start;
+  }
+  .callout svg { flex: none; margin-top: 3px; }
+  .callout p { margin: 0; font-size: 16px; color: var(--text); }
+  .callout strong { color: var(--accent-ink); }
+
+  section { margin-bottom: 34px; }
+  section:last-of-type { margin-bottom: 0; }
+
+  .section-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 10px; }
+  .section-num {
+    font-family: var(--font-display); font-size: 15px; font-weight: 500;
+    color: var(--accent); min-width: 22px;
+  }
+
+  h2 {
+    font-family: var(--font-display); font-weight: 600; font-size: 21px;
+    margin: 0; color: var(--text); text-wrap: balance;
+  }
+
+  section p, section li { font-size: 16px; color: var(--text); max-width: 62ch; }
+  section p + p { margin-top: 12px; }
+  section ul { margin: 10px 0 0; padding-left: 22px; }
+  section li + li { margin-top: 8px; }
+
+  .muted { color: var(--text-muted); }
+
+  code {
+    font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.9em;
+    background: var(--accent-soft); color: var(--accent-ink);
+    padding: 0.1em 0.4em; border-radius: 5px;
+  }
+
+  hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+  .contact-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+    padding: 24px; display: flex; flex-wrap: wrap; gap: 20px 32px;
+    align-items: center; justify-content: space-between;
+  }
+  .contact-card .who {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--text-muted); margin: 0 0 4px; font-weight: 600;
+  }
+  .contact-card a {
+    color: var(--accent-ink); font-weight: 600; font-size: 17px;
+    text-decoration: none; border-bottom: 1.5px solid var(--accent);
+  }
+  .contact-card a:hover { opacity: 0.8; }
+
+  footer { margin-top: 48px; font-size: 13px; color: var(--text-muted); text-align: center; }
+
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <a class="back" href="./">&larr; Voltar para o Japamala 108 Hooponopono</a>
+
+  <header class="doc-head">
+    <div class="mark">
+      <img src="assets/icon.webp" alt="">
+      <span>Japamala 108 Hooponopono</span>
+    </div>
+
+    <h1>Política de Privacidade do Japamala 108 Hooponopono</h1>
+
+    <div class="doc-meta">
+      <span>Última atualização: <strong>29 de novembro de 2026</strong></span>
+      <span>Pacote: <strong>com.libraniumtech.japamalatemas</strong></span>
+    </div>
+
+    <div class="badges">
+      <span class="badge"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7.5 5.5 11 12 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Sem cadastro ou login</span>
+      <span class="badge"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7.5 5.5 11 12 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> App gratuito</span>
+      <span class="badge"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7.5 5.5 11 12 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> Não coletamos dados pessoais</span>
+    </div>
+  </header>
+
+  <div class="callout">
+    <p><strong>Resumo rápido:</strong> o Japamala 108 Hooponopono é um app gratuito de contagem para ho'oponopono, com temas. Ele não pede cadastro nem login e nós não coletamos dados pessoais. O app usa serviços de terceiros do Google (Google Play Services e Google AdMob, para exibir anúncios), que podem tratar dados técnicos do aparelho, como explicado abaixo. Esta política é separada da do app Japamala 108, porque os dois apps são diferentes.</p>
+  </div>
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">1</span>
+      <h2>Quem somos</h2>
+    </div>
+    <p>Este aplicativo foi desenvolvido por Ricardo Luiz Oliveira Domingues (Libranium Tech) e é oferecido gratuitamente. Esta política vale somente para o app <strong>Japamala 108 Hooponopono</strong> (pacote <code>com.libraniumtech.japamalatemas</code>), disponível na Google Play Store.</p>
+  </section>
+
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">2</span>
+      <h2>Informações que coletamos</h2>
+    </div>
+    <p>O app não exige criação de conta e nós não pedimos nem guardamos seu nome, e-mail, foto ou outros dados pessoais. As informações que você usar no app ficam no seu aparelho e não são enviadas por nós para nenhum servidor.</p>
+  </section>
+
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">3</span>
+      <h2>Serviços de terceiros</h2>
+    </div>
+    <p>O app usa serviços de terceiros que podem coletar informações usadas para identificar o aparelho:</p><ul><li><strong>Google Play Services</strong></li><li><strong>Google AdMob</strong>, que exibe os anúncios do app e pode tratar dados técnicos do aparelho, identificadores (como o ID de publicidade) e o local aproximado, conforme a <a href="https://policies.google.com/privacy">política de privacidade do Google</a>.</li></ul><p>O aparelho e o sistema oferecem formas de limitar isso (por exemplo, "Delimitar o rastreamento de anúncios" nas configurações do Android).</p>
+  </section>
+
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">4</span>
+      <h2>Dados de registro (Log Data)</h2>
+    </div>
+    <p>Quando o app apresenta um erro, produtos de terceiros podem coletar dados técnicos do seu aparelho, como o endereço IP, o modelo, a versão do sistema, a configuração do app no momento do erro e a data e hora de uso. Esses dados servem para corrigir problemas e não identificam você pelo nome.</p>
+  </section>
+
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">5</span>
+      <h2>Cookies</h2>
+    </div>
+    <p>O app não usa cookies de forma explícita. Bibliotecas de terceiros usadas por ele podem usar tecnologias semelhantes para melhorar seus serviços.</p>
+  </section>
+
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">6</span>
+      <h2>Segurança e links para outros sites</h2>
+    </div>
+    <p>Nós valorizamos a sua confiança e procuramos proteger as informações com meios comercialmente aceitáveis, embora nenhum método seja 100% seguro. O app pode ter links para sites de terceiros; não controlamos esses sites e recomendamos ler a política de privacidade de cada um.</p>
+  </section>
+
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">7</span>
+      <h2>Crianças</h2>
+    </div>
+    <p>O app não é direcionado a menores de 13 anos e nós não coletamos, de forma consciente, dados pessoais de crianças. Se você acredita que uma criança nos forneceu dados pessoais, escreva para o contato abaixo e nós os apagaremos.</p>
+  </section>
+
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">8</span>
+      <h2>Alterações nesta política</h2>
+    </div>
+    <p>Se o app passar a coletar algum tipo de dado novo, esta página será atualizada antes da mudança valer, com uma nova data de "última atualização" no topo.</p>
+  </section>
+
+
+  <hr>
+
+  <div class="contact-card">
+    <div>
+      <p class="who">Dúvidas sobre privacidade</p>
+      <a href="mailto:libraniumtech@gmail.com">libraniumtech@gmail.com</a>
+    </div>
+    <p class="muted" style="margin:0; font-size: 14px; max-width: 30ch;">Escreva a qualquer momento com perguntas sobre este app.</p>
+  </div>
+
+  <footer>
+    Japamala 108 Hooponopono · Política de Privacidade
+  </footer>
+
+</div>
+</body>
+</html>
