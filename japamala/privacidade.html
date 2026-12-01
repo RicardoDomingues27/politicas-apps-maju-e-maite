@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de Privacidade — Japamala</title>
-<meta name="description" content="Como o app Japamala trata dados: histórico local, medição anônima de uso (Firebase) e anúncios (AdMob).">
+<meta name="description" content="Como o app Japamala trata dados: histórico local, backup opcional no seu Google Drive, medição anônima de uso (Firebase) e anúncios (AdMob).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Libre+Franklin:wght@400;500;600;700&display=swap">
 <style>
@@ -164,18 +164,18 @@
     <h1>Política de Privacidade do Japamala</h1>
 
     <div class="doc-meta">
-      <span>Última atualização: <strong>27 de setembro de 2026</strong></span>
+      <span>Última atualização: <strong>1 de dezembro de 2026</strong></span>
       <span>Pacote: <strong>com.libraniumtech.japamala108</strong></span>
     </div>
 
     <div class="badges">
       <span class="badge">
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7.5 5.5 11 12 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Sem cadastro ou login
+        Sem cadastro obrigatório
       </span>
       <span class="badge">
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7.5 5.5 11 12 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        Histórico fica só no aparelho
+        Histórico é seu: só no aparelho ou no seu Drive
       </span>
       <span class="badge">
         <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7.5 5.5 11 12 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -189,7 +189,7 @@
       <circle cx="11" cy="11" r="9.25" stroke="var(--accent)" stroke-width="1.5"/>
       <path d="M11 7.2v.01M11 10v4.6" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/>
     </svg>
-    <p><strong>Resumo rápido:</strong> o Japamala não pede cadastro nem login. Suas práticas e seu histórico de contagem ficam só no seu aparelho. Para entender o uso do app e melhorá-lo, usamos uma medição básica e anônima (Google Firebase), que você pode desligar a qualquer momento em Config &rarr; Privacidade. O app mostra um banner de anúncios (Google AdMob) e tem um recurso Premium opcional, pago através da Google Play ou da App Store.</p>
+    <p><strong>Resumo rápido:</strong> o Japamala não exige cadastro nem login. Suas práticas e seu histórico de contagem ficam no seu aparelho; se você quiser, pode guardar uma cópia de segurança no seu próprio Google Drive (opcional), sem que nada fique com a gente. Para entender o uso do app e melhorá-lo, usamos uma medição básica e anônima (Google Firebase), que você pode desligar a qualquer momento em Config &rarr; Privacidade. O app mostra um banner de anúncios (Google AdMob) e tem um recurso Premium opcional, pago através da Google Play ou da App Store.</p>
   </div>
 
   <section>
@@ -205,8 +205,18 @@
       <span class="section-num">2</span>
       <h2>Dados que ficam só no seu aparelho</h2>
     </div>
-    <p>O app não pede nome, e-mail, foto ou qualquer dado pessoal, e não existe criação de conta, login ou conexão com redes sociais.</p>
-    <p>O <strong>histórico de práticas</strong> (quando você contou, quantas repetições, qual mantra ou motivo escolheu) fica guardado só no seu aparelho, em um espaço de configuração do próprio sistema. Isso vale também para os <strong>nomes de práticas personalizadas</strong> que você criar: eles nunca são enviados para fora do aparelho. Você pode apagar esse histórico a qualquer momento (Histórico &rarr; Apagar histórico), e ele some se você desinstalar o app.</p>
+    <p>O app não pede nome, e-mail, foto ou qualquer dado pessoal, e não existe criação de conta nem conexão com redes sociais. O único login do app é opcional e serve apenas para o backup no seu Google Drive (seção 2b).</p>
+    <p>O <strong>histórico de práticas</strong> (quando você contou, quantas repetições, qual mantra ou motivo escolheu) fica guardado só no seu aparelho, em um espaço de configuração do próprio sistema. Isso vale também para os <strong>nomes de práticas personalizadas</strong> que você criar: eles nunca são enviados para fora do aparelho. Você pode apagar esse histórico a qualquer momento (Histórico &rarr; Apagar histórico), e ele some se você desinstalar o app (a menos que você tenha feito uma cópia de segurança, veja a seção 2b).</p>
+  </section>
+
+  <section>
+    <div class="section-head">
+      <span class="section-num">2b</span>
+      <h2>Cópia de segurança (opcional)</h2>
+    </div>
+    <p><strong>Arquivo no aparelho.</strong> No Android 10 ou mais novo, o app guarda sozinho uma cópia do seu histórico e das práticas que você criou num arquivo na pasta <code>Documentos/Japamala</code> do aparelho. Esse arquivo fica só no seu aparelho e permanece lá se você desinstalar o app; ao reinstalar, você pode escolher esse arquivo para recuperar seus dados.</p>
+    <p><strong>Google Drive.</strong> Se você tocar em "Entrar com o Google" em Config &rarr; Backup e restauração, o app pede acesso à <em>pasta escondida do app</em> no seu Drive (permissão <code>drive.appdata</code>, "Ver, criar e excluir os próprios dados de configuração no Google Drive"). Nela ficam apenas o seu histórico de práticas e as práticas personalizadas que você criou, num arquivo de backup. O app <strong>não vê nenhum outro arquivo</strong> do seu Drive, e <strong>nada é enviado ao desenvolvedor</strong>: os dados vão direto do seu aparelho para o seu Drive e só servem para você restaurar o histórico. O backup automático diário só acontece depois que você entra e pode ser desligado na mesma tela. Para apagar tudo, saia da conta no app e remova o acesso em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>; o arquivo de backup também pode ser apagado pelo Drive (Configurações &rarr; Gerenciar apps).</p>
+    <p>O uso e a transferência, para qualquer outro app, das informações recebidas das APIs do Google seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
   </section>
 
   <section>
@@ -254,7 +264,7 @@
       <span class="section-num">7</span>
       <h2>Compartilhamento com terceiros</h2>
     </div>
-    <p>Não vendemos dados. Os únicos serviços que recebem dados técnicos do app são o <strong>Google Analytics para Firebase</strong> (medição anônima de uso), o <strong>Google AdMob</strong> (exibição e medição de anúncios), o <strong>GitHub Pages</strong> (arquivo público de promoções, seção 6) e, quando você compra o Premium, a <strong>Google Play</strong> ou a <strong>App Store</strong> (pagamento).</p>
+    <p>Não vendemos dados. Os únicos serviços que recebem dados técnicos do app são o <strong>Google Analytics para Firebase</strong> (medição anônima de uso), o <strong>Google AdMob</strong> (exibição e medição de anúncios), o <strong>GitHub Pages</strong> (arquivo público de promoções, seção 6), o <strong>Google Drive</strong> da própria pessoa (somente se ela ligar o backup, seção 2b) e, quando você compra o Premium, a <strong>Google Play</strong> ou a <strong>App Store</strong> (pagamento).</p>
   </section>
 
   <section>
