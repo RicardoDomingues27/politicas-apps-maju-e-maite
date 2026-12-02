@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#8fc7ff">
+<title>Jogo da Memória Infantil</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="splash" class="screen">
+  <img class="brand" src="img/logo.webp" alt="Maju e Maitê">
+  <img class="gamelogo" src="img/ui/logo.webp" alt="Jogo da Memória Infantil">
+</main>
+
+<main id="menu" class="screen" hidden>
+  <img class="gamelogo top" src="img/ui/logo.webp" alt="Jogo da Memória Infantil">
+  <div class="menu-grid">
+    <button class="mbtn" id="goMem" aria-label="Jogo da memória"><img src="img/ui2/menu-memoria.webp" alt=""></button>
+    <button class="mbtn" id="goVelha" aria-label="Jogo da velha"><img src="img/ui2/menu-velha.webp" alt=""></button>
+    <button class="mbtn" id="goSombra" aria-label="Qual é a sombra"><img src="img/ui2/menu-sombra.webp" alt=""></button>
+    <button class="mbtn" id="goContar" aria-label="Quantos são"><img src="img/ui2/menu-contar.webp" alt=""></button>
+  </div>
+  <button class="ibtn tl" id="bSnd" aria-label="Música"><svg class="gear" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#2f8cf0" stroke="#fff" stroke-width="4"/><path d="M38 68V30l34-8v38" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="30" cy="69" rx="11" ry="8.500" fill="#fff"/><ellipse cx="64" cy="61" rx="11" ry="8.500" fill="#fff"/></svg><i class="x" id="sndX"></i></button>
+  <button class="ibtn tl2" id="bVoz" aria-label="Falas de ajuda"><svg class="gear" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#2f8cf0" stroke="#fff" stroke-width="4"/><circle cx="36" cy="38" r="14" fill="#fff"/><path d="M15 76c2-26 40-26 42 0z" fill="#fff"/><path d="M60 34q8 9 0 19M70 26q15 17 0 35" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></svg><i class="x"></i></button>
+  <button class="ibtn tr" id="goGate" aria-label="Configurações (área dos pais)"><svg class="gear" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#2f8cf0" stroke="#fff" stroke-width="4"/><g transform="translate(50 50) scale(.82) translate(-50 -50)"><polygon points="78.7,41.1 92.2,41.9 92.2,58.1 78.7,58.9 76.5,64.0 85.6,74.1 74.1,85.6 64.0,76.5 58.9,78.7 58.1,92.2 41.9,92.2 41.1,78.7 36.0,76.5 25.9,85.6 14.4,74.1 23.5,64.0 21.3,58.9 7.8,58.1 7.8,41.9 21.3,41.1 23.5,36.0 14.4,25.9 25.9,14.4 36.0,23.5 41.1,21.3 41.9,7.8 58.1,7.8 58.9,21.3 64.0,23.5 74.1,14.4 85.6,25.9 76.5,36.0" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><circle cx="50" cy="50" r="13" fill="#2f8cf0"/></g></svg></button>
+</main>
+
+<main id="themes" class="screen" hidden>
+  <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
+  <div id="themeGrid" class="island-grid"></div>
+</main>
+
+<main id="levels" class="screen" hidden>
+  <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
+  <img id="levelIsland" class="level-island" src="" alt="">
+  <div class="levels">
+    <button class="lvl" data-pairs="4" aria-label="8 cartas"><img src="img/ui2/nivel-1.webp" alt=""></button>
+    <button class="lvl" data-pairs="6" aria-label="12 cartas"><img src="img/ui2/nivel-2.webp" alt=""></button>
+    <button class="lvl" data-pairs="8" aria-label="16 cartas"><img src="img/ui2/nivel-3.webp" alt=""></button>
+  </div>
+</main>
+
+<main id="game" class="screen" hidden>
+  <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
+  <div class="hud"><span id="hudMoves">0</span></div>
+  <button class="ibtn tr" id="bRestart" aria-label="Embaralhar de novo"><img src="img/ui/refazer.webp" alt=""></button>
+  <div id="board" class="board"></div>
+</main>
+
+<main id="vmode" class="screen" hidden>
+  <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
+  <div class="levels">
+    <button class="lvl" data-mode="2p" aria-label="2 jogadores"><img src="img/ui2/modo-2p.webp" alt=""></button>
+    <button class="lvl" data-mode="easy" aria-label="Contra o aparelho, fácil"><img src="img/ui2/modo-facil.webp" alt=""></button>
+    <button class="lvl" data-mode="hard" aria-label="Contra o aparelho, difícil"><img src="img/ui2/modo-dificil.webp" alt=""></button>
+  </div>
+</main>
+
+<main id="vsets" class="screen" hidden>
+  <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
+  <div id="setGrid" class="set-grid"></div>
+</main>
+
+<main id="velha" class="screen" hidden>
+  <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
+  <div class="vwrap">
+    <div class="vb"><img class="vb-img" src="img/ui3/tabuleiro.webp" alt=""><div id="vboard" class="vcells"></div></div>
+    <div class="vside">
+      <div class="vturn" id="turn"><div class="aro"><img src="img/ui3/aro.webp" alt=""><span class="pc" id="turnPc"></span></div></div>
+      <div class="vscore">
+        <div class="plq"><img src="img/ui3/placar.webp" alt=""><span class="slot s1 pc" id="sc1"></span><span class="slot s2 pc" id="sc2"></span></div>
+        <div class="nums"><span class="nb" id="n1"><img src="img/num/0.webp" alt=""></span><span class="nb" id="n2"><img src="img/num/0.webp" alt=""></span></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<main id="quiz" class="screen" hidden>
+  <button class="ibtn tl" data-back aria-label="Voltar"><img src="img/ui/voltar.webp" alt=""></button>
+  <div class="q-dots" id="qProg"></div>
+  <img class="q-ask" id="qAsk" src="img/ui2/pergunta.webp" alt="">
+  <div class="q-stage" id="qStage"></div>
+  <div class="q-opts" id="qOpts"></div>
+  <img class="q-sad" id="qSad" src="img/ui2/triste.webp" alt="" hidden>
+</main>
+
+<div id="flash" class="flash" hidden></div>
+
+<div id="win" class="overlay" hidden>
+  <div class="win-card">
+    <img class="win-img" id="winImg" src="img/ui2/trofeu.webp" alt="">
+    <div class="win-stars" id="winS"></div>
+    <div class="win-b">
+      <button class="rbtn ok" id="winAgain" aria-label="Jogar de novo"><img src="img/ui/refazer.webp" alt=""></button>
+      <button class="rbtn" id="winHome" aria-label="Início"><img src="img/ui/voltar.webp" alt=""></button>
+    </div>
+  </div>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+</div>
+
+<div id="gate" class="overlay" hidden role="dialog" aria-label="Área dos pais">
+  <div class="gate-card">
+    <div class="gate-tag">Área dos pais</div>
+    <button class="gate-x" id="gateClose" aria-label="Fechar">✕</button>
+    <div class="gate-point" id="gatePoint" aria-hidden="true" hidden>👉</div>
+    <div id="gate1" class="gate-step">
+      <div class="gate-left">
+        <img class="gate-lock" src="img/ui/cadeado.webp" alt="">
+        <div class="gate-p">Para continuar, responda a conta:</div>
+        <div class="gate-q" id="gateQ"></div>
+        <div class="gate-ans" id="gateAns">&nbsp;</div>
+      </div>
+      <div class="keys" id="gateKeys"></div>
+    </div>
+    <div id="gate3" class="gate-step set-step" hidden>
+      <div class="set-title">Configurações</div>
+      <button class="set-row" id="setBuy"><b>Desbloquear tudo</b><span id="setBuyV">Pagamento único</span></button>
+      <button class="set-row" id="setRestore"><b>Restaurar compra</b><span>Já comprei antes</span></button>
+      <button class="set-row" id="setSnd"><b>Música e efeitos</b><span id="setSndV"></span></button>
+      <button class="set-row" id="setVoz"><b>Falas de ajuda</b><span id="setVozV"></span></button>
+      <button class="set-row" id="setPriv"><b>Privacidade</b><span>Ver</span></button>
+      <p class="set-priv" id="privText" hidden>Este jogo não tem anúncios, não pede cadastro e não coleta dados. A compra é feita pela Google Play. Política completa: ricardodomingues27.github.io/politicas-apps-maju-e-maite/jogo-da-velha/privacidade.html</p>
+      <div class="gate-msg" id="setMsg"></div>
+    </div>
+    <div id="gate2" class="gate-step" hidden>
+      <div class="gate-left">
+        <img class="gate-lock" src="img/ui/cadeado.webp" alt="">
+        <div class="gate-h">Desbloquear tudo</div>
+        <ul class="gate-list">
+          <li>Todos os temas, minijogos e peças</li>
+          <li>Pagamento único, sem assinatura</li>
+          <li>Sem anúncios, para sempre</li>
+        </ul>
+      </div>
+      <div class="gate-right">
+        <div class="gate-price" id="gatePrice">R$ 29,90</div>
+        <button class="buy" id="buyBtn">Pagar com a Google Play</button>
+        <button class="restore" id="restoreBtn">Já comprei antes</button>
+        <div class="gate-msg" id="gateMsg"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button id="verBtn" class="ver" aria-label="Versão do jogo. Toque para procurar atualização" hidden><span id="verTxt"></span></button>
+
+<script src="version.js"></script>
+<script src="themes.js"></script>
+<script src="app.js"></script>
+<script src="help.js"></script>
+</body>
+</html>
