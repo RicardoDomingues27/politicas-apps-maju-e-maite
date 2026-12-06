@@ -15,7 +15,7 @@
   button{font:inherit;border:0;cursor:pointer;touch-action:manipulation;color:#fff;font-weight:900}
   .tela{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center}
   [hidden]{display:none!important}
-  .placa{font-weight:900;line-height:1;text-align:center;-webkit-text-stroke:calc(var(--u)*2.2) #fff;paint-order:stroke fill;filter:drop-shadow(0 calc(var(--u)*1.4) 0 rgba(0,60,90,.35))}
+  .placa{font-weight:900;line-height:1;text-align:center;text-shadow:calc(var(--u)*1.15) calc(var(--u)*0.00) 0 #fff,calc(var(--u)*1.06) calc(var(--u)*0.44) 0 #fff,calc(var(--u)*0.81) calc(var(--u)*0.81) 0 #fff,calc(var(--u)*0.44) calc(var(--u)*1.06) 0 #fff,calc(var(--u)*0.00) calc(var(--u)*1.15) 0 #fff,calc(var(--u)*-0.44) calc(var(--u)*1.06) 0 #fff,calc(var(--u)*-0.81) calc(var(--u)*0.81) 0 #fff,calc(var(--u)*-1.06) calc(var(--u)*0.44) 0 #fff,calc(var(--u)*-1.15) calc(var(--u)*0.00) 0 #fff,calc(var(--u)*-1.06) calc(var(--u)*-0.44) 0 #fff,calc(var(--u)*-0.81) calc(var(--u)*-0.81) 0 #fff,calc(var(--u)*-0.44) calc(var(--u)*-1.06) 0 #fff,calc(var(--u)*-0.00) calc(var(--u)*-1.15) 0 #fff,calc(var(--u)*0.44) calc(var(--u)*-1.06) 0 #fff,calc(var(--u)*0.81) calc(var(--u)*-0.81) 0 #fff,calc(var(--u)*1.06) calc(var(--u)*-0.44) 0 #fff;filter:drop-shadow(0 calc(var(--u)*1.4) 0 rgba(0,60,90,.35))}
   #titulo{margin-top:7%;font-size:calc(var(--u)*15);color:#f5870f}
   #titulo span{display:block}
   #titulo .v{color:#37a62c} #titulo .m{color:#8b3fd1} #titulo .o{font-size:.5em;color:#f5870f}
@@ -38,13 +38,13 @@
   @keyframes pula{0%{scale:1}40%{scale:1.45}100%{scale:1}}
   #pontos{position:absolute;top:max(1%,env(safe-area-inset-top));left:50%;margin-left:calc(var(--u)*-18.5)}
   #casa{position:absolute;left:3%;top:max(2.5%,env(safe-area-inset-top));background:rgba(0,30,70,.55);border-radius:50%;width:calc(var(--u)*13);height:calc(var(--u)*13);font-size:calc(var(--u)*7)}
-  #vidas{position:absolute;right:2.5%;top:max(3.2%,env(safe-area-inset-top));font-size:calc(var(--u)*9);color:#ef3340;-webkit-text-stroke:calc(var(--u)*.9) #fff;paint-order:stroke fill}
+  #vidas{position:absolute;right:2.5%;top:max(3.2%,env(safe-area-inset-top));font-size:calc(var(--u)*9);color:#ef3340;text-shadow:calc(var(--u)*0.50) calc(var(--u)*0.00) 0 #fff,calc(var(--u)*0.46) calc(var(--u)*0.19) 0 #fff,calc(var(--u)*0.35) calc(var(--u)*0.35) 0 #fff,calc(var(--u)*0.19) calc(var(--u)*0.46) 0 #fff,calc(var(--u)*0.00) calc(var(--u)*0.50) 0 #fff,calc(var(--u)*-0.19) calc(var(--u)*0.46) 0 #fff,calc(var(--u)*-0.35) calc(var(--u)*0.35) 0 #fff,calc(var(--u)*-0.46) calc(var(--u)*0.19) 0 #fff,calc(var(--u)*-0.50) calc(var(--u)*0.00) 0 #fff,calc(var(--u)*-0.46) calc(var(--u)*-0.19) 0 #fff,calc(var(--u)*-0.35) calc(var(--u)*-0.35) 0 #fff,calc(var(--u)*-0.19) calc(var(--u)*-0.46) 0 #fff,calc(var(--u)*-0.00) calc(var(--u)*-0.50) 0 #fff,calc(var(--u)*0.19) calc(var(--u)*-0.46) 0 #fff,calc(var(--u)*0.35) calc(var(--u)*-0.35) 0 #fff,calc(var(--u)*0.46) calc(var(--u)*-0.19) 0 #fff}
   #vidas i{font-style:normal} #vidas i.foi{color:#9fb2bd}
   #chamada{position:absolute;top:20.5%;font-size:calc(var(--u)*21)}
   #chamada.v{color:#37a62c} #chamada.m{color:#8b3fd1} #chamada.aviso{color:#f5870f;font-size:calc(var(--u)*13)}
   #chamada.entra{animation:entra .22s ease-out}
   @keyframes entra{0%{transform:scale(.3)}70%{transform:scale(1.12)}100%{transform:none}}
-  #marca{position:absolute;top:39%;font-size:calc(var(--u)*16);-webkit-text-stroke:calc(var(--u)*1.6) #fff;paint-order:stroke fill;font-weight:900;opacity:0}
+  #marca{position:absolute;top:39%;font-size:calc(var(--u)*16);text-shadow:calc(var(--u)*0.85) calc(var(--u)*0.00) 0 #fff,calc(var(--u)*0.79) calc(var(--u)*0.33) 0 #fff,calc(var(--u)*0.60) calc(var(--u)*0.60) 0 #fff,calc(var(--u)*0.33) calc(var(--u)*0.79) 0 #fff,calc(var(--u)*0.00) calc(var(--u)*0.85) 0 #fff,calc(var(--u)*-0.33) calc(var(--u)*0.79) 0 #fff,calc(var(--u)*-0.60) calc(var(--u)*0.60) 0 #fff,calc(var(--u)*-0.79) calc(var(--u)*0.33) 0 #fff,calc(var(--u)*-0.85) calc(var(--u)*0.00) 0 #fff,calc(var(--u)*-0.79) calc(var(--u)*-0.33) 0 #fff,calc(var(--u)*-0.60) calc(var(--u)*-0.60) 0 #fff,calc(var(--u)*-0.33) calc(var(--u)*-0.79) 0 #fff,calc(var(--u)*-0.00) calc(var(--u)*-0.85) 0 #fff,calc(var(--u)*0.33) calc(var(--u)*-0.79) 0 #fff,calc(var(--u)*0.60) calc(var(--u)*-0.60) 0 #fff,calc(var(--u)*0.79) calc(var(--u)*-0.33) 0 #fff;font-weight:900;opacity:0}
   #marca.on{animation:marca .6s ease-out}
   @keyframes marca{0%{opacity:0;transform:scale(.4)}30%,75%{opacity:1;transform:scale(1)}100%{opacity:0}}
   #tempo{position:absolute;top:33.5%;width:60%;height:calc(var(--u)*3.6);background:rgba(255,255,255,.75);border:calc(var(--u)*.7) solid #fff;border-radius:99px;overflow:hidden}
@@ -76,7 +76,7 @@
   #conta{font-size:calc(var(--u)*18);color:#ffc61a}
   #fechar{position:absolute;right:4%;top:max(3%,env(safe-area-inset-top));width:calc(var(--u)*13);height:calc(var(--u)*13);border-radius:50%;background:#fff;color:#111;font-size:calc(var(--u)*7);padding:0}
   /* iPad (tela mais larga): botões um pouco menores para não cobrir os bichinhos */
-  @media (min-aspect-ratio: 3/5){
+  @media (min-aspect-ratio: 27/50){
     #jogar{width:calc(var(--u)*56);margin-left:calc(var(--u)*-28)}
   }
 </style>
@@ -307,13 +307,13 @@ Cena.iniciar($('cena'), ARTE);
 const IDIOMAS = {
   pt: { html: 'pt-BR', nome: 'Vivo ou Morto', titulo: ['VIVO', 'ou', 'MORTO'], vivo: 'VIVO!', morto: 'MORTO!', aviso: 'Siga a voz!', opa: 'OPA!',
         novo: 'Novo recorde!', recorde: 'Recorde: ', jogar: 'Jogar', denovo: 'Jogar de novo', inicio: 'Início', botao: 'Levantar ou abaixar', musica: 'Música',
-        ofTitulo: 'Jogue sem propagandas!', ofTexto: 'Pague uma vez só e jogue quanto quiser.', comprar: 'Comprar por R$ 4,90', assistir: '▶ Assistir vídeo', video: 'Aqui entra o vídeo da propaganda (teste)', fechar: 'Fechar', teste: 'Versão de teste: nada é cobrado.' },
+        ofTitulo: 'Jogue sem propagandas!', ofTexto: 'Pague uma vez só e jogue quanto quiser.', comprar: 'Comprar por R$ 4,90', assistir: '▶ Assistir vídeo', video: 'Aqui entra o vídeo da propaganda (teste)', fechar: 'Fechar', teste: 'Versão de teste: nada é cobrado.', por: 'Comprar por ' },
   en: { html: 'en', nome: 'Up or Down', titulo: ['UP', 'or', 'DOWN'], vivo: 'UP!', morto: 'DOWN!', aviso: 'Listen up!', opa: 'OOPS!',
         novo: 'New record!', recorde: 'Best: ', jogar: 'Play', denovo: 'Play again', inicio: 'Home', botao: 'Up or down', musica: 'Music',
-        ofTitulo: 'Play without ads!', ofTexto: 'Pay once and play as much as you like.', comprar: 'Buy for $0.99', assistir: '▶ Watch a video', video: 'The ad video goes here (test)', fechar: 'Close', teste: 'Test version: nothing is charged.' },
+        ofTitulo: 'Play without ads!', ofTexto: 'Pay once and play as much as you like.', comprar: 'Buy for $0.99', assistir: '▶ Watch a video', video: 'The ad video goes here (test)', fechar: 'Close', teste: 'Test version: nothing is charged.', por: 'Buy for ' },
   es: { html: 'es', nome: 'Arriba o Abajo', titulo: ['ARRIBA', 'o', 'ABAJO'], vivo: '¡ARRIBA!', morto: '¡ABAJO!', aviso: '¡Escucha!', opa: '¡UPS!',
         novo: '¡Nuevo récord!', recorde: 'Récord: ', jogar: 'Jugar', denovo: 'Jugar otra vez', inicio: 'Inicio', botao: 'Subir o bajar', musica: 'Música',
-        ofTitulo: '¡Juega sin anuncios!', ofTexto: 'Paga una sola vez y juega todo lo que quieras.', comprar: 'Comprar por US$ 0,99', assistir: '▶ Ver un video', video: 'Aquí va el video del anuncio (prueba)', fechar: 'Cerrar', teste: 'Versión de prueba: no se cobra nada.' },
+        ofTitulo: '¡Juega sin anuncios!', ofTexto: 'Paga una sola vez y juega todo lo que quieras.', comprar: 'Comprar por US$ 0,99', assistir: '▶ Ver un video', video: 'Aquí va el video del anuncio (prueba)', fechar: 'Cerrar', teste: 'Versión de prueba: no se cobra nada.', por: 'Comprar por ' },
 };
 const doAparelho = (navigator.language || 'pt').slice(0, 2);
 let idioma = localStorage.getItem('vivomorto_idioma') || (doAparelho === 'pt' || doAparelho === 'es' ? doAparelho : 'en');
@@ -325,8 +325,8 @@ function usarIdioma(i) {
   [...$('titulo').children].forEach((s, n) => s.textContent = T.titulo[n]);
   $('opa').textContent = T.opa;
   for (const [id, chave] of [['jogar', 'jogar'], ['denovo', 'denovo'], ['casa', 'inicio'], ['inicio2', 'inicio'], ['alavanca', 'botao'], ['musica', 'musica']]) $(id).setAttribute('aria-label', T[chave]);
-  $('of-titulo').textContent = T.ofTitulo; $('of-texto').textContent = T.ofTexto; $('comprar').textContent = T.comprar;
-  $('assistir').textContent = T.assistir; $('of-teste').textContent = T.teste; $('vi-texto').textContent = T.video; $('fechar').setAttribute('aria-label', T.fechar);
+  $('of-titulo').textContent = T.ofTitulo; $('of-texto').textContent = T.ofTexto; textoComprar();
+  $('assistir').textContent = T.assistir; $('of-teste').textContent = window.App ? '' : T.teste; $('vi-texto').textContent = T.video; $('fechar').setAttribute('aria-label', T.fechar);
   for (const b of $('idiomas').children) b.setAttribute('aria-pressed', b.dataset.i === i);
 }
 
@@ -496,12 +496,22 @@ function liberar() {
   localStorage.setItem('vivomorto_partidas', 0);
   const acao = depois || irInicio; depois = null; acao();
 }
-function comprar() {                 // no app, aqui entra a compra da loja
-  localStorage.setItem('vivomorto_comprado', 'sim');
-  liberar();
+const NATIVO = !!window.App;           // dentro do app Android: a loja e o anúncio são do app
+let precoLoja = '', esperandoVideo = false;
+function comprar() {
+  if (NATIVO) return window.App.postMessage('comprar');
+  window.appComprado();                // web: só simula
 }
-function assistir() {                // no app, aqui entra o vídeo do anúncio
-  ligarSom(); canalMusica.gain.cancelScheduledValues(ctx.currentTime); canalMusica.gain.value = 0;
+function silencio(sim) {
+  if (!ctx) return;
+  canalMusica.gain.cancelScheduledValues(ctx.currentTime); canalMusica.gain.value = sim || !comMusica ? 0 : VOLUME;
+}
+function assistir() {
+  ligarSom(); silencio(true);
+  if (NATIVO) {                        // o app mostra o vídeo e responde em appVideo()
+    if (!esperandoVideo) { esperandoVideo = true; window.App.postMessage('assistir'); }
+    return;
+  }
   mostrar('video'); $('fechar').hidden = true;
   let resta = 5; $('conta').textContent = resta;
   relogio = setInterval(() => {
@@ -509,10 +519,27 @@ function assistir() {                // no app, aqui entra o vídeo do anúncio
     if (!resta) { clearInterval(relogio); $('fechar').hidden = false; }
   }, 1000);
 }
-function fecharVideo() {
-  clearInterval(relogio); canalMusica.gain.value = comMusica ? VOLUME : 0;
-  liberar();
-}
+function fecharVideo() { clearInterval(relogio); silencio(false); liberar(); }
+/* chamadas feitas pelo app */
+window.appVideo = liberado => {        // true: viu o vídeo (ou não havia anúncio para mostrar)
+  esperandoVideo = false; silencio(false);
+  if (liberado) liberar();
+};
+window.appComprado = () => {
+  localStorage.setItem('vivomorto_comprado', 'sim');
+  if (!$('oferta').hidden) liberar();
+};
+window.appPreco = preco => { precoLoja = preco; textoComprar(); };
+window.appVoltar = () => {             // botão voltar do Android
+  if ($('inicio').hidden && $('oferta').hidden) { irInicio(); return true; }
+  return false;
+};
+window.appPausa = sim => {
+  if (!sim) { if (ctx) ctx.resume(); return; }
+  if (J && !$('partida').hidden) irInicio();
+  if (ctx) ctx.suspend();
+};
+function textoComprar() { $('comprar').textContent = precoLoja ? T.por + precoLoja : T.comprar; }
 function irInicio() { limpar(); J = null; mostrar('inicio'); pose(true); andamento(1); }
 
 $('alavanca').addEventListener('pointerdown', e => {
@@ -542,6 +569,7 @@ for (const b of $('idiomas').children) b.onclick = () => {
   ligarSom(); falar('ho');
 };
 usarIdioma(idioma);
+if (NATIVO) window.App.postMessage('pronto');
 // o toque em qualquer botão do início já liga a música
 document.addEventListener('pointerdown', ligarSom, { once: true });
 // saiu da tela: para tudo, sem perder vidas sozinho
