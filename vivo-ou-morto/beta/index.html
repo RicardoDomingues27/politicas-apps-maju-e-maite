@@ -75,6 +75,11 @@
   #video .quadro-ad{width:86%;aspect-ratio:9/12;border:calc(var(--u)*1) dashed #667;border-radius:calc(var(--u)*4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*5);font-size:calc(var(--u)*6);padding:0 6%;box-sizing:border-box}
   #conta{font-size:calc(var(--u)*18);color:#ffc61a}
   #fechar{position:absolute;right:4%;top:max(3%,env(safe-area-inset-top));width:calc(var(--u)*13);height:calc(var(--u)*13);border-radius:50%;background:#fff;color:#111;font-size:calc(var(--u)*7);padding:0}
+  #priv{position:absolute;left:3%;top:max(2.5%,env(safe-area-inset-top));background:rgba(0,30,70,.55);border-radius:99px;padding:calc(var(--u)*1.6) calc(var(--u)*3);font-size:calc(var(--u)*3.4);font-weight:700}
+  #privacidade{justify-content:center;gap:calc(var(--u)*5);background:rgba(8,14,56,.95);z-index:5;text-align:center}
+  #privacidade h2{margin:0;font-size:calc(var(--u)*7)}
+  #privacidade p{margin:0;max-width:84%;font-size:calc(var(--u)*4.2);line-height:1.5}
+  #priv-ok{background:#2fa536;border:calc(var(--u)*1) solid #fff;border-radius:99px;padding:calc(var(--u)*2.4) calc(var(--u)*9);font-size:calc(var(--u)*6)}
   /* iPad (tela mais larga): botões um pouco menores para não cobrir os bichinhos */
   @media (min-aspect-ratio: 27/50){
     #jogar{width:calc(var(--u)*56);margin-left:calc(var(--u)*-28)}
@@ -93,6 +98,7 @@
       <button data-i="en" aria-label="English">🇺🇸</button>
       <button data-i="es" aria-label="Español">🇪🇸</button>
     </div>
+    <button id="priv"></button>
   </section>
 
   <section class="tela" id="partida" hidden>
@@ -125,6 +131,12 @@
     <div class="quadro-ad"><span id="vi-texto"></span><b id="conta"></b></div>
   </section>
   <button id="musica" aria-label="Música">🎵</button>
+  <section class="tela" id="privacidade" hidden>
+    <h2 id="priv-titulo"></h2>
+    <p id="priv-texto"></p>
+    <p>libraniumtech.com.br/politicas-apps-maju-e-maite/<br>vivo-ou-morto/privacidade.html<br>libraniumtech@gmail.com</p>
+    <button id="priv-ok">OK</button>
+  </section>
 </main>
 <script>
 // Praça de Natal em falso 3D: cenário pintado em camadas + bichinhos recortados. Interface em window.Cena.
@@ -307,13 +319,16 @@ Cena.iniciar($('cena'), ARTE);
 const IDIOMAS = {
   pt: { html: 'pt-BR', nome: 'Vivo ou Morto', titulo: ['VIVO', 'ou', 'MORTO'], vivo: 'VIVO!', morto: 'MORTO!', aviso: 'Siga a voz!', opa: 'OPA!',
         novo: 'Novo recorde!', recorde: 'Recorde: ', jogar: 'Jogar', denovo: 'Jogar de novo', inicio: 'Início', botao: 'Levantar ou abaixar', musica: 'Música',
-        ofTitulo: 'Jogue sem propagandas!', ofTexto: 'Pague uma vez só e jogue quanto quiser.', comprar: 'Comprar por R$ 4,90', assistir: '▶ Assistir vídeo', video: 'Aqui entra o vídeo da propaganda (teste)', fechar: 'Fechar', teste: 'Versão de teste: nada é cobrado.', por: 'Comprar por ' },
+        ofTitulo: 'Jogue sem propagandas!', ofTexto: 'Pague uma vez só e jogue quanto quiser.', comprar: 'Comprar por R$ 4,90', assistir: '▶ Assistir vídeo', video: 'Aqui entra o vídeo da propaganda (teste)', fechar: 'Fechar', teste: 'Versão de teste: nada é cobrado.', por: 'Comprar por ',
+        priv: 'Privacidade', privTexto: 'O jogo não pede cadastro nem dados pessoais. Recorde e idioma ficam só no aparelho. Os vídeos de propaganda são do Google AdMob, marcados para crianças e sem anúncios personalizados; o Google pode tratar dados técnicos do aparelho para exibi-los. Compras são feitas pelo Google Play.' },
   en: { html: 'en', nome: 'Up or Down', titulo: ['UP', 'or', 'DOWN'], vivo: 'UP!', morto: 'DOWN!', aviso: 'Listen up!', opa: 'OOPS!',
         novo: 'New record!', recorde: 'Best: ', jogar: 'Play', denovo: 'Play again', inicio: 'Home', botao: 'Up or down', musica: 'Music',
-        ofTitulo: 'Play without ads!', ofTexto: 'Pay once and play as much as you like.', comprar: 'Buy for $0.99', assistir: '▶ Watch a video', video: 'The ad video goes here (test)', fechar: 'Close', teste: 'Test version: nothing is charged.', por: 'Buy for ' },
+        ofTitulo: 'Play without ads!', ofTexto: 'Pay once and play as much as you like.', comprar: 'Buy for $0.99', assistir: '▶ Watch a video', video: 'The ad video goes here (test)', fechar: 'Close', teste: 'Test version: nothing is charged.', por: 'Buy for ',
+        priv: 'Privacy', privTexto: 'No sign-up and no personal data requested. Your record and language stay on this device. Ad videos come from Google AdMob, flagged as child-directed with no personalized ads; Google may process technical device data to show them. Purchases are handled by Google Play.' },
   es: { html: 'es', nome: 'Arriba o Abajo', titulo: ['ARRIBA', 'o', 'ABAJO'], vivo: '¡ARRIBA!', morto: '¡ABAJO!', aviso: '¡Escucha!', opa: '¡UPS!',
         novo: '¡Nuevo récord!', recorde: 'Récord: ', jogar: 'Jugar', denovo: 'Jugar otra vez', inicio: 'Inicio', botao: 'Subir o bajar', musica: 'Música',
-        ofTitulo: '¡Juega sin anuncios!', ofTexto: 'Paga una sola vez y juega todo lo que quieras.', comprar: 'Comprar por US$ 0,99', assistir: '▶ Ver un video', video: 'Aquí va el video del anuncio (prueba)', fechar: 'Cerrar', teste: 'Versión de prueba: no se cobra nada.', por: 'Comprar por ' },
+        ofTitulo: '¡Juega sin anuncios!', ofTexto: 'Paga una sola vez y juega todo lo que quieras.', comprar: 'Comprar por US$ 0,99', assistir: '▶ Ver un video', video: 'Aquí va el video del anuncio (prueba)', fechar: 'Cerrar', teste: 'Versión de prueba: no se cobra nada.', por: 'Comprar por ',
+        priv: 'Privacidad', privTexto: 'El juego no pide registro ni datos personales. El récord y el idioma quedan solo en el aparato. Los videos de publicidad son de Google AdMob, marcados para niños y sin anuncios personalizados; Google puede tratar datos técnicos del aparato para mostrarlos. Las compras se hacen en Google Play.' },
 };
 const doAparelho = (navigator.language || 'pt').slice(0, 2);
 let idioma = localStorage.getItem('vivomorto_idioma') || (doAparelho === 'pt' || doAparelho === 'es' ? doAparelho : 'en');
@@ -328,6 +343,7 @@ function usarIdioma(i) {
   $('of-titulo').textContent = T.ofTitulo; $('of-texto').textContent = T.ofTexto; textoComprar();
   $('assistir').textContent = T.assistir; $('of-teste').textContent = window.App ? '' : T.teste; $('vi-texto').textContent = T.video; $('fechar').setAttribute('aria-label', T.fechar);
   for (const b of $('idiomas').children) b.setAttribute('aria-pressed', b.dataset.i === i);
+  $('priv').textContent = $('priv-titulo').textContent = T.priv; $('priv-texto').textContent = T.privTexto;
 }
 
 /* ---------- som ---------- */
@@ -531,6 +547,7 @@ window.appComprado = () => {
 };
 window.appPreco = preco => { precoLoja = preco; textoComprar(); };
 window.appVoltar = () => {             // botão voltar do Android
+  if (!$('privacidade').hidden) { $('privacidade').hidden = true; return true; }
   if ($('inicio').hidden && $('oferta').hidden) { irInicio(); return true; }
   return false;
 };
@@ -560,6 +577,8 @@ $('musica').onclick = () => {
 $('musica').textContent = comMusica ? '🎵' : '🔇';
 $('jogar').onclick = $('denovo').onclick = () => seguir(comecar);
 $('casa').onclick = irInicio;
+$('priv').onclick = () => $('privacidade').hidden = false;
+$('priv-ok').onclick = () => $('privacidade').hidden = true;
 $('inicio2').onclick = () => seguir(irInicio);
 $('comprar').onclick = comprar;
 $('assistir').onclick = assistir;
