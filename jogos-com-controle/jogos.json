@@ -11,7 +11,15 @@
    "controle": "",
    "nosso": true,
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphazjkEFoI6tOM_-YvZSQmOVBprLOcaFgdqVUwJnIjuw-prU2np3K5ideWhY6z2aOB27WpwYc8aZqitZ_a4CCiT-AqEeMND-=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYvk27fgchZXrPl8hjM-JJXj_5ixSaQp8ORf-kFj8HkvLKyLtDtb3k0tDvyHQvsRHQHpq92YyYouOCZq20Bv7eYaF5VRyc=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbGvNJ-w4oYs_XIksjHaYsV9uoiBZdJglhZ29FtWW-OGXOfiqlHfZ6R3b9zzoYzCR-0MGd1y7saNJ4EnStnsZJ9vxTIDg=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYUFQEmhBm91mCAL2klZgmxETQH4jn5RasswD23d15___oo4_qpRbucW6JLnei8hvOTTjIXSyHQ4Smf66K3NblWm_mjxw=w720"
+   ],
+   "descricao": "",
+   "video": ""
   },
   {
    "id": "com.libraniumtech.nova_chronicles",
@@ -26,7 +34,16 @@
    "controle": "s",
    "nosso": true,
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbb4iVJdKdY6pug8nVX1c_r1kV5E3a-lMJL03JaGtytIEedaeAX9hKfkSVT0I_aTDe7xUXDbyBGeRGGwvkcyUzMC9M5Bw=w720"
+   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbb4iVJdKdY6pug8nVX1c_r1kV5E3a-lMJL03JaGtytIEedaeAX9hKfkSVT0I_aTDe7xUXDbyBGeRGGwvkcyUzMC9M5Bw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbb4iVJdKdY6pug8nVX1c_r1kV5E3a-lMJL03JaGtytIEedaeAX9hKfkSVT0I_aTDe7xUXDbyBGeRGGwvkcyUzMC9M5Bw=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphahMKeAuD5Sf2HPdo5_WgbTPZxkasm8EOaTl7kM-srbYK1NnvL6LgFbspH2M6blHvvsBG2OdLYo8S-kguXEi6tzI8CeB5w=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha9Y4V-kUIXRn0RPVfus9LdphAoK6vGd6PVEwRMe4dcaP4h2Kq0WXjkaqSh6xaXI-tSgF9fLL6T0wGAYq6efTozkJq3JplI=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbKrMkBBDB8yIT8ifZelayslBee3EQ9XkG9-sC4YRlBFeAMi7F6EgOC-_t0bmDCEGTeXLAeh1G3WzNdaEc_sHYpGiOYa2Kp=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYbOUd2MScl3hZEOE1v7ZWZjPNQkx2G4rpwbfIMX88hTAL0FRdxIiJHv4_L17glkCQnnNzVZXmPNtEY9dZkdSSy3qfzCF4=w720"
+   ],
+   "descricao": "",
+   "video": "bxyrSnsjIUQ"
   },
   {
    "id": "com.activision.callofduty.shooter",
@@ -39,7 +56,16 @@
    ],
    "controle": "j",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/J5LrIuxrJr3MGEbPJEpy2QeYkwmkeLkjIuZwvN_W8f8T08CSyBpz8AeLrbl4LPlX9VBf2scBVJUYfON0qD4W5VY=w720"
+   "capa": "https://play-lh.googleusercontent.com/J5LrIuxrJr3MGEbPJEpy2QeYkwmkeLkjIuZwvN_W8f8T08CSyBpz8AeLrbl4LPlX9VBf2scBVJUYfON0qD4W5VY=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/J5LrIuxrJr3MGEbPJEpy2QeYkwmkeLkjIuZwvN_W8f8T08CSyBpz8AeLrbl4LPlX9VBf2scBVJUYfON0qD4W5VY=w720",
+    "https://play-lh.googleusercontent.com/EmfRiRGbUfDo61-lPRk7bcmlzdDdzbnSo2aFA_j-C-vCojOPBEYG0-RLgJKkjwGgk8HDbVWujIAtrfFfQxMA8A=w720",
+    "https://play-lh.googleusercontent.com/uPSTNV2_eWdS-GbJYjSyWedHkg7XY-ednks0AxSYKIZurMi8fA0ACrDp6TYRDPA507Cqqdkyg1eipZQRWiGfRg=w720",
+    "https://play-lh.googleusercontent.com/TTJukQTIDOe5wluzdMuYRt3Py2_QpQDuv2t2m3gSuvtD8TsVgse_T3XEL2yisJlFig7q9FR0vQZUYYpjNbe6=w720",
+    "https://play-lh.googleusercontent.com/vg5GxkSsv9aPE-kFmU3y_vpU6MZeeJyn2X4S_UDQZejuoBKQ--_tYb7V0LZ4dHygVi33Iq8qSuGxNbiPIBFkvgg=w720"
+   ],
+   "descricao": "",
+   "video": "mS1CabEQu3I"
   },
   {
    "id": "com.epicgames.fortnite",
@@ -52,7 +78,16 @@
    ],
    "controle": "j",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbJPGfU0UpSWJbXLqXDXRBkEcXLqacyxN6TyQLfON0noSR9Euk9lbtTtkDMt9E6N9h-v0R9MemwySYxyOP3DahNKjPGSnk=w720"
+   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbJPGfU0UpSWJbXLqXDXRBkEcXLqacyxN6TyQLfON0noSR9Euk9lbtTtkDMt9E6N9h-v0R9MemwySYxyOP3DahNKjPGSnk=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbJPGfU0UpSWJbXLqXDXRBkEcXLqacyxN6TyQLfON0noSR9Euk9lbtTtkDMt9E6N9h-v0R9MemwySYxyOP3DahNKjPGSnk=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb6oQAkvRZkgE95iZfgq11Ea9RhBAXTNvSB95MPmll9k2iGq7vttd49u5z210t0RmKiHyUe0py9WujqsvfXur9k5p4FuEqJ=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYXC974NnZCn3_Qbpt19xGJ97kbQOvp3tBPGlOPWCM3Zkgv32VJdAZKsesHN5-f90z9be26W1npyyJpmhogNC1ZAG9B4WM=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphalKS_kqZTeV2tbACmYIZIi8ZGkjARrPP24Dl_XQmLXSOt7CbQTPhpdW2nSmOK4ePOTrXVdQCWRI9s5bdlzS3ji84K3qRM=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphafXpp_g2FAt2jyQdaPsor2Cqip2hf4ywsv2Mg-QOv5LVRhlHwFR8Pkdd1JAmpBuykleqyN57_u57GY_JxmUGSvGM8Ubhe1=w720"
+   ],
+   "descricao": "",
+   "video": "oREabp7ZcfU"
   },
   {
    "id": "com.netease.g108na",
@@ -66,7 +101,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/bAhxTz_s_Q_iRpLqrRY2hIWQTUIfar8nzsjwp5pTVOmJ3VlVo58u_eaeM2JJSdBUaKSb-qL2XxSPujU72M6TAw=w720"
+   "capa": "https://play-lh.googleusercontent.com/bAhxTz_s_Q_iRpLqrRY2hIWQTUIfar8nzsjwp5pTVOmJ3VlVo58u_eaeM2JJSdBUaKSb-qL2XxSPujU72M6TAw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/bAhxTz_s_Q_iRpLqrRY2hIWQTUIfar8nzsjwp5pTVOmJ3VlVo58u_eaeM2JJSdBUaKSb-qL2XxSPujU72M6TAw=w720",
+    "https://play-lh.googleusercontent.com/NvPXBTJRl4hS935hwYjoeuXA8nBGW9Ee7ldioGu0RxdIb5cUPFes_fGkBQZAc51xm4OtgPe-Hi6y-Jpxe_ZqbBg=w720",
+    "https://play-lh.googleusercontent.com/pso6ufW2CNZYsWX31KHT4_Rti3DTAaql3b7O8UhLs0riJCZ2Twg2twbUfnhOySKw1YZl0ZuHdOaJvjudPJLS=w720",
+    "https://play-lh.googleusercontent.com/KwxhWZXwhuOnzp6V5qV5h21IE0HbK3IZYy2yii5yRBFdPnE-fIEJOrQx3nK4b1ISCl-g9YC3pL_j_txE2Q2cobs=w720",
+    "https://play-lh.googleusercontent.com/8qlHWet1lTby6VfpO2mEQsD2wIcWBZECukJT87LB5P0wE2I0x8MYzy08N3m1SUMjw4GsFSOO_P04YaKYj0MOmg=w720"
+   ],
+   "descricao": "",
+   "video": "4dRgumOJfn0"
   },
   {
    "id": "com.netease.newspike",
@@ -79,7 +123,16 @@
    ],
    "controle": "j",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbc3pp96aCRK4NLb040KCs2bjqiXiH70Smu4lGRTdzJX6kWjgiP-emERgoq18OJ_rDN55r0oePUkpxGT8ULq_ckZKaxI9I=w720"
+   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbc3pp96aCRK4NLb040KCs2bjqiXiH70Smu4lGRTdzJX6kWjgiP-emERgoq18OJ_rDN55r0oePUkpxGT8ULq_ckZKaxI9I=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbc3pp96aCRK4NLb040KCs2bjqiXiH70Smu4lGRTdzJX6kWjgiP-emERgoq18OJ_rDN55r0oePUkpxGT8ULq_ckZKaxI9I=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ6t5xeaGAf-NXJAX2FfJich-TtBHoHF13hiHGIkz3zvLBY4Zy_kszsyjRdgU6UINJtFPISFlnYWdUhmBrd_e62HwVDTQ=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYTokAfAbTbitjm07-cacp8twkReZREr7aMGSyDqNUIZVfyubP5PCoibKwoUSv5wYeqtn5O2Kt09P2FGm00z3kjhmZqe7w=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZaI6Wz26euiftrRwzKu1-uGLyhWipie6yC-wKGAk08mbRTBQd1m7CreSMETuS_gS2YkcICUXxuJAlXTtmeMxPEumhz7lE=w720",
+    "https://play-lh.googleusercontent.com/y6a4oH-I4yVNxtX9uqjra5pFvwB3whMvzlYVRgBpSTXq_GczsPR4W6EqSCbDQuR2f1Av_3NIz3S4w473PVkw1A=w720"
+   ],
+   "descricao": "",
+   "video": "WlDZ7gQtQlw"
   },
   {
    "id": "com.miraclegames.farlight84",
@@ -92,7 +145,16 @@
    ],
    "controle": "j",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/lzCSLNigDYuQt2TYrqvIX_ijA-OsjxC8S4fLo6vGf9N31oP2KchiToaqBYUhjbzcmBfpjU5EbbMTSR_jxre4=w720"
+   "capa": "https://play-lh.googleusercontent.com/lzCSLNigDYuQt2TYrqvIX_ijA-OsjxC8S4fLo6vGf9N31oP2KchiToaqBYUhjbzcmBfpjU5EbbMTSR_jxre4=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/lzCSLNigDYuQt2TYrqvIX_ijA-OsjxC8S4fLo6vGf9N31oP2KchiToaqBYUhjbzcmBfpjU5EbbMTSR_jxre4=w720",
+    "https://play-lh.googleusercontent.com/bOs1p6S4Kl0nAxuoITSHxrQupbHNG_Z_cXzljuWr4_-Li4sU5bm0I1AHZozhcFJOC6HQ5QJSB1b0PvUe6koSiQ=w720",
+    "https://play-lh.googleusercontent.com/HOIRtQUb6Z1cWc7xmcIk35OUQHy-6nyRTCVBDoT-zTzece2IID1hXtABhfk0tRUBIzy8bKdrof1Xk_40r8fw=w720",
+    "https://play-lh.googleusercontent.com/Ta-bASrOupPUjdojqzulxwLmxtAHyie9dJvhmSccXoYbYjj6udAYI0lZ6upsOq8vmLAnNGOzFd8FFAOVgXWz4A=w720",
+    "https://play-lh.googleusercontent.com/Pqvd_bXLl0evYohIqFDdjw6K51f93Tgnp9SfZKIB3vjthHdwEDw5frRH7KLDmd4lWywmdq1roBNwSR244ALy=w720"
+   ],
+   "descricao": "",
+   "video": "4dRgumOJfn0"
   },
   {
    "id": "com.digitalextremes.warframemobile",
@@ -105,7 +167,16 @@
    ],
    "controle": "j",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/PB5Kt_SzuV5rxZ2KVfi8pT1KDhRuy-Vjy7ZIuaY5vO5uRFf6alYFow_d5PjZXwMY33ixG5n9WkW2lRaxFjX8lQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/PB5Kt_SzuV5rxZ2KVfi8pT1KDhRuy-Vjy7ZIuaY5vO5uRFf6alYFow_d5PjZXwMY33ixG5n9WkW2lRaxFjX8lQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/PB5Kt_SzuV5rxZ2KVfi8pT1KDhRuy-Vjy7ZIuaY5vO5uRFf6alYFow_d5PjZXwMY33ixG5n9WkW2lRaxFjX8lQ=w720",
+    "https://play-lh.googleusercontent.com/1xWi0K23AZRv-nV-nq6bQVH5CS5P2e9Cc0kbKuX0igA5DjjrwIOw8LzloWvqSOC1WGYmFELV39OHv_Y_tMEh=w720",
+    "https://play-lh.googleusercontent.com/eXRAFUwvXOdELzPam7BxEEQWFSODwLiMls5tZMfK9zXrZTGhEJaSqQAC-OY9XV09MHfCL7ghBMaM5rlVgEUGKeU=w720",
+    "https://play-lh.googleusercontent.com/Doe4SFO-2H8859uVae2Nkx4qo72u72856t2kGQTNDrYD6NZdeepj0YH_Ru0EJQ3Jq6C_HJysG1-FNYYjliPS8Q=w720",
+    "https://play-lh.googleusercontent.com/aMOo8MduncY_CpXCkkCDLcyZxIGbN1WXOIxYKx_Wa4PJ8g4_PPopFSDVmch3lN81Zc5RmlP6HN3g_5b5_xAd7A=w720"
+   ],
+   "descricao": "",
+   "video": "tye1ROxhJEE"
   },
   {
    "id": "com.ubisoft.the.division.mobile.combat.shooting.open.world.rpg",
@@ -118,7 +189,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/8f19Sw8zvj-Ivh5kmvkj3Xs7NWSrWZNol6Go0789sn7y9eDgQxOO1G2rH9CXpLjIL9TIbIaudEogq-LR9v8W=w720"
+   "capa": "https://play-lh.googleusercontent.com/8f19Sw8zvj-Ivh5kmvkj3Xs7NWSrWZNol6Go0789sn7y9eDgQxOO1G2rH9CXpLjIL9TIbIaudEogq-LR9v8W=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/8f19Sw8zvj-Ivh5kmvkj3Xs7NWSrWZNol6Go0789sn7y9eDgQxOO1G2rH9CXpLjIL9TIbIaudEogq-LR9v8W=w720",
+    "https://play-lh.googleusercontent.com/qyn-SxFFY5bd9OjJ8uwGnsdPfr8CHO_r8bdRvodvwZFfaI57hDCneP45rMNiYlx3mqPTVD4v83DfTqgKJGJ6r3E=w720",
+    "https://play-lh.googleusercontent.com/BbF-3tmgQKe6dT8OvPtDgjXE2mY6jJUK4BimA5_Ew77AuwXdFOxJEXj_Z9SewDJ1LTq3eOrIhY2G6qOLr-c8=w720",
+    "https://play-lh.googleusercontent.com/Eh6n-2PMqsRTIOAUznEL_gFwXyYcfzoAFdRzFI4dpATUBoGasqJfNk042lHqI2b56cLbE8-b36Po717TtotK=w720",
+    "https://play-lh.googleusercontent.com/w3SnSts5l6f-faiSUhTZ1vHLhR7uK0QvZV9c2pkg13a-uDnJicF7RZ46St_NgKhWoD-e6mg5MdQOrZurZMyQhg=w720"
+   ],
+   "descricao": "",
+   "video": "92U1b1zJF8w"
   },
   {
    "id": "com.madfingergames.legends",
@@ -131,7 +211,16 @@
    ],
    "controle": "s",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/n8k9CqamUf7Lx68cHWNy6vYMyR2D1kxfLEur19tugjGhH7F31VA5H1rIbtYab5uteOG-HP54inobCHPk1J5pMEU=w720"
+   "capa": "https://play-lh.googleusercontent.com/n8k9CqamUf7Lx68cHWNy6vYMyR2D1kxfLEur19tugjGhH7F31VA5H1rIbtYab5uteOG-HP54inobCHPk1J5pMEU=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/n8k9CqamUf7Lx68cHWNy6vYMyR2D1kxfLEur19tugjGhH7F31VA5H1rIbtYab5uteOG-HP54inobCHPk1J5pMEU=w720",
+    "https://play-lh.googleusercontent.com/5TJu7wbH3UZ8ZVs15bSmAIWCiJJePwcQfX67ZvQgghoXGZ06282hMOfkW-Yi7XftS2JgXziBOokBZDtIV02acg=w720",
+    "https://play-lh.googleusercontent.com/yxzs77xa2ZLMY4ld3qFJ7VNeeBoJQPtRbetildU-hnNreQWJH63iN3ZI9f4gqUhB49vWlU24Df_SRkUmWEYXoeU=w720",
+    "https://play-lh.googleusercontent.com/04WLWDjjZOXRJ8XjCPB86y5in29QBxWcgf8grg9W5Okvv_tpyOrlcJTAnih9PpDB_30IM1KVbKBEgKsrsgF8=w720",
+    "https://play-lh.googleusercontent.com/guBjU3gA-rPzcqdfvRhoiQOLvA-7LiLEA0Uztb6HHG0Yr74z1Xxp1NA45J52djVlw-_IwebA7lQ-v-8Wz9H_Nw=w720"
+   ],
+   "descricao": "",
+   "video": "ZVWOD0AzO8E"
   },
   {
    "id": "com.feralinteractive.alienisolation_android",
@@ -144,7 +233,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/Ol_xAAztrWzZql4I0WUQSZuPArWme1m0h5GksLCIwlk3CbJP6uyckZFBisomEW7HQn5HQ_CLPwpOxlxrzQ2B=w720"
+   "capa": "https://play-lh.googleusercontent.com/Ol_xAAztrWzZql4I0WUQSZuPArWme1m0h5GksLCIwlk3CbJP6uyckZFBisomEW7HQn5HQ_CLPwpOxlxrzQ2B=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/Ol_xAAztrWzZql4I0WUQSZuPArWme1m0h5GksLCIwlk3CbJP6uyckZFBisomEW7HQn5HQ_CLPwpOxlxrzQ2B=w720",
+    "https://play-lh.googleusercontent.com/cHJrkdchgv9lKDlT1GWtsKGTvk92IsHWnVUqHotRJwWdmB_xlH60PMUt-p1wi9nPoDkAuv5rF0fdmm7-naRn=w720",
+    "https://play-lh.googleusercontent.com/iZBbp9vHtvAN6oyY2OV_Ezl0N0pVqGgeOKPJeoczC1e-ym7RX4DvqQFrStI_b2ar7Kuq8WEWrDaTJoBIvnEaBQ=w720",
+    "https://play-lh.googleusercontent.com/oVZCZ0CFXvD2lJP9aFVJcZ68KF-snyHO-K0uGbLpa_rL_rxM1YGUF1EMRYgiAMy6-f_8I7lDSoS9i6u904xSuw=w720",
+    "https://play-lh.googleusercontent.com/vHW-ywOt-WlvpAzDC8XBDN_JsHtJndkrqNGIRvjRHKjgtuEW04Es6RKUy9eF9fQ8x5wr51eW8qVHP1_1zbIrBvI=w720"
+   ],
+   "descricao": "",
+   "video": "3hpqVMZ7y-U"
   },
   {
    "id": "com.bethsoft.DOOM",
@@ -156,7 +254,16 @@
    ],
    "controle": "s",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/VWTtMbkZvNdNKmuxn5Wm-hgdF-aE7SF9-kw8ifKhjP1xFxlhdM702gPL1CHBbzJMB5bHe4_5cnEaQRVYmDBmJw=w720"
+   "capa": "https://play-lh.googleusercontent.com/VWTtMbkZvNdNKmuxn5Wm-hgdF-aE7SF9-kw8ifKhjP1xFxlhdM702gPL1CHBbzJMB5bHe4_5cnEaQRVYmDBmJw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/VWTtMbkZvNdNKmuxn5Wm-hgdF-aE7SF9-kw8ifKhjP1xFxlhdM702gPL1CHBbzJMB5bHe4_5cnEaQRVYmDBmJw=w720",
+    "https://play-lh.googleusercontent.com/-sZZIpYDubI6dcc_tuMYHik2_HnwN4m04zFpaEwv-ELyayHwosxrMXQ_MreHtQMwLEvK3GfzV541YznqlEyffEU=w720",
+    "https://play-lh.googleusercontent.com/WHIytUhZvzoJKZSHYPCRuEQcqnkwPYpTBP-b4DBww8bYS3CorkmIYjUbqJNDZTBNW8FVvHLtIX7ZvnwFy-x3=w720",
+    "https://play-lh.googleusercontent.com/-kNHPVjqdgqulbnYHpiCr7MJTYsraruyoPL2etvcv6mqeRpMJoZTBPnlGWTrA4a4upL3HVtK1M29zBgRgdrWeSY=w720",
+    "https://play-lh.googleusercontent.com/gPV9uALkIvX8CH9ndL7iL0Gh-S-JFDIK_gaInzHqQ5xW5lYKED5J_nTJchU4775sIVyLC4Yhh50LtcCAtVNIr7U=w720"
+   ],
+   "descricao": "",
+   "video": "r71RotIJNJ4"
   },
   {
    "id": "com.duoyihk.m2m1",
@@ -169,7 +276,16 @@
    ],
    "controle": "j",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/rwvbq_iIaNGbqfGEA9swbInwgc26DJ0oK4VBtkAHTSl8Vj1jtThhmZNuCEZUsu8D_cAEbWDy6mqaym9R46SBEj0=w720"
+   "capa": "https://play-lh.googleusercontent.com/rwvbq_iIaNGbqfGEA9swbInwgc26DJ0oK4VBtkAHTSl8Vj1jtThhmZNuCEZUsu8D_cAEbWDy6mqaym9R46SBEj0=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/rwvbq_iIaNGbqfGEA9swbInwgc26DJ0oK4VBtkAHTSl8Vj1jtThhmZNuCEZUsu8D_cAEbWDy6mqaym9R46SBEj0=w720",
+    "https://play-lh.googleusercontent.com/5dNzZ2TgCLgvi1FbciQtkoNJtLRvKRap9PycSa0yqvrD9m6cE0vpGT7UkzpdCtTY3UqiDtFuUALf7fM1u4KR=w720",
+    "https://play-lh.googleusercontent.com/wROU9zE2xwTWubzS0B61A3uKxmV-ptQOwGKxbtSXcTzXRLh2nBvTyebNKaBu3pJQpJ6eh4zDSmBeABt3GbEBkg=w720",
+    "https://play-lh.googleusercontent.com/y5GadPJqiPyFtu7_l93c8oGfiV6jwH4C6PQo1Y3QwEVkCea2sHZ8t1wg_qoYQHH2SPV5QCiWr8FlHlXsdKHE=w720",
+    "https://play-lh.googleusercontent.com/F1vk02yfFMFiVFf4oNWqHnDlm3V1ioYVTB_ujCLj9sDO5M2-vECGCGTda6KZYP9S2ql3PKKWb7_Plc5fie-P=w720"
+   ],
+   "descricao": "",
+   "video": "vWJKitqJZuE"
   },
   {
    "id": "com.blitzteam.battleprime",
@@ -182,7 +298,16 @@
    ],
    "controle": "s",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/gc9nPcqB_NJ00-kgfzRQfKuYX8w1XhUgfDzKLQTI8VP38aQras327hMDmxW2tSiAKETcBxLahmuQjTSYpRlt4g=w720"
+   "capa": "https://play-lh.googleusercontent.com/gc9nPcqB_NJ00-kgfzRQfKuYX8w1XhUgfDzKLQTI8VP38aQras327hMDmxW2tSiAKETcBxLahmuQjTSYpRlt4g=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/gc9nPcqB_NJ00-kgfzRQfKuYX8w1XhUgfDzKLQTI8VP38aQras327hMDmxW2tSiAKETcBxLahmuQjTSYpRlt4g=w720",
+    "https://play-lh.googleusercontent.com/ZAQI6HDSpRGJ9SlFpwBdrwpWXGowM4J9SMqDqNa1QYkbC-Bkx50gTmQDoGCqhsB4WNAE_K2gv7-vr2beq4xVvw=w720",
+    "https://play-lh.googleusercontent.com/EJhLHW4EZFWRX-sevi4JMRjLDB8DD5_4Wl3aA6DGafhdnfeP_kOkmv-MdqDU7yYvpR9UoJJq1Qz6g1sbsip3=w720",
+    "https://play-lh.googleusercontent.com/N5PRn_5ilDNK29dHSJQerld9QW4dnW8vwQR2oWiQqGAlfPKwyhBMyE_gNy33FeyitCRfJvdYlYHIPUBg9z5U=w720",
+    "https://play-lh.googleusercontent.com/885erFv7k7uAfVSxIEk4JsMpnOBIcVp_PeQ079QKddEfEf_oBlx5JSwk4anIBXWpdd8Kp3dq5xpKigwrmAYg=w720"
+   ],
+   "descricao": "",
+   "video": "VGKGQOrUJz0"
   },
   {
    "id": "com.playdigious.deadcells.mobile",
@@ -196,7 +321,16 @@
    ],
    "controle": "t",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/t5rj0fdK_S3poGQSPhrVatsB5kwgjjWe7eqVAWEmBvjUo1ZqAla5JsAlt8v-T2okOBKXEmB-DC-ioX9b-ZNPDA=w720"
+   "capa": "https://play-lh.googleusercontent.com/t5rj0fdK_S3poGQSPhrVatsB5kwgjjWe7eqVAWEmBvjUo1ZqAla5JsAlt8v-T2okOBKXEmB-DC-ioX9b-ZNPDA=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/t5rj0fdK_S3poGQSPhrVatsB5kwgjjWe7eqVAWEmBvjUo1ZqAla5JsAlt8v-T2okOBKXEmB-DC-ioX9b-ZNPDA=w720",
+    "https://play-lh.googleusercontent.com/i406UvkQMqTx-07yGy2VFH6YikL3dyhaKT_P9aAkIB-qBeNuwZjvfQTi_JGUWxhcm7ci-POXLt8mkuWUthmiGQ=w720",
+    "https://play-lh.googleusercontent.com/157Zc4J5U4eyLu75E9HY55gdiKEIknYTVtMXG3YbtSrzeoGm6zwT9X3mt0BOoqNrp5KoVZ1l4bB2ZRij5q-xYg=w720",
+    "https://play-lh.googleusercontent.com/pmnMg656iEbjbwEhX8Sqk8LQQjUjwzJ-8KbcVDunTngawf8sKKNrU6ZCNJ4exOQDyC7wXAbmgxLbmGF5EFQx=w720",
+    "https://play-lh.googleusercontent.com/52abmg5_38Fc4UpwsmlEJkeoMwoM3GwYv2zcG07N7WIwNNE0jxm6uS7ry6OcotJiMDsnmTqzFoNRkQs3g17Tow=w720"
+   ],
+   "descricao": "",
+   "video": "0Tg0aONpRG4"
   },
   {
    "id": "com.thegamekitchen.blasphemousmobile",
@@ -210,7 +344,16 @@
    ],
    "controle": "t",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/BvZdGMkEMDILTeiEAsmaGgB1ouS0TB3GHDQZ_IN9DiyQyY5ymO1WbZuG2e8QfFy_O5j3qr41SdBy8D7l945adw=w720"
+   "capa": "https://play-lh.googleusercontent.com/BvZdGMkEMDILTeiEAsmaGgB1ouS0TB3GHDQZ_IN9DiyQyY5ymO1WbZuG2e8QfFy_O5j3qr41SdBy8D7l945adw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/BvZdGMkEMDILTeiEAsmaGgB1ouS0TB3GHDQZ_IN9DiyQyY5ymO1WbZuG2e8QfFy_O5j3qr41SdBy8D7l945adw=w720",
+    "https://play-lh.googleusercontent.com/m4JYBXzpxXEkqwMoqNeyYsaQV1c6PWjLponKdpJBYpowHIsDZGwvf5_J-1CjRkXY_hzlbZ1I3SUm9fHRmjiT=w720",
+    "https://play-lh.googleusercontent.com/ITD4Iey6Wb3CW2MPioAoaYJEZ6bedsHGJnr325DPlj5O3Vh7Qu6WqsWT5l0_pBQhPATg16_o875jePTxPDdvNg=w720",
+    "https://play-lh.googleusercontent.com/5sY8Y5z68_8NLFl6-trNF_lJc6rVGppdhSK65_D26uHtnW9yHWq36yG3ttL_q_KvN8D3jNCnNTZxkKUi1R0u=w720",
+    "https://play-lh.googleusercontent.com/hDMt2JXFQ4B_QxXWiqCA0XOzAMoV55nnOlqrdZU-gpi7UyvCCsuZAxu5zcAYbpAOrOE2Xvp9Zfd6JqHpy_Wccw=w720"
+   ],
+   "descricao": "",
+   "video": "7K1TlDhRZ0g"
   },
   {
    "id": "jp.konami.epjCastlevania2",
@@ -224,7 +367,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/d1ZRTSmgHK7AW9szTWt8W8FjVGoeWV27Ro1yLTX2iKlKkFvSzD8619pKsIHKnbRxQ8MLifYdhu72S3a0bHHyaUQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/d1ZRTSmgHK7AW9szTWt8W8FjVGoeWV27Ro1yLTX2iKlKkFvSzD8619pKsIHKnbRxQ8MLifYdhu72S3a0bHHyaUQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/d1ZRTSmgHK7AW9szTWt8W8FjVGoeWV27Ro1yLTX2iKlKkFvSzD8619pKsIHKnbRxQ8MLifYdhu72S3a0bHHyaUQ=w720",
+    "https://play-lh.googleusercontent.com/4zcLMOAhFa3TEPZP3yv2gmCh41EAOEBZTQu2MMQZf44zrSncV4cxus6LPAtvqSTPIQWVQoOGN_M0HfqW7nSeZhY=w720",
+    "https://play-lh.googleusercontent.com/QFqWgudERwQLnZrkKNyugvbRI2SBNf-tLBl65b88502V-fuAQiueqVmDJyQyOqbJhdo86mpkD3IwA_0APfZnW_g=w720",
+    "https://play-lh.googleusercontent.com/bQbzIK-vc--dvIljMnCtFdlFIdugcRnHzxyOPVdjXAY5JgXQC0BhP3Bp2Ds4IJV-OOiNpqDitCXXbZjCrnBC3bI=w720",
+    "https://play-lh.googleusercontent.com/QyAvNCqesY3hieHU2sAHZ0ch8XgMg5MDav5OIySaUUDbMmlEU8oKn_27u-9gDA8HCu1WVms7cmWrVKnDsYjtPA=w720"
+   ],
+   "descricao": "",
+   "video": "qvhrgECFN2w"
   },
   {
    "id": "com.ubisoft.princeofpersia.thelostcrown.mobile.action.adventure.platform",
@@ -237,7 +389,16 @@
    ],
    "controle": "s",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/7utbXVUsK1s2kQlyCWxA-CUGfDaZXtXW1taqggY0IkyDEutLPbNKB1Jh6W1EJN0vJWgkFkUbg-vslJt104g9=w720"
+   "capa": "https://play-lh.googleusercontent.com/7utbXVUsK1s2kQlyCWxA-CUGfDaZXtXW1taqggY0IkyDEutLPbNKB1Jh6W1EJN0vJWgkFkUbg-vslJt104g9=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/7utbXVUsK1s2kQlyCWxA-CUGfDaZXtXW1taqggY0IkyDEutLPbNKB1Jh6W1EJN0vJWgkFkUbg-vslJt104g9=w720",
+    "https://play-lh.googleusercontent.com/MgQRp3kfinT5mOC1364VYnuovDEQFfTmbfpBc3x9sxlP37XD9B63cnZnQNcZsh5JSkU-3kSIbIlucYLZqogB4g=w720",
+    "https://play-lh.googleusercontent.com/8E3ignxp4m6qJYVN1VQJ8XyRLHAuKiGFTOpztfnJ-cG0d4O1z9ErfNiuos6pG9EUHY8rYPi_tWqGTg9RRbZCMXY=w720",
+    "https://play-lh.googleusercontent.com/ldcdo-8OUhh6Qkg6tcMvN6A4d8MzIyy-jn1xBo4GHxLpyIsqkOMYg1pcjGCvBMqS1LP8xIezLrIgX0FkzVHsAg=w720",
+    "https://play-lh.googleusercontent.com/Gt0pLtEh-bDc9cWxATFJco9w6sjM3FRrMcay8ReP3wndXMqEy_lHG-WohH4hTPAhmuMpB1M47yX8nhT6nhB3Zg=w720"
+   ],
+   "descricao": "",
+   "video": "VgkO4BaqO5Q"
   },
   {
    "id": "com.playdigious.sor4",
@@ -252,7 +413,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/REyaZYB98SSUUy9gkemoiYrHsgSUPlzp8po9UyYu1uXx-D3TbtssD9ojqp_z--9aY7YX_-RAJSRZwQ9Zo1sT=w720"
+   "capa": "https://play-lh.googleusercontent.com/REyaZYB98SSUUy9gkemoiYrHsgSUPlzp8po9UyYu1uXx-D3TbtssD9ojqp_z--9aY7YX_-RAJSRZwQ9Zo1sT=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/REyaZYB98SSUUy9gkemoiYrHsgSUPlzp8po9UyYu1uXx-D3TbtssD9ojqp_z--9aY7YX_-RAJSRZwQ9Zo1sT=w720",
+    "https://play-lh.googleusercontent.com/cBB6zk5enYN2psrCQ-kxnjnpszuGHf615K8xjRclbsZUMlCQhdd3s8t0TYiJ4kUjPjTNaTpQE9miqV1PMAMlCg=w720",
+    "https://play-lh.googleusercontent.com/UE87aMhCZp4XkdXx_-EGXDFtdRB2w6F_0Yt71jdzNEhGvCye5eHukHRlbZYLmTqEpAVvHLdHp2Jr10ER-hov=w720",
+    "https://play-lh.googleusercontent.com/-F2p4bHCf8UTR1duG9FvKDr959kSk98tfQdU1ygedVYiMkrJYBUsAXbVvAZVIx6xGJrMGZtUkreR1u-kyWPZOQU=w720",
+    "https://play-lh.googleusercontent.com/9sfwrGa5ki--untoOIGNIZz9x2gzVIoz5co4XWVlmC6jnaM6OyTNcd5LApnBB-jLY8IwhIOF3I4MKNCd49sB7w=w720"
+   ],
+   "descricao": "",
+   "video": "8uRQFaGiWhQ"
   },
   {
    "id": "com.playdigious.tmnt",
@@ -266,7 +436,16 @@
    ],
    "controle": "s",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/EDTeIWzs6vo_NGcJlO93wMjZ_M2a9sgt5r8DAFZtxutg6dp18fzBm6phscedS5ZhTw55MsEix0UNL_elzMot3g=w720"
+   "capa": "https://play-lh.googleusercontent.com/EDTeIWzs6vo_NGcJlO93wMjZ_M2a9sgt5r8DAFZtxutg6dp18fzBm6phscedS5ZhTw55MsEix0UNL_elzMot3g=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/EDTeIWzs6vo_NGcJlO93wMjZ_M2a9sgt5r8DAFZtxutg6dp18fzBm6phscedS5ZhTw55MsEix0UNL_elzMot3g=w720",
+    "https://play-lh.googleusercontent.com/BPOpUQagJ0tAEDZ3nUfa8BaRYbIx0GacmV-Fx_PKqxytrPkn3AdyiaWeYg8vo1Ek3meJPEDy0L12ycb3yOwOuhQ=w720",
+    "https://play-lh.googleusercontent.com/CFuHSinaJOwwC-u8Jhz54sx3VcrfHwI9KoOSbZ8PoPcj3yA3fffRrrf6smiuyXibj7vp6QWrOfk_T-O6Wbsa=w720",
+    "https://play-lh.googleusercontent.com/pDRYRa-sH8S2ylYTbSuzLYSCl2WKO4tX5YubW_BOBBZLJbz38UPeKcBt6bTmwnzULbqYjMPmfUPULZ7pevQVDA=w720",
+    "https://play-lh.googleusercontent.com/uNCJBU0OQAqpTg3VoFVtBZsv46qsMzfnrjlgn0s8xADHRPT1xrMMbseFVwUIjwBvKM-JteTN-pDy-exjZhIxtbM=w720"
+   ],
+   "descricao": "",
+   "video": "RWQhWjbzT8M"
   },
   {
    "id": "com.direlight.grimvalor",
@@ -280,7 +459,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/u5ovIA4G1oCOUa9g86T1kqQ-kpcD4JoYiFir8pwOU8tWXX0klvKtsHqNNvOZSLEV6FGzOvxEbk9cmwLM3838KQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/u5ovIA4G1oCOUa9g86T1kqQ-kpcD4JoYiFir8pwOU8tWXX0klvKtsHqNNvOZSLEV6FGzOvxEbk9cmwLM3838KQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/u5ovIA4G1oCOUa9g86T1kqQ-kpcD4JoYiFir8pwOU8tWXX0klvKtsHqNNvOZSLEV6FGzOvxEbk9cmwLM3838KQ=w720",
+    "https://play-lh.googleusercontent.com/9julKLVWKDkXKvwP0iPO7-sI-NlKGzsdUXkgM8e1j0wDB8gjorgn2UgX_x9LvqeTc2PYmiA_pT2MwvdXq32ng8o=w720",
+    "https://play-lh.googleusercontent.com/-ng8i0TX02PZ7rLm6PapluU4rXKgKzRkqDEfIXZ7tmNlNtOC01WUAAO0NusA6kSt3nARVm5BHtDlFZsShTO-9w=w720",
+    "https://play-lh.googleusercontent.com/4YvSCLPVIOkVctF3M8Z50uWlb_xvjSx63vy-4spWYzB5v9JtEtlBZEP53NN9Okny5RPnBv2J5fUgxh1246NNrg=w720",
+    "https://play-lh.googleusercontent.com/SdOt2mIAu5avQ9WTOExmCWFVSw54_zitcdKd-c_huq0tk0Iv77dqLSKwaeuja32hP8-vpALxtVHepALnoY8SZpc=w720"
+   ],
+   "descricao": "",
+   "video": "s9jZtfAAXYw"
   },
   {
    "id": "com.mobge.Oddmar",
@@ -293,7 +481,16 @@
    ],
    "controle": "s",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/donbnlCt3C_FBjf-zwvHQ_ZMZLVK_6QXJ3cJwuDwYQ4R-CZ8F3i5f7oLVvfLWp1GxfxdRQRVxJR1xlwH9Ahang=w720"
+   "capa": "https://play-lh.googleusercontent.com/donbnlCt3C_FBjf-zwvHQ_ZMZLVK_6QXJ3cJwuDwYQ4R-CZ8F3i5f7oLVvfLWp1GxfxdRQRVxJR1xlwH9Ahang=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/donbnlCt3C_FBjf-zwvHQ_ZMZLVK_6QXJ3cJwuDwYQ4R-CZ8F3i5f7oLVvfLWp1GxfxdRQRVxJR1xlwH9Ahang=w720",
+    "https://play-lh.googleusercontent.com/7o9LOSgLL0uf6BbS1NiAvyMcSdnkodlLDODRF14_4WP10EZGBENIpzksI6M0VPEkGG631TLoWjka-KZKLrRJ=w720",
+    "https://play-lh.googleusercontent.com/GEcAAgRay8QqaPGEYi-vcyHUTICaeSGD-HRVSNAkkvM6gQIQVR40VreLY7ZknbnabMhWfvNmLRJLyxLpwJMjmA=w720",
+    "https://play-lh.googleusercontent.com/yN-JkggL0EEMbzwAKAAxSwpciWjdUK2-sqxaz5quNAHE623EJNn6LsIoOESr4mJtS8sbXUu_RnVwiArMsoKX_mA=w720",
+    "https://play-lh.googleusercontent.com/ZVTVt1cRJ4jshSg3YW3Pz2QuD36WCsi_ouH4StQBhr6BKvw4DqrDDPWa-5O-c7gBtmYW8mTbcbYj2tlqZeqd=w720"
+   ],
+   "descricao": "",
+   "video": "t2mnD3RD-34"
   },
   {
    "id": "com.rawfury.longhathouse.Dandara",
@@ -306,7 +503,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/MW79z76X5FTaKju7iIaVDVtHKPybBxgFVOsTsQ23Ym1ENng-2LSVQ5RpkYXkWruoCK4yhV7HDwJiTl6D4rZc=w720"
+   "capa": "https://play-lh.googleusercontent.com/MW79z76X5FTaKju7iIaVDVtHKPybBxgFVOsTsQ23Ym1ENng-2LSVQ5RpkYXkWruoCK4yhV7HDwJiTl6D4rZc=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/MW79z76X5FTaKju7iIaVDVtHKPybBxgFVOsTsQ23Ym1ENng-2LSVQ5RpkYXkWruoCK4yhV7HDwJiTl6D4rZc=w720",
+    "https://play-lh.googleusercontent.com/wEufscHhFS6WS04l74zpKCWzH0k68Bq4nVL2IoRiJiSUy4xpJsWI5I6lD1zTooAI5mi0nmM_CuPfBmN9bI8U=w720",
+    "https://play-lh.googleusercontent.com/P-lipE4kMdfU6vFcTYjX8nLj1aSdtrTz3ekwXl_mFXmq9txEcscHueSkku_oTobqPZE-K1WnjTIpMi2HEuC-xw=w720",
+    "https://play-lh.googleusercontent.com/vSidPZN7qkGnJAp-l5pFFN23HpzRpxn7YbejcNBzS_ek7Ckox6W5DLkM-E10Un5QX81GQNn7oQ5n9B1k6WT8Bg=w720",
+    "https://play-lh.googleusercontent.com/XdXMc9W8m4LV3QjMtOiBoM0xOVVFvqH9jffLYUhRNLXkdYQdeMTC93D3hIrq-94foQulVTnsSgUOkcFcIlUS=w720"
+   ],
+   "descricao": "",
+   "video": "GkW1oeoQTL0"
   },
   {
    "id": "com.playdead.limbo.full",
@@ -319,7 +525,16 @@
    ],
    "controle": "j",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/uS95PxOzYvU3ekdcQZVwSYo7owsUDD8Y-Tcn1kzfgKRLV9rjgqkE6yQo6EafUMphG1OgqbWhSmda-4LlbnXn=w720"
+   "capa": "https://play-lh.googleusercontent.com/uS95PxOzYvU3ekdcQZVwSYo7owsUDD8Y-Tcn1kzfgKRLV9rjgqkE6yQo6EafUMphG1OgqbWhSmda-4LlbnXn=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/uS95PxOzYvU3ekdcQZVwSYo7owsUDD8Y-Tcn1kzfgKRLV9rjgqkE6yQo6EafUMphG1OgqbWhSmda-4LlbnXn=w720",
+    "https://play-lh.googleusercontent.com/byDj9S07zHFslq_CAEhqFL_ohhlXdEPUkESczOEA-Oyq9Mz2jVlPnk9KBdkyaz0XTD3CayCtCN_x88jfY6H7=w720",
+    "https://play-lh.googleusercontent.com/3_xyVPHrKP5RsMDrI6DiRJwyeCSQhkun-TiJCDzLMVzM09IkrRyXTZLNaygwDqPccv6HkP0ziXIVNOl8QcSPLMI=w720",
+    "https://play-lh.googleusercontent.com/hwb_QSF4XzHMPw3_FZE_XAYxpudJcQxqJa5WNCWt7l60-qoV7PiknVCblC4ntNf25m767iY6v1oYxbCjcaT5=w720",
+    "https://play-lh.googleusercontent.com/WVb3lFHHd6-R_G4A4S8DHPyW4F4Ajkc8Ugii5kfGmvl5PdS0gbsA1IP1ZmoJv-7pjEr0tHwp2YtuCXifxB_W=w720"
+   ],
+   "descricao": "",
+   "video": "Y4HSyVXKYz8"
   },
   {
    "id": "com.coffeestain.huntdown",
@@ -334,7 +549,15 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/uG9GonCnniNmjBfDdb_YOXFDKLTFEIc35rRjMiD7OnoZ-9yK_w-fH0DszFSWmTeDstB2_6XvEY2GujehrW8tqT0=w720"
+   "capa": "https://play-lh.googleusercontent.com/uG9GonCnniNmjBfDdb_YOXFDKLTFEIc35rRjMiD7OnoZ-9yK_w-fH0DszFSWmTeDstB2_6XvEY2GujehrW8tqT0=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/uG9GonCnniNmjBfDdb_YOXFDKLTFEIc35rRjMiD7OnoZ-9yK_w-fH0DszFSWmTeDstB2_6XvEY2GujehrW8tqT0=w720",
+    "https://play-lh.googleusercontent.com/vGvRhvMFZuCz-YEaKLAej4FYIJBnKPPwzMXWSucV0JSpPTZkL4q-vdpnudrRqyJwsixk7a8dOROzzDg-Uo_66g=w720",
+    "https://play-lh.googleusercontent.com/jmMJwcOe7QuG7nTyciGcVPNi8NKCTquPlkcc1wtRa_qdU6QVy2sZP2iMh2QDj54uXd4VpqIMgMnZWRvpsolg=w720",
+    "https://play-lh.googleusercontent.com/DFyI9jU17j50nXXar4TDF6xiNejRGwQGdGBhXJ0fByhpNFHEMc0sQLr_JZv_kb75MkBGBJv2J0rQUNfneo0x=w720"
+   ],
+   "descricao": "",
+   "video": "08DW-otXEDA"
   },
   {
    "id": "com.blingame.haaktestb",
@@ -347,7 +570,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/rAiXhc7895FDeyQigjGDmC1dI48Kh6DM7dV6I7vZ2UbQ90q_gUjZ6v0EWlfGcTB0WSRrFw7X6VnS_r-aABOGBg=w720"
+   "capa": "https://play-lh.googleusercontent.com/rAiXhc7895FDeyQigjGDmC1dI48Kh6DM7dV6I7vZ2UbQ90q_gUjZ6v0EWlfGcTB0WSRrFw7X6VnS_r-aABOGBg=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/rAiXhc7895FDeyQigjGDmC1dI48Kh6DM7dV6I7vZ2UbQ90q_gUjZ6v0EWlfGcTB0WSRrFw7X6VnS_r-aABOGBg=w720",
+    "https://play-lh.googleusercontent.com/38J-ofCm1QegodPLAHPwpgkQ3GtSTFnCZ84lnMRVDM5wmlaXueUq8E6nZXpAYthQsUn46hio4ncG-E4hKPmcIw=w720",
+    "https://play-lh.googleusercontent.com/a6G-dfFrOBjW3nZTIlWVfursEk3XQV8m6AAlHqFmty-p9U531vh-LfWHBcN5sYZxh1KX9k0rCZfSeFEOvDuD=w720",
+    "https://play-lh.googleusercontent.com/tJdRu1UmpfbTJEMI5dM1NsGXsaOosQ_k6e6Gn9O3v-VrWRcBqAxe2AwBA6lS2gumQc9mzSl5-ElhkitBKl_ijQ=w720",
+    "https://play-lh.googleusercontent.com/N9iJwgsaCa4dzzpjnW26q0ynOXuSVFRyYiukUfu4Vw6a7Uss4k72ygXiCVt1DJJtqjQ7ZA1ySH3AHlAZrBmhzqE=w720"
+   ],
+   "descricao": "",
+   "video": "KmkkXkK4FnE"
   },
   {
    "id": "com.asanteegames.magicrampage",
@@ -360,7 +592,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/BObKxHsyiOMKfe7WljnMCMNskP_0WIbvGrsm38EUg6O5EIHNIl2OGEd97YFA100wz5evm1oDXTakj_RUnCyG=w720"
+   "capa": "https://play-lh.googleusercontent.com/BObKxHsyiOMKfe7WljnMCMNskP_0WIbvGrsm38EUg6O5EIHNIl2OGEd97YFA100wz5evm1oDXTakj_RUnCyG=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/BObKxHsyiOMKfe7WljnMCMNskP_0WIbvGrsm38EUg6O5EIHNIl2OGEd97YFA100wz5evm1oDXTakj_RUnCyG=w720",
+    "https://play-lh.googleusercontent.com/3ioyCDVmF7L-PkMJamhZP9cVSM5cV_bEwTGDMLwzdz-rs0AyknZyKskBxB21agUkGLPKz0rbq4JtGRQ0yIDa=w720",
+    "https://play-lh.googleusercontent.com/WKBrVEZvc2b5E32cSCvypD84ZiLdCnmHacRYx1I2EewqE65wzTL7NSt3DYiHF90b-lFsxCxuBuZeM-lUSioVhA=w720",
+    "https://play-lh.googleusercontent.com/k0o2IKNQVECQ0yuusHs9RGMKdqTdP48dh-iDqMBd-JULKhEnz7Woi4FswESerr52Xx2hU5PqsVOR3X7HxM_p=w720",
+    "https://play-lh.googleusercontent.com/47D6dDzM38wvzi3rgOBBcHVC0_phyYRxtxXZ0WMucoqYhwf-3_vO_v17VBR2sCsBHnjezsw0GnxLNNxIAG-bpA=w720"
+   ],
+   "descricao": "",
+   "video": "leAOZZ12FYY"
   },
   {
    "id": "com.miHoYo.GenshinImpact",
@@ -373,7 +614,16 @@
    ],
    "controle": "j",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbOVlz9SMNZqsEmwOVhImcd8E_esd0zkkCNp_3iyx_KDsI3N5-02NpSL3qAb9fq9lvHuY7QYptSfC7uTXo09EbUIZZzXGQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbOVlz9SMNZqsEmwOVhImcd8E_esd0zkkCNp_3iyx_KDsI3N5-02NpSL3qAb9fq9lvHuY7QYptSfC7uTXo09EbUIZZzXGQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbOVlz9SMNZqsEmwOVhImcd8E_esd0zkkCNp_3iyx_KDsI3N5-02NpSL3qAb9fq9lvHuY7QYptSfC7uTXo09EbUIZZzXGQ=w720",
+    "https://play-lh.googleusercontent.com/ESq5FvrzVlMIa79-lSfB0tcYqdiyWzPsmaLa0xs9fLx_my991gOr6uABAcEMhSyWJnLxxp9xzTJsTOdz0Rxdmg=w720",
+    "https://play-lh.googleusercontent.com/DaOsEIXRMbNXtdgKHLoT_shVc7kBsQ66YKhleRqPwzywt0FdzqhdJXAW9F27DdkBBykguNEMWG0FoXLWHzK5MQ=w720",
+    "https://play-lh.googleusercontent.com/b_TzJSnxfnR8DC95ufdNhiKXJVF8K3wt0-CaPXBQ8qK7Ww78ZO03lyniKGG7kIISdAjt2UcVD5-g9rDUWrA4=w720",
+    "https://play-lh.googleusercontent.com/dDlCbYAuL5-eL3A6zLcvo54iF5IfnNPYs9n2w_e1J0qohYevRw_oS47udUCdiVZY7y4tx2vwpPPDFbtwFZc8fg=w720"
+   ],
+   "descricao": "",
+   "video": "B4b0w3xgqAI"
   },
   {
    "id": "com.HoYoverse.Nap",
@@ -387,7 +637,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/G0jvw8xpK63ROvU4KuJ3dnXa9l6z5cPiYjf94subtV90oejX9fQd8kKV5TbzfVHKB8TEk3saiRsSr7GLljQbcVU=w720"
+   "capa": "https://play-lh.googleusercontent.com/G0jvw8xpK63ROvU4KuJ3dnXa9l6z5cPiYjf94subtV90oejX9fQd8kKV5TbzfVHKB8TEk3saiRsSr7GLljQbcVU=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/G0jvw8xpK63ROvU4KuJ3dnXa9l6z5cPiYjf94subtV90oejX9fQd8kKV5TbzfVHKB8TEk3saiRsSr7GLljQbcVU=w720",
+    "https://play-lh.googleusercontent.com/YVrE0wiVnExPBrQfZeinZmhG27t5ZA8YnnAhHCG12-Lsg3XnC2G9AIADZldZKaa19_dfGPul8EdZNr6Bl9Pb=w720",
+    "https://play-lh.googleusercontent.com/kn2iNp6dl-UwloyrmPoOEju_zbiIcV7bZkX4cSBToia5VrKpeGKbRHwkOxvrhu4qiXwE_uJKLiul1u7bxfpq=w720",
+    "https://play-lh.googleusercontent.com/28UC_-HnNy-DFY5p7KE3EVepiSqfCYgCnAMxcbon5za5KILShAmwHhVZs2PBKCj_CHACUi0DwVebGODyNQfL=w720",
+    "https://play-lh.googleusercontent.com/bQNCo7F6v5_RSGaYO6pjhXGJZQriZ9P0d-a55s0hyKdLQDHSD7lbp8BIiPvs4w-FUTzYgnEv4c9D1eqHLuIi7A=w720"
+   ],
+   "descricao": "",
+   "video": "NEw14fvgylQ"
   },
   {
    "id": "com.kurogame.wutheringwaves.global",
@@ -401,7 +660,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/9ZQUpsasGUSRkNN5s6sdBD3nMoXNiYLik6RbOUPFGLU5I0D-P63EHOiy9p48316ONn8d4x3XUESbiXKEJuq_=w720"
+   "capa": "https://play-lh.googleusercontent.com/9ZQUpsasGUSRkNN5s6sdBD3nMoXNiYLik6RbOUPFGLU5I0D-P63EHOiy9p48316ONn8d4x3XUESbiXKEJuq_=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/9ZQUpsasGUSRkNN5s6sdBD3nMoXNiYLik6RbOUPFGLU5I0D-P63EHOiy9p48316ONn8d4x3XUESbiXKEJuq_=w720",
+    "https://play-lh.googleusercontent.com/FkrWAyukuUrCFTxEx9KtFRtO9230UhsZyc3rnQfoMTwGCSvQdRDYExhXftp1fokWuMxzembLcc9DTZJhsh2dYMs=w720",
+    "https://play-lh.googleusercontent.com/5t_PHqYzaoATTXqpGTdmCeQe6EbPaqUWK6NL7V2tAyzpG8fXqnKfOBUloQkLiPuYwP0FSOe2geZLy6zjOhy8C90=w720",
+    "https://play-lh.googleusercontent.com/oyvo3DrGUwdz2M5YAegVSQyv6Gi3b4o9_qrZOQavpKXvkkTIAspB3WIopS114nSOrR103zk3byCrRdaCVrwz=w720",
+    "https://play-lh.googleusercontent.com/JQ-xRksdnAp2o6lJFMWTFC6j4FUSNl3Jo0XVC-XEeLnpfSxwUZtyNjvpOrIigZ_ELPpF36aPpSpt76YSQA_SeA=w720"
+   ],
+   "descricao": "",
+   "video": "ixKaHlUXdxU"
   },
   {
    "id": "com.gryphline.endfield.gp",
@@ -414,7 +682,16 @@
    ],
    "controle": "t",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/3DyY9uIulK9b_Bif0mqeMggYfrDgQ5Yq_NgX6_UXfW_3KiGQ-SM9iCF05c-PCWiq3R3DZt1fVDYYW7nc80DC=w720"
+   "capa": "https://play-lh.googleusercontent.com/3DyY9uIulK9b_Bif0mqeMggYfrDgQ5Yq_NgX6_UXfW_3KiGQ-SM9iCF05c-PCWiq3R3DZt1fVDYYW7nc80DC=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/3DyY9uIulK9b_Bif0mqeMggYfrDgQ5Yq_NgX6_UXfW_3KiGQ-SM9iCF05c-PCWiq3R3DZt1fVDYYW7nc80DC=w720",
+    "https://play-lh.googleusercontent.com/PPHxJVBKZ_z-Szyqhi6r1DlLDz0z3M8lsxqMxMNTuU2H2XbuLn3smr2LTVpHRVYeDwz48_lfddPpysMryQjOQg=w720",
+    "https://play-lh.googleusercontent.com/8CoUBMLa5phjqH_lmnTWnUhplQBZEKkUF1rmfWOFhLLDbmNBfCLlivuOcoFVmJ-OaVKIPxg0O-TOkXosc2L8=w720",
+    "https://play-lh.googleusercontent.com/6kxlRTdiEidIZPvjI1l2d5eZZZucrqeLCaMakqGMzRBK4XIgcN3ElrEgwadfO1BnX3-ly-EhpqB8w---N_lV=w720",
+    "https://play-lh.googleusercontent.com/FZsbLjSG0oFVlEI4V03KuthQwJWn2GuGSIeEWU85tyef8mlMLYEzuipcy5iiqI0MTkXpGy6-5AuIb66XfTwA08w=w720"
+   ],
+   "descricao": "",
+   "video": "1si-cz6cR2M"
   },
   {
    "id": "com.blizzard.diablo.immortal",
@@ -427,7 +704,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/ibcbZxMt18KldxX3YFABwYZG2qUGKONRKMN6TZNu-LAZhyQ9OXt73peYPfVopPhTJaSxXsleRKrD_soUgpSG=w720"
+   "capa": "https://play-lh.googleusercontent.com/ibcbZxMt18KldxX3YFABwYZG2qUGKONRKMN6TZNu-LAZhyQ9OXt73peYPfVopPhTJaSxXsleRKrD_soUgpSG=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/ibcbZxMt18KldxX3YFABwYZG2qUGKONRKMN6TZNu-LAZhyQ9OXt73peYPfVopPhTJaSxXsleRKrD_soUgpSG=w720",
+    "https://play-lh.googleusercontent.com/V3xkP50vmhJUi_lbGznVLyHhqnONe9X6kMejud12Px44A3Vn2jd2LfhMiBeQK-WeaPqZ6n1Yzu9IsUIGpzDmQw=w720",
+    "https://play-lh.googleusercontent.com/d6Y4k0Ghl5Zn7d5MIgiUPIcrZ20Vylk6Rd44sSJHJZuXqfdJ73nSTesesggMIIDht34B_-RVIjs2d4Os62Y-xw=w720",
+    "https://play-lh.googleusercontent.com/FgKq5G_yQsPrHGhiHfAVwH_ajTls12uCSSoQhPmTDHLq_nx8dehzGKokIYRFo0A6M2ChbO9oF8j7tfQb36GHlyY=w720",
+    "https://play-lh.googleusercontent.com/ny1VCINMU-VRquO6kFfSG407spj_iSIAlM-M1USUptHb0oghc1MNgOUzJtG6JFX749MtZjRaJPitTEm1jS24ew=w720"
+   ],
+   "descricao": "",
+   "video": "2ifXtncCFLc"
   },
   {
    "id": "com.chucklefish.stardewvalley",
@@ -441,7 +727,16 @@
    ],
    "controle": "t",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/HjnVJaDlXK9Sd9h1o72Dpbim_pqLkbnl8lrqxKXGTVLIxsgNFGYyk9DZlNvj6dakXgD-y0wHRH7iZ3yN417fhw=w720"
+   "capa": "https://play-lh.googleusercontent.com/HjnVJaDlXK9Sd9h1o72Dpbim_pqLkbnl8lrqxKXGTVLIxsgNFGYyk9DZlNvj6dakXgD-y0wHRH7iZ3yN417fhw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/HjnVJaDlXK9Sd9h1o72Dpbim_pqLkbnl8lrqxKXGTVLIxsgNFGYyk9DZlNvj6dakXgD-y0wHRH7iZ3yN417fhw=w720",
+    "https://play-lh.googleusercontent.com/gvFV0KzrRCIiHq50r8goTvTHhYipb2tmrZX8wJ4KdoIFouTXMbmTWlzTsY3AGG-P9N5yjwn0lDD6YwhOzUeSVg=w720",
+    "https://play-lh.googleusercontent.com/Sta9X4MmGO2HsxLVTBHjBGIjQvSJEsnzLift1nlCX-yQY0ajB16xnCUAB12aaHzZbqJ6qM853ek6RlW_ynLB=w720",
+    "https://play-lh.googleusercontent.com/n5mjlhgECSoG3pRuKI9JsBiERwxb1BftAsjPgZ-phNFtx9F2MtxaW_WaqB-gHAL5ky1WKpjG1UxcmSNlVknc_Q=w720",
+    "https://play-lh.googleusercontent.com/X4epOr8jUMcTPWUbxLKQ8qQmm-RPEFJifHfhmKpsGyn9VFFp8dCBhp4sZwVrSneLNkf40K-BmYlYFQgHodXwuw=w720"
+   ],
+   "descricao": "",
+   "video": "pHUqhYslji4"
   },
   {
    "id": "com.and.games505.TerrariaPaid",
@@ -455,7 +750,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/YfiglfYh-8JT1bO9tvck6pUE7JGXx4seo5HOqJnaGFlo5ysGEgs43NJSTQUwHeBTpDhudLRkxsPvbA8WuOHw=w720"
+   "capa": "https://play-lh.googleusercontent.com/YfiglfYh-8JT1bO9tvck6pUE7JGXx4seo5HOqJnaGFlo5ysGEgs43NJSTQUwHeBTpDhudLRkxsPvbA8WuOHw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/YfiglfYh-8JT1bO9tvck6pUE7JGXx4seo5HOqJnaGFlo5ysGEgs43NJSTQUwHeBTpDhudLRkxsPvbA8WuOHw=w720",
+    "https://play-lh.googleusercontent.com/KgJLsBvIRarGw7TWwAJ8WTU_KLUCc2cN3T6qJt25fQvtyM0PrqmQtAWqqaTqRUx-Nk9fMJF4oR3w8sZRQkV8=w720",
+    "https://play-lh.googleusercontent.com/dc1z40GXvVw4uvrEoXcRRDKuQH07grL2rZw9WZPum-hbpfXmwnryTKEzZnlRuX75iITwAlrjEQ6URLMITiXm8as=w720",
+    "https://play-lh.googleusercontent.com/gKP5-FJcPFiEcLt0FBncqm7w7rAHCfCj37K9RTbGiOpKGNoQyeMwvSgV2l3GwE3qm2zd-r0HQvXY83fzy9truao=w720",
+    "https://play-lh.googleusercontent.com/70okifDGhyZjOU3KjWHM97c1tP0H7gqUEgzOiP_Az8n7qiIWr00BZ74QPaVVFPhQ1qHogN1abMpm2FOcfviF=w720"
+   ],
+   "descricao": "",
+   "video": "vfKYwdepkg8"
   },
   {
    "id": "com.mojang.minecraftpe",
@@ -469,7 +773,16 @@
    ],
    "controle": "t",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/vnn9GYtC2YIZzD95xnfVVkNjqifBseXjy1kRQ4pKaAprl3D3JVbh1dim759P1gBlu937FR6olprE4Y4ds_gT=w720"
+   "capa": "https://play-lh.googleusercontent.com/vnn9GYtC2YIZzD95xnfVVkNjqifBseXjy1kRQ4pKaAprl3D3JVbh1dim759P1gBlu937FR6olprE4Y4ds_gT=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/vnn9GYtC2YIZzD95xnfVVkNjqifBseXjy1kRQ4pKaAprl3D3JVbh1dim759P1gBlu937FR6olprE4Y4ds_gT=w720",
+    "https://play-lh.googleusercontent.com/Cpbc2DnYqHVCokUIWnaXqVHfMp5YX9_l8xDJhE2DzJjm-o9hvId1jqXwoL-FKzxCABE570L5ItiZPKPzxEDtDA=w720",
+    "https://play-lh.googleusercontent.com/81QP_ORgWOu8ck2vKy0KEDMTQYMVXEJk7R1Qd4dR-c2Ih01z7K0tAuz4z-Al8bIVmuAdV4j79OfdIk8-WNR_EhY=w720",
+    "https://play-lh.googleusercontent.com/Gu_Oh_TVrc3I8NkoJWfk4NX7C34SeTHI8e1_RWiW6zbFaZMjKAR5Xj7jUY99z93i3LEi1m9EUBUBe_yZg-DZbg=w720",
+    "https://play-lh.googleusercontent.com/of-EoOTQarxzkJuXXnfEJqFVsECzYRjpCvGVC6w-FrTYDoqbdqvaFk1K2UWQlK_VHUijQbmCmKK589-NwPRMCcA=w720"
+   ],
+   "descricao": "",
+   "video": "6Aaw7LzNQ88"
   },
   {
    "id": "com.rockstargames.gtasa",
@@ -483,7 +796,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/kA2XMX5UYWeX0kYkGG8oomYD-DGms33OPG13kr62ztngpOcbJE60CuO5LlHNtCM_h1lVAKmXLKZhKKnqf1SIfg=w720"
+   "capa": "https://play-lh.googleusercontent.com/kA2XMX5UYWeX0kYkGG8oomYD-DGms33OPG13kr62ztngpOcbJE60CuO5LlHNtCM_h1lVAKmXLKZhKKnqf1SIfg=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/kA2XMX5UYWeX0kYkGG8oomYD-DGms33OPG13kr62ztngpOcbJE60CuO5LlHNtCM_h1lVAKmXLKZhKKnqf1SIfg=w720",
+    "https://play-lh.googleusercontent.com/0_b0GTfucDDThJ-n5-6P3YSWbANt09_salj61c1bKv5mk0SN3CXb9zDMt62viM4Z8fK7jV-rTLnuZALTcsHncqY=w720",
+    "https://play-lh.googleusercontent.com/XM8xYXBgwGwGmO0lVdL5m22ZEoFoc3IbLljWKbdpOgBQZnp6YXYA7P8BnrBxQ8G0nBkvlTzfcLSYUFIQv3W84Ac=w720",
+    "https://play-lh.googleusercontent.com/LHMuYkbP_DzzvzFNnS1OewnYfVFOTGOthhaQygyatBwO-j4BdjX3O0g2ZCvtrUIk4MGUqSh1qI4EFQ1WQSSCjJg=w720",
+    "https://play-lh.googleusercontent.com/YN_aSLLWE9FGMqqjtuD95sDEynROuBGinG4JqcNng_iSDTfFaK9VkH3RxofAeU4clpGjdTS9vUQqTS7cKsKe=w720"
+   ],
+   "descricao": "",
+   "video": "Qsx6ZMfcPUs"
   },
   {
    "id": "com.rockstargames.gtavc",
@@ -497,7 +819,15 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/k9i6FIA1xhynWE5RuMvhmSH9Pqjk5wv6LxCq9oH6H8PVo6xwenzuqbNxHyNY01aKmWSb23qqE3ovqFgqk5-dnQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/k9i6FIA1xhynWE5RuMvhmSH9Pqjk5wv6LxCq9oH6H8PVo6xwenzuqbNxHyNY01aKmWSb23qqE3ovqFgqk5-dnQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/k9i6FIA1xhynWE5RuMvhmSH9Pqjk5wv6LxCq9oH6H8PVo6xwenzuqbNxHyNY01aKmWSb23qqE3ovqFgqk5-dnQ=w720",
+    "https://play-lh.googleusercontent.com/kmC9o5uhxb9W8XDqZmH58d73ODGEd1kfI1Ze50eNNPu1VqIT4yyqd-5qub_LFynlv1wk7wel8H2UlNrdBlv0mA=w720",
+    "https://play-lh.googleusercontent.com/BB8CtSu7xjvJ-el17nHHsPJkGOr1UJji02RQNjA_q9Knu75jBfbBmwMfoP14AV5WrZn0H9TG-hhf-m6Pmbvm6g=w720",
+    "https://play-lh.googleusercontent.com/tHWMJoSEU5u9jNDQtJptcKJ56UNyTTdRu5PK6qIkitTCKbNyAZQ63KT4Chx1nSq-8PzdUkOicimj2IR5OHZb=w720"
+   ],
+   "descricao": "",
+   "video": "Qsx6ZMfcPUs"
   },
   {
    "id": "com.rockstargames.rdr",
@@ -511,7 +841,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/_FyVLKAzPlnFIP0Llmpr67Z_InIVV9n9fZyexqDXbntFKceBYSuDx20AKrp0p3eRKoQqUu9r58ALHpKu8jliQhE=w720"
+   "capa": "https://play-lh.googleusercontent.com/_FyVLKAzPlnFIP0Llmpr67Z_InIVV9n9fZyexqDXbntFKceBYSuDx20AKrp0p3eRKoQqUu9r58ALHpKu8jliQhE=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/_FyVLKAzPlnFIP0Llmpr67Z_InIVV9n9fZyexqDXbntFKceBYSuDx20AKrp0p3eRKoQqUu9r58ALHpKu8jliQhE=w720",
+    "https://play-lh.googleusercontent.com/hLTyoGDOvp4DHgDR8AU5zNCxlIh6W0wlXHuBFP6wyP6u318YU295fBX66viR8amEaBPwi4rYNe5Bxapr7zugmw=w720",
+    "https://play-lh.googleusercontent.com/eZZ1ZzAeeUp9mdfPkJWxe8mJ16OViOO9UIdR6XbDdsuTiASYF_lxVtf3t8cz-rEll5DTMXUKuCf8fLON1bGE4w=w720",
+    "https://play-lh.googleusercontent.com/eK0pv6KzbP_6tC8RIF4hNqOG3b3NFkcs79Vtwr-BnDjTS5yaVv-_HvQxkgVo8FJajPUucIjM0jZCdL5Rk9kRCIo=w720",
+    "https://play-lh.googleusercontent.com/8BQu1Xx7fquBby5ygrhQBrM9eCONEr2IGHNK_68AJR9AWCsTtwgHlTGnYSZVXfAEvAZ4Zyei4gymQV4v4qA8Og=w720"
+   ],
+   "descricao": "",
+   "video": "tqLMoW7oEbA"
   },
   {
    "id": "com.playdigious.seaofstars",
@@ -524,7 +863,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/cp6tR3siCcRhJZqZm7ZLpHkxMkr2glN7sNtHZ7Iq2VmGTfrRhVeGFK154JqD8HJx34sYStKH1PZY0gqjGWl2rXc=w720"
+   "capa": "https://play-lh.googleusercontent.com/cp6tR3siCcRhJZqZm7ZLpHkxMkr2glN7sNtHZ7Iq2VmGTfrRhVeGFK154JqD8HJx34sYStKH1PZY0gqjGWl2rXc=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/cp6tR3siCcRhJZqZm7ZLpHkxMkr2glN7sNtHZ7Iq2VmGTfrRhVeGFK154JqD8HJx34sYStKH1PZY0gqjGWl2rXc=w720",
+    "https://play-lh.googleusercontent.com/sfzmCSZCqR5luV2VWx-3yX2rOg0TpzVLbiZ5VArW87G5xYtqHNqsZdhDIsBx2xy1eFHQk_rvDxVzH9rWfJCGAPY=w720",
+    "https://play-lh.googleusercontent.com/eyrqX0cY8mTjVDcjuVc1xTgfFyIXrcUYh7YEdJka0t43T2ibd2pgFqyRnDokvzEdX_4nJfQNYbYZzBpdMOL0hfI=w720",
+    "https://play-lh.googleusercontent.com/eCNNI8wb1U0Ny9XDbYBWqJJg0vNZLTwkKnp5-5-RZNOvIcI6-H65XJi9QLkXbn3lNFAFs8MA1KAOKF6k3sznUQ=w720",
+    "https://play-lh.googleusercontent.com/VoHOKIj3SE9XOcYaEncPjES_Wb7oYx1l124kxjYF91oF9a1CeJ1OZLfuqC7OG5qjULGaV0dc1Pr9NQdgBn31QrI=w720"
+   ],
+   "descricao": "",
+   "video": "azM68SNAnys"
   },
   {
    "id": "com.aspyr.swkotor",
@@ -537,7 +885,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/w_gMwnuTkqnVC1p_C5rP99CXxB7BppnG8cf8LCI1CfIbI1nI7SxKhU661AU6hH8I45hHcC3tHaPn_005y93VjQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/w_gMwnuTkqnVC1p_C5rP99CXxB7BppnG8cf8LCI1CfIbI1nI7SxKhU661AU6hH8I45hHcC3tHaPn_005y93VjQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/w_gMwnuTkqnVC1p_C5rP99CXxB7BppnG8cf8LCI1CfIbI1nI7SxKhU661AU6hH8I45hHcC3tHaPn_005y93VjQ=w720",
+    "https://play-lh.googleusercontent.com/_s1nfMQiMHS2eMKBPEPmsqVsJ7b1aUrvSW5pzcmjz_e9HSysAk9Rr1j327KjzYhRj0zBmjGEFdAJv2Cwvj27qT0=w720",
+    "https://play-lh.googleusercontent.com/YoMuFLZ2bkC9aq7vFvkjFGEV98x-iOXmfslk0xeWWBJY7FtkPHQG9tgAX8rCFdLA0uKAqDG2mRvR71CYSco4Vw=w720",
+    "https://play-lh.googleusercontent.com/0XwkK5PuzThAzvRkf30zg0MndktoYMGNJy9yVdr47P0TC1YKFgTyVpwErGzjZFfY7164NkB3pW4dJ9lBOVdD=w720",
+    "https://play-lh.googleusercontent.com/1E6nvMaqTqlPLLRfek_b0tM7ivUqkmbWD_r3scgsuIrWvAqe-ZLw0w-QZi-JsrtJt3HZC4aCFsaxSVGxhGzHVQ=w720"
+   ],
+   "descricao": "",
+   "video": "p91nx1TCTXo"
   },
   {
    "id": "com.square_enix.android_googleplay.FFPR6",
@@ -550,7 +907,16 @@
    ],
    "controle": "t",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/oKC8pHsaeUeZ3hzVEGvY4K4GUMu0G3wMyKH8gJQbhRUFKpX3y64QtxW8ODi34dN4VX53kviIlGCAQfDjxKf1ew=w720"
+   "capa": "https://play-lh.googleusercontent.com/oKC8pHsaeUeZ3hzVEGvY4K4GUMu0G3wMyKH8gJQbhRUFKpX3y64QtxW8ODi34dN4VX53kviIlGCAQfDjxKf1ew=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/oKC8pHsaeUeZ3hzVEGvY4K4GUMu0G3wMyKH8gJQbhRUFKpX3y64QtxW8ODi34dN4VX53kviIlGCAQfDjxKf1ew=w720",
+    "https://play-lh.googleusercontent.com/vPp7MWlcl1PSjZ1Ndk3EvB_OnXawlFzhFOlE_Z4Wtq75YENHt15hnlqmnYDiKmy8KgP2mSkTnH2nLwJRbH1f1A=w720",
+    "https://play-lh.googleusercontent.com/l7TWQTekrkOkB3YF9IyDb5AY2rD_5QHqwpX9VWePGZG0GDXqrWvjZenQ25HbCRDeAbo8FOu5VESaxZkIX-4nMqs=w720",
+    "https://play-lh.googleusercontent.com/nHkE_PUJQom4X7nbI4MhwWrIkHHbBekVldMdYVz9mtLknB0n49M7cBtOXr3B7rFRKYWrSyFk3lMU4NfQgnIoJQ=w720",
+    "https://play-lh.googleusercontent.com/Aqjs3bbR7R__JnQ6Q9Kcqr35EarbBJb5rY7KSCNLKHni2otmzw4DKYIaowg5WgYNXES2bOVo1rNni2gN8hiIiQ=w720"
+   ],
+   "descricao": "",
+   "video": "wOkScEsyOYQ"
   },
   {
    "id": "com.square_enix.android_googleplay.chrono",
@@ -563,7 +929,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/q1EF3ATBGQwWyLpM7eXL8fJht_hJrVx6wj2gOQmKml0oCFpgPkpteyn70w1lGhHzbY3ljvudtwkqB694wwlJsw=w720"
+   "capa": "https://play-lh.googleusercontent.com/q1EF3ATBGQwWyLpM7eXL8fJht_hJrVx6wj2gOQmKml0oCFpgPkpteyn70w1lGhHzbY3ljvudtwkqB694wwlJsw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/q1EF3ATBGQwWyLpM7eXL8fJht_hJrVx6wj2gOQmKml0oCFpgPkpteyn70w1lGhHzbY3ljvudtwkqB694wwlJsw=w720",
+    "https://play-lh.googleusercontent.com/LuKaG6X8T81LRLwmF7eUDskgk94rhfKXNz-GhqExLofb0CMsAj15rXeRf_uL2UKArlO5zfA-74gduWfakWYBQA=w720",
+    "https://play-lh.googleusercontent.com/ZeWHLhEHPRy5_LG981tvm9v3jpVEXpB9GC9tJYUjiTCSaSo39UqlcAUv2Ls7GmQTKkpvuWzrTQG4WU3bht0q=w720",
+    "https://play-lh.googleusercontent.com/fjWzZyP04YKvs0xBpWmRP2sjfC3KpuEvh16QJI6CFOZ6xIHzZ7V0ywvVjFUqwIvyd1nCVBEMc8E5PR46i9ruebg=w720",
+    "https://play-lh.googleusercontent.com/keNgOQ5CSiT3iRTEmnGfEK8CZEjd-wUNIbQlpVXWiKzX3aEiSUf26PEuVSqXhXyZwbR8f3ut_bUoy_CuL7HobA=w720"
+   ],
+   "descricao": "",
+   "video": "CjdqYBQgwsI"
   },
   {
    "id": "com.tgc.sky.android",
@@ -577,7 +952,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/pQBukT9rqiswixb6jKf92SEJfrPrNGjWUgQBCYEj84OLPSQkIX0djpoMR1hUnBaGKn7jWBwOjU17NQKIbTDY=w720"
+   "capa": "https://play-lh.googleusercontent.com/pQBukT9rqiswixb6jKf92SEJfrPrNGjWUgQBCYEj84OLPSQkIX0djpoMR1hUnBaGKn7jWBwOjU17NQKIbTDY=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/pQBukT9rqiswixb6jKf92SEJfrPrNGjWUgQBCYEj84OLPSQkIX0djpoMR1hUnBaGKn7jWBwOjU17NQKIbTDY=w720",
+    "https://play-lh.googleusercontent.com/SuW6Th63CK-S_QmZwU6zCeFc4m-U9vjr0FGm7cSsjDRBZgvZTKonZ3gkW2oEXOW4H5xJiI-KLBsJRcjvROvy_Wk=w720",
+    "https://play-lh.googleusercontent.com/wAijm7f7pbpbHc55EWdl5VvmmcH1QTGmFgwPBctk1xVu0Qn-BlA5oC72vpPPuQJ0nGkeSmtoxzegakm7IAYfuA=w720",
+    "https://play-lh.googleusercontent.com/Mr67ohJrnwiota1ls_TWmV7UYvLa1UoNz0ayen8BAjOaV4UvsfnLYssJTkdD3OThyVBX9EQ-YZhHZB07oT6nlA=w720",
+    "https://play-lh.googleusercontent.com/nnAAPXnwtMW1OQl-1bwyMvBYr4ArFmnZzEs9EIbZEVb7qQoyFHqkrDpMO6KGGDX9ewQFQg05CcU2Zwx7o8Johw=w720"
+   ],
+   "descricao": "",
+   "video": "BNoXRsoAPMw"
   },
   {
    "id": "com.hg.titanquestedition",
@@ -590,7 +974,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/-gnr-jKdkpdP_7B810mYJ_tXuReNBn2YNPlJ4wHETt4oC7Kogw28SKBS6eUJnjHPhsx1wV8exnP97jUw6qr5=w720"
+   "capa": "https://play-lh.googleusercontent.com/-gnr-jKdkpdP_7B810mYJ_tXuReNBn2YNPlJ4wHETt4oC7Kogw28SKBS6eUJnjHPhsx1wV8exnP97jUw6qr5=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/-gnr-jKdkpdP_7B810mYJ_tXuReNBn2YNPlJ4wHETt4oC7Kogw28SKBS6eUJnjHPhsx1wV8exnP97jUw6qr5=w720",
+    "https://play-lh.googleusercontent.com/xWum2_UNGn0pGPUBLyHgnf98gdzfp7fTbKne_K6gUhPkdD5uLPb_Ieufb9FSqiS9m-FluFAar3OVFyANFB31=w720",
+    "https://play-lh.googleusercontent.com/iY1UdAvBO9ob2NsazKHIoaUAzCIP8NJbIqHWKZTHBTSwvVZ-TztcCGBJR8hVpe9_O0lJNNYiYm4X5lgMUmzv-Q=w720",
+    "https://play-lh.googleusercontent.com/QUfZHMGhZ-rYF3Z3VORNpwL0PbJe_bydFeHULaU42uiGSVIjGZK8gmwGqp8SbteUbc4F-0VVePL5Cnblk_lq=w720",
+    "https://play-lh.googleusercontent.com/-olMQjW1IaOlDsP5QcxIYTPwAOif8QYluCs4mu-oXnFgo-hQwuFnkeuwcLHoZv6TNjd3p-m7QPLuM9JZguMb=w720"
+   ],
+   "descricao": "",
+   "video": "iWE28_X1Wzw"
   },
   {
    "id": "com.bscotch.crashlands",
@@ -604,7 +997,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/e6VIXYO-F6Qn1hg1j55EYJCWH81c05stcG-iXkENOAyE24Tj9Et2dOglvjzhaa9Efm-hJFQFloWZ0yah0mhF=w720"
+   "capa": "https://play-lh.googleusercontent.com/e6VIXYO-F6Qn1hg1j55EYJCWH81c05stcG-iXkENOAyE24Tj9Et2dOglvjzhaa9Efm-hJFQFloWZ0yah0mhF=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/e6VIXYO-F6Qn1hg1j55EYJCWH81c05stcG-iXkENOAyE24Tj9Et2dOglvjzhaa9Efm-hJFQFloWZ0yah0mhF=w720",
+    "https://play-lh.googleusercontent.com/mvu_LQIk2iJucbv1BVZfIBMn3gQqtV5eg9Zt2lDJd3UEAuegKuzpiKIL22HwNtaj2r6x7bhCECkMDVvsjgOHKA=w720",
+    "https://play-lh.googleusercontent.com/XCZnog0U6kBmluGSM9q-XGkDPLvbE-VroT42J3HhfpvoA45iTeO9tfi1IOej4_hHL0-U5vyKW6dgMBaXDPtHew=w720",
+    "https://play-lh.googleusercontent.com/OAQGMX4KtTbMm3T5N9On7pZ_AwRVCv6yPzsisB--c4Bxo5p7TMW3y-K0C-9rGng0HT9hbb3iEBGTt0DLvz8w=w720",
+    "https://play-lh.googleusercontent.com/1Z9c5J0UcFJJ27pB4BoI9XsRhrVArJZ_QfRI690nnUPyW524QGo4a5ZtMnOgbCnVp9lZGOIZK3CBLhPy3_SOgA=w720"
+   ],
+   "descricao": "",
+   "video": "s6nkHXRIB_g"
   },
   {
    "id": "com.unknownworlds.subnautica",
@@ -617,7 +1019,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/teE5FKKfWYSAVOreZb2VpfZHQ3v1PEKZ6rEQ9XPYIXESMT7v8gzUxHxs7316w9TgU8y7ir-nx2Aw6I880-Cw=w720"
+   "capa": "https://play-lh.googleusercontent.com/teE5FKKfWYSAVOreZb2VpfZHQ3v1PEKZ6rEQ9XPYIXESMT7v8gzUxHxs7316w9TgU8y7ir-nx2Aw6I880-Cw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/teE5FKKfWYSAVOreZb2VpfZHQ3v1PEKZ6rEQ9XPYIXESMT7v8gzUxHxs7316w9TgU8y7ir-nx2Aw6I880-Cw=w720",
+    "https://play-lh.googleusercontent.com/i93bAewlJQQgkPx9ZbSCowPNKsBoJuzCibqGI5ZpI3aKijsphpbEuOB16yU7wIOjSQgA-RwhAhARtFfIKovYzU4=w720",
+    "https://play-lh.googleusercontent.com/Veq6iJJYhcQeb7iUxEDo_rmTl8DwhizdbYuaz8ZtMgw3yvZRU6OgMX0S037DZqLoOIAkeJv7ifiU2Thswgzw=w720",
+    "https://play-lh.googleusercontent.com/OfhdIL8PXUo3F9pNC6h6FTAJpP15COWwnQRXc8DMqpVo6ZzrrXNVsmh-9Gbj2ShS-Zk89kU1IXznO1io-uhDQto=w720",
+    "https://play-lh.googleusercontent.com/NfwgxxQ0yNLQOTSzUCz_qvjsAsNnnnj6VauBZr7JsihOozC1GpOQZQaTBbJl0x_WNNhBXYCc2Xh3hdjDXNX6tg=w720"
+   ],
+   "descricao": "",
+   "video": "bVUfJW8aFp0"
   },
   {
    "id": "com.BlackSaltGames.DREDGE",
@@ -630,7 +1041,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/U72rBLfOAC2o1H0Xd0ky3XSrA2oZ5KppyD6UOionm-6EtjLUsxVkSz4moTf4iklJYhWDR2CdfSR_7seKf1nSQnc=w720"
+   "capa": "https://play-lh.googleusercontent.com/U72rBLfOAC2o1H0Xd0ky3XSrA2oZ5KppyD6UOionm-6EtjLUsxVkSz4moTf4iklJYhWDR2CdfSR_7seKf1nSQnc=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/U72rBLfOAC2o1H0Xd0ky3XSrA2oZ5KppyD6UOionm-6EtjLUsxVkSz4moTf4iklJYhWDR2CdfSR_7seKf1nSQnc=w720",
+    "https://play-lh.googleusercontent.com/QSfXzvRUAN-zZ3UlajXXgAE_qp5HUW01tGlldDqIoyTvtj_sRhS0TpGey-bFZs_oqNZQQcqIJd-IzVRIZqQ1Hg=w720",
+    "https://play-lh.googleusercontent.com/9Ff4bHEduESlYtmcDRcRQ5d2zl9hstDDKqOlq5IiWF-U31K_ZNScmJOiNQJIZr6fjLa2vIyGgrgomCrPo_y-pY8=w720",
+    "https://play-lh.googleusercontent.com/mIC5ZezgeTJ6garaZwKtzFShPMg53ArQ02zBbMM5801wm5FKonS79lQ_MnasRBKLYMxpG-8JytYKRpHCvMZa=w720",
+    "https://play-lh.googleusercontent.com/hYnt3CKpzGN07kHG7YQgBEQkx9Q9rtUc1i0pAwENzAr_VWsv5OBUhcR_GhEDYak_DThBSTafdg91P8PycegI=w720"
+   ],
+   "descricao": "",
+   "video": "sJX9VSp2vAA"
   },
   {
    "id": "com.the10tons.dysmantle",
@@ -645,7 +1065,16 @@
    ],
    "controle": "s",
    "bloco": 2,
-   "capa": "https://play-lh.googleusercontent.com/TTkW3ehR7fG2ReL76fTdNpKyr1yE_Zb5yV6iR5bYmz5JpNrBUttsbg-9t7ik4p_wj-9RtwlGheKJfuztxrbU=w720"
+   "capa": "https://play-lh.googleusercontent.com/TTkW3ehR7fG2ReL76fTdNpKyr1yE_Zb5yV6iR5bYmz5JpNrBUttsbg-9t7ik4p_wj-9RtwlGheKJfuztxrbU=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/TTkW3ehR7fG2ReL76fTdNpKyr1yE_Zb5yV6iR5bYmz5JpNrBUttsbg-9t7ik4p_wj-9RtwlGheKJfuztxrbU=w720",
+    "https://play-lh.googleusercontent.com/EzXhFk6qzrEhkOwxPnC0kor305DmvA84UA_o3KLdq5CCDZBrKN78LSOQFJ7xfGz_-FAXdU_ErNUNz3v0eeGCRA=w720",
+    "https://play-lh.googleusercontent.com/OUXH9-FtDWOM12hRQeCduHby7uk2A3G3lAwzcconkzZb-S-4qlIfhJqrhhSWe0eSf7Db3CK3ZEvCByQYUFnoEw=w720",
+    "https://play-lh.googleusercontent.com/PWNcGjD4yzLQe7AU4SgIYQFC6_lP33eq02WRo-2-Hd_KdRRdDqF7wiFw7LauFrvjaugblvWqWIG7Vo_GIX06-Q=w720",
+    "https://play-lh.googleusercontent.com/zG4jsuryGNmwQR6uU0VmPi206cJ-s8wmM_OaDmoHEMMgxoeXsQNUaYI22wcLM-7hWP5ZP502nLQZzrzPrUyMbw=w720"
+   ],
+   "descricao": "",
+   "video": "DqZD5lS9zl4"
   },
   {
    "id": "com.feralinteractive.gridas",
@@ -658,7 +1087,16 @@
    ],
    "controle": "t",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/OPXU9Y4Kba8S_cXLsgVm3lWkaBY6UiM6yxu3l7VmosDN9Z_nG07c-bVzh8YEjWQMD-cy6jgczJAHKlmCAA0R-Y0=w720"
+   "capa": "https://play-lh.googleusercontent.com/OPXU9Y4Kba8S_cXLsgVm3lWkaBY6UiM6yxu3l7VmosDN9Z_nG07c-bVzh8YEjWQMD-cy6jgczJAHKlmCAA0R-Y0=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/OPXU9Y4Kba8S_cXLsgVm3lWkaBY6UiM6yxu3l7VmosDN9Z_nG07c-bVzh8YEjWQMD-cy6jgczJAHKlmCAA0R-Y0=w720",
+    "https://play-lh.googleusercontent.com/AnWgVagjCwaY-i8ID4wYEcL4onpcsC09vNQpJcBJS9cL0g3UJjvlX4gn_1RkCo7SFsxmut0fsV82ljJxFO85-XE=w720",
+    "https://play-lh.googleusercontent.com/vHIAFBXN1QtPfJTjGqzrOes-8HwFwDZi9ryQW4o9KiWpQEqEinLPMnFA7Xx6bCm42bph4XIxwoRoBo1Jk1PA=w720",
+    "https://play-lh.googleusercontent.com/71qbaysF13Fg295injYuzmYxtXcBGCzUm_UTbkB6ntxujOG9Cr83tfsPd1ZXO9bTWL5wqb5qq2PUEZyTiq-mHWY=w720",
+    "https://play-lh.googleusercontent.com/u82MasiDLeiLbxOEdufVOoNk6VCHI5OLnTyAQ-CTj1yNqv6XKq9m09JJJtFaFbqWkprdm6UD9OHXlYIEaj1jmA=w720"
+   ],
+   "descricao": "",
+   "video": "HzR-AtEoVR0"
   },
   {
    "id": "com.feralinteractive.gridlegends_android",
@@ -671,7 +1109,16 @@
    ],
    "controle": "t",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/Fo507nKsG14tAFgN8DgPS57Gw5Iltd1mMjf2gWBQzyz3Hz8NSbXu-iKnhriD8ArJKTLzG8W6qD41NVd7Urxzcg=w720"
+   "capa": "https://play-lh.googleusercontent.com/Fo507nKsG14tAFgN8DgPS57Gw5Iltd1mMjf2gWBQzyz3Hz8NSbXu-iKnhriD8ArJKTLzG8W6qD41NVd7Urxzcg=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/Fo507nKsG14tAFgN8DgPS57Gw5Iltd1mMjf2gWBQzyz3Hz8NSbXu-iKnhriD8ArJKTLzG8W6qD41NVd7Urxzcg=w720",
+    "https://play-lh.googleusercontent.com/rkzBcY_1Q1-Be4JvPoSfQCkC4XuoZ3JK9wASYNr3QkGFjbB354xUhSXYVzBFXKqOicBzo6q1yQ-3d-l0TV7B=w720",
+    "https://play-lh.googleusercontent.com/9GuNWJy-JJNP2K3fNvpxkjRrcIRPYQV1lOw5x_5_rFJtoZKthX1RPISYfrk_CX-8t1EPB6aOdHP0d5gl8U2uzcA=w720",
+    "https://play-lh.googleusercontent.com/9n5n8YtsEpgGYg51dEE5cCk6FE36b7b1xyxB6g0ABMg6LpiIg1r_fCIibE1n7foxMCxa73MEPgVEKABy_ALt=w720",
+    "https://play-lh.googleusercontent.com/3dCXinzdLEJ2SuYVnZC48oX2ZVvGQiNuTNjSDDWxj6kNbQWmJ_IK7s_fAfSgj691UcOXhjG8U7NjS54N7gmQ=w720"
+   ],
+   "descricao": "",
+   "video": "ZfejIH77w4c"
   },
   {
    "id": "brownmonster.app.game.rushrally3",
@@ -684,7 +1131,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/iPe3UYtr1n39hqUH4bK13gm4CQqNaRfH_zWNqhrZVUFi6m8269tSDiYuwmS4phpTkGZljI2PTKF4OkU8xVnU1b0=w720"
+   "capa": "https://play-lh.googleusercontent.com/iPe3UYtr1n39hqUH4bK13gm4CQqNaRfH_zWNqhrZVUFi6m8269tSDiYuwmS4phpTkGZljI2PTKF4OkU8xVnU1b0=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/iPe3UYtr1n39hqUH4bK13gm4CQqNaRfH_zWNqhrZVUFi6m8269tSDiYuwmS4phpTkGZljI2PTKF4OkU8xVnU1b0=w720",
+    "https://play-lh.googleusercontent.com/CLtl6qRQi70EX5BQeu6-r01nAotii0deWvYTYNeSjukpvuewhkKsg6eK2VdWnvpnR2rsTScBbGHbEhgWWYqx=w720",
+    "https://play-lh.googleusercontent.com/zdL7tq0SxFAfmS0hiSqSfTiLuz0YwnZtZSesY9S7Zi9UiQbnYOlCVOMHgjslNvE7AxMCbut5-CeW6q6qi5YW=w720",
+    "https://play-lh.googleusercontent.com/94TJ8kMX3qCM5_kr-mqcNBpwJD3JzVeypsCoLCRhBCuJlQ0Ep8YKG-zbujtcvNo90crJA2rnnauK0ybMXvApzrM=w720",
+    "https://play-lh.googleusercontent.com/KD7ilVOBnxXTXqsisDztV3LlcPw5Zb5BIx9iGxlnzADFoDu2L03mwJL7Fr7bCXEkhuTDeo3qsoeaLaWUFndL=w720"
+   ],
+   "descricao": "",
+   "video": "opNJ7Yzz7p8"
   },
   {
    "id": "brownmonster.app.game.rushrallyremastered",
@@ -697,7 +1153,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/oSLvHMroPRh-mz5x5lMitvnnjt3EG1K8uakNRR5OsIIwsOkiRLVEHIeX7CRv8i9ANj01HNwSvZOWhKj4qazyHQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/oSLvHMroPRh-mz5x5lMitvnnjt3EG1K8uakNRR5OsIIwsOkiRLVEHIeX7CRv8i9ANj01HNwSvZOWhKj4qazyHQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/oSLvHMroPRh-mz5x5lMitvnnjt3EG1K8uakNRR5OsIIwsOkiRLVEHIeX7CRv8i9ANj01HNwSvZOWhKj4qazyHQ=w720",
+    "https://play-lh.googleusercontent.com/eq9fqCOHOLt432QW1F7xMalHsM7CpAc8CnqEZdf0pFRmJCPigKOdBqwfeyB-OF58SQycDxbVm9rnN7LDlovc=w720",
+    "https://play-lh.googleusercontent.com/-LX0GJ-WgtrOmB-mWqiJ6zJ6v2ikWd1KKCD7eeqokWSnZUe3eLrQxlvsE8te3rnlAmRy8-6i8Id3W1H30FyuAg=w720",
+    "https://play-lh.googleusercontent.com/jLso9yKHhnfZoyBZwMBfd4sVwgdzw58zrJD_4vwzhfv88_Ylnnd-GQNKkJ_SJtRBGYnTBAR9lQDVwkk-dOrxbg=w720",
+    "https://play-lh.googleusercontent.com/wGPaZPHqYQ0ZrOIVQQ4NQaNE9dlA7NTzFXhEkndQTLoNgcxJVVplUlD8Jac7t9GB8HeZuKvpwAJ1AlDmgrizIw=w720"
+   ],
+   "descricao": "",
+   "video": "GNOn04kTcfg"
   },
   {
    "id": "com.gameloft.android.ANMP.GloftA9HM",
@@ -710,7 +1175,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/ZB5M3TakGMm4R4LKdQBl1f49tMYwmzFrV9It5_cN04CO2XXn0KCuYScU20lkB6rqWWlaVW3wyBUNZot3Fms0XA=w720"
+   "capa": "https://play-lh.googleusercontent.com/ZB5M3TakGMm4R4LKdQBl1f49tMYwmzFrV9It5_cN04CO2XXn0KCuYScU20lkB6rqWWlaVW3wyBUNZot3Fms0XA=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/ZB5M3TakGMm4R4LKdQBl1f49tMYwmzFrV9It5_cN04CO2XXn0KCuYScU20lkB6rqWWlaVW3wyBUNZot3Fms0XA=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaiG1XKCNlGfkOdivbRoe84doX5xisEuszZT8CTv98DARb6DRKgcpLQRXp8dxhl7q4-S4c32yNVleAGCXD62gk0OUss9sQ=w720",
+    "https://play-lh.googleusercontent.com/d16aGMZ3Qe5H43cIO3g2uC5xnvySfmvAu0bCpcOwZJ8907A-5n74Z8OjreO9klfp3axlAUv39ZODwOKKKVhbfA=w720",
+    "https://play-lh.googleusercontent.com/WDavvqLAupx2oyJtt2ardObFplmgXIKW38KmCwOkh_B-xKMfKObRi9L8uiLdvRpFsVGvqHray5UBC4QqsDC7Uw=w720",
+    "https://play-lh.googleusercontent.com/DTQVhqvCX4Rj_0nhqCSVbBLSVvwVuWV3Um16y4CeEptOnIaWxdHbbw3k-CB6GDoM54re_haRCxOX0HzzPZM_BA4=w720"
+   ],
+   "descricao": "",
+   "video": "AKUZutYy6pA"
   },
   {
    "id": "com.carxtech.carxdr2",
@@ -723,7 +1197,16 @@
    ],
    "controle": "t",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/sN6E7e0X4b_SJddaxQlEo8xjoniZ_O0lf4kNEXkDSIHN3Kx_QDagJcC9qcIgqZkvkzOV88B7_ztjTIV0Klai5A=w720"
+   "capa": "https://play-lh.googleusercontent.com/sN6E7e0X4b_SJddaxQlEo8xjoniZ_O0lf4kNEXkDSIHN3Kx_QDagJcC9qcIgqZkvkzOV88B7_ztjTIV0Klai5A=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/sN6E7e0X4b_SJddaxQlEo8xjoniZ_O0lf4kNEXkDSIHN3Kx_QDagJcC9qcIgqZkvkzOV88B7_ztjTIV0Klai5A=w720",
+    "https://play-lh.googleusercontent.com/AN3aKbtKuIe8yuMZ8Tnq7sMK01DYW78dK9P8BBoGbyE_2oLkIkZin09xsdFVmNyfJoC6IYh4vy04RvwHrOLUqw=w720",
+    "https://play-lh.googleusercontent.com/UAmL956RJrhAyTfivgfY2xTXi1Ubp6u58-4vQh7IKYuYzoXfLPiWpm0H3P31tHtJRTEZrZTC4dMz2E_QFg0XFw=w720",
+    "https://play-lh.googleusercontent.com/0Tz5ADZ34L0rF6ma-2NZWgwq-Oohk_VPLzs0m72BFEwhwvQZXMfs7Cf780FKfU42PQu0BLZbmKiK3uqjukUd8A=w720",
+    "https://play-lh.googleusercontent.com/uvo9G7pc3bRAfyt6EnQ3-hBLLKaKQJGHh6FrT8esPDv9tLBJgXrHSZDUoCYOOPEQoUTab5-t-N1HXHzHeEQ2=w720"
+   ],
+   "descricao": "",
+   "video": "aYywoC-EEAI"
   },
   {
    "id": "com.hg.wreckfest",
@@ -735,7 +1218,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/DJ_B_KYpibk7ibERxgZY9MNQZFpkSz4_cbyNFBp9QXxTiXKVDp9mFHacIfNLK_-GN9qYrakvYqRmAu0BP4XTCQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/DJ_B_KYpibk7ibERxgZY9MNQZFpkSz4_cbyNFBp9QXxTiXKVDp9mFHacIfNLK_-GN9qYrakvYqRmAu0BP4XTCQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/DJ_B_KYpibk7ibERxgZY9MNQZFpkSz4_cbyNFBp9QXxTiXKVDp9mFHacIfNLK_-GN9qYrakvYqRmAu0BP4XTCQ=w720",
+    "https://play-lh.googleusercontent.com/z0yOj2b9uJXpo8K8xvHR0-Yn_zYsSA8lnF5R-2XVHSSwCseopMeM5lbUPXzY3QmOg_lqeminuHeXq4x4rk9D=w720",
+    "https://play-lh.googleusercontent.com/y7DgKDOPxDMRKJJ5c3w1IcS0arrQ-WDJDZ5mb0GbAeQyd6cmUiMYPNPaUVQ6i--D56PI0A-H5FCPpKj9ehWWX0M=w720",
+    "https://play-lh.googleusercontent.com/x8czQ03NurOMU0eYTff9U1q5wrxjr8i4aZF2CXJOI6kV0ll5PrF2e7cffkAfP3piyUvg7HE9dD68QAQYjdGzCqU=w720",
+    "https://play-lh.googleusercontent.com/-RTdWLMoZP4SlK2lGe_lrE8ePxJnmcgQExhgGw9-WeA0H_Pfz__Ird4yYTefCIPL7taSR-dOqL18rDZKL_l06Q=w720"
+   ],
+   "descricao": "",
+   "video": "DPNB_EGfFpk"
   },
   {
    "id": "com.vectorunit.silver.googleplay",
@@ -749,7 +1241,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/blUfgXCUoT5QbgKFnP37DxGHP_gnnhlu7nkiRw7UBza617vNRGz2tiycRx14-JCzsnNFdRRlmo98neLyvn8vrw=w720"
+   "capa": "https://play-lh.googleusercontent.com/blUfgXCUoT5QbgKFnP37DxGHP_gnnhlu7nkiRw7UBza617vNRGz2tiycRx14-JCzsnNFdRRlmo98neLyvn8vrw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/blUfgXCUoT5QbgKFnP37DxGHP_gnnhlu7nkiRw7UBza617vNRGz2tiycRx14-JCzsnNFdRRlmo98neLyvn8vrw=w720",
+    "https://play-lh.googleusercontent.com/E8oJCCefb_-uupVdxAe5a_WzRS0dQ4cGk1jMiwUO1zy8mzNiAxWAlrOdS1uEOKcPiTFeB-GpB5aaZhvpkw906To=w720",
+    "https://play-lh.googleusercontent.com/tqQKK4yQ5uoZO7iH6upjIzw5W67PWUcrPDdDWC_0CuQkZoCJK7LQgmKKjLGo_WCIYyyGCAIl94Mgnb7Fe8Dwow=w720",
+    "https://play-lh.googleusercontent.com/k2VlKax_xrdeJVM3CXJqklPYMCCwI_78QdGLAg3qJo_yWZK6AIhjoopALgJWIzoMwDUw_vEez9MZM5xK16A76Q=w720",
+    "https://play-lh.googleusercontent.com/dSJj0Z5ooVdqtBJgl2cNAc323pTIIEkXVx3vNdpbkAznT06-7iu636fILVd99WfXHOGwIKbGpWwDdlhb8DMS=w720"
+   ],
+   "descricao": "",
+   "video": "nLzaewGju-Q"
   },
   {
    "id": "com.noodlecake.absolutedrift",
@@ -762,7 +1263,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/X70WT3HyxX2VPkCruqbhWa5PPvPy0lmEM8vOb9zo7kdhPecRxzDtMyE2MxItl8niP68HZDzBU0BElq8yB6eImxU=w720"
+   "capa": "https://play-lh.googleusercontent.com/X70WT3HyxX2VPkCruqbhWa5PPvPy0lmEM8vOb9zo7kdhPecRxzDtMyE2MxItl8niP68HZDzBU0BElq8yB6eImxU=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/X70WT3HyxX2VPkCruqbhWa5PPvPy0lmEM8vOb9zo7kdhPecRxzDtMyE2MxItl8niP68HZDzBU0BElq8yB6eImxU=w720",
+    "https://play-lh.googleusercontent.com/3-wiiXDgctjrdZ5TpVcqs3ZjFzZYIYpFircwPBGk6K7gj-s9er10gz3CItJJVg_EwmLxN8CvtiSGDHMt5NJT=w720",
+    "https://play-lh.googleusercontent.com/XS1j3OzyDm6C1680yUPxSR61O9eE0XQEarABWbXpLjqheW7Kr19WbvswaNL6PhVH70I5qjslWh3VR_Iy4MtIgw=w720",
+    "https://play-lh.googleusercontent.com/X6dnxK6KTEkcVsAfCz5wSwRLHGMZ49JT39SdKYNmpTqYRKU8Mi2AiAX3kL-nWVJ4TAKDWQa5nU-Rf6Nn09R0=w720",
+    "https://play-lh.googleusercontent.com/CbgSbcIL6a7a2CVKkvkMf78KVPEiuUnd1P169HddYlsURygfDiNvTVRBLnZmLIsjjKr7eualXNY0h_YQB1vl=w720"
+   ],
+   "descricao": "",
+   "video": "Q8Uu4LstMF4"
   },
   {
    "id": "com.noodlecake.descenders",
@@ -776,7 +1286,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/Lv7TipgxZ1nOdX60nuNKcOC9tAoiQOfjGuMtahv4Z-11VvMxFP3e7qLJSiIE_W61XJ6rZWr07MRDfk2bKONfEz0=w720"
+   "capa": "https://play-lh.googleusercontent.com/Lv7TipgxZ1nOdX60nuNKcOC9tAoiQOfjGuMtahv4Z-11VvMxFP3e7qLJSiIE_W61XJ6rZWr07MRDfk2bKONfEz0=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/Lv7TipgxZ1nOdX60nuNKcOC9tAoiQOfjGuMtahv4Z-11VvMxFP3e7qLJSiIE_W61XJ6rZWr07MRDfk2bKONfEz0=w720",
+    "https://play-lh.googleusercontent.com/fhBiCLGWIHa7Doxu8pxPRp0ek6hyV-Uwk3ZXWeAYI5rZgXqWEJTVdNfMVhNyvSq4yHsfQrwrH2IsBqkQMidEJg=w720",
+    "https://play-lh.googleusercontent.com/ZeediBdZBRbEq7S4RArAFjWtkyeanTJO0bM8-XRnl2Fv4qnsB_hlmNsph0w8aXoIC1ZVL_kLi_Q0h_q4Ui8NGw=w720",
+    "https://play-lh.googleusercontent.com/zidK3FkPbUZEcrPyiRBU9AILxFvKWUiADbXmacVmmuh6nOZ3r4DxoCJfuZueSqzjbWlF5FxjqzdEjTljaFfB9YA=w720",
+    "https://play-lh.googleusercontent.com/a_XQS2cniClfjGVbTEZdhJPz-_5f3BhBH7V2Jv5qGU_gCll5tveuZxrd5bkhYnTRwp52_OwCHwMygohrkXk4lIg=w720"
+   ],
+   "descricao": "",
+   "video": "TNzaddydKzg"
   },
   {
    "id": "com.fingersoft.hillclimb",
@@ -790,7 +1309,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/hJKqc5yh6HrSG9SqA3PPNtV5FZq1XLEzht50IDMbcuRrc49WQdkzC3OKlN0nw3Xt5XWoG6sQZ4vAvl8Dx6WlinI=w720"
+   "capa": "https://play-lh.googleusercontent.com/hJKqc5yh6HrSG9SqA3PPNtV5FZq1XLEzht50IDMbcuRrc49WQdkzC3OKlN0nw3Xt5XWoG6sQZ4vAvl8Dx6WlinI=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/hJKqc5yh6HrSG9SqA3PPNtV5FZq1XLEzht50IDMbcuRrc49WQdkzC3OKlN0nw3Xt5XWoG6sQZ4vAvl8Dx6WlinI=w720",
+    "https://play-lh.googleusercontent.com/yGYH3epR0uDRwBpLltzeO2umTQ41WklbnE0LxzI57U5gY6RrOPcDxPwXF-ZdcsZjZ4OIsWCLhJfshLdvuMZxtg=w720",
+    "https://play-lh.googleusercontent.com/kwgOCrGdEBMqwWKSGo7eCvqZ4pjBIdCRZmVcc1tdK0yMkb_XlM7ay2KXRH6bUde95dHvG3Nu58HpxqKpHroNbx0=w720",
+    "https://play-lh.googleusercontent.com/0XrBmH2iK2c4nltAWAFHha-BVpmRc6iJIt-dbl75aG46mr7uQYoFD7WIY_BG5HG767AfbCcskOJhH13dlW7S_Q=w720",
+    "https://play-lh.googleusercontent.com/wIPT8Yp5VHNwSWbVeyeK8U7FuoLOY6rpiDlsZwIuRq5jVC89kh1zoU_quYABnLt4dnKxzxpO8Aga_X2c7Z4OBw=w720"
+   ],
+   "descricao": "",
+   "video": "d7GDbVbksa8"
   },
   {
    "id": "com.vectorunit.cobalt.googleplay",
@@ -804,7 +1332,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/IkRgUt_bBGLdLDtjxhUgvnHtSHmhOzxdAIlfe1TQyGIFiJD_HH791sC6h3ZPnPxVo26KgcYlwy0Ef7RrcDrF=w720"
+   "capa": "https://play-lh.googleusercontent.com/IkRgUt_bBGLdLDtjxhUgvnHtSHmhOzxdAIlfe1TQyGIFiJD_HH791sC6h3ZPnPxVo26KgcYlwy0Ef7RrcDrF=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/IkRgUt_bBGLdLDtjxhUgvnHtSHmhOzxdAIlfe1TQyGIFiJD_HH791sC6h3ZPnPxVo26KgcYlwy0Ef7RrcDrF=w720",
+    "https://play-lh.googleusercontent.com/bzCB09W_kar9BHeeOLc3MyWVmVIU8I4ngnjNBeCNLvBwLko2Hhb98-2ytSoaAfgukB1Ww4vUw8BaDn0-lp2_cw=w720",
+    "https://play-lh.googleusercontent.com/PiomZELUX2CY3ADk9GtEUDRQKCCsoyK8wcJrOAFnNNUN9TWRcDDg2sVJ9RysXycHhjYiXNAtCDTKztq_IqNn=w720",
+    "https://play-lh.googleusercontent.com/fl5DBQEnraoXADuQ1cSZaogQkgFcsGKuAZADUOskc5uWOqhQVssdptKMuMGGPVBdaHGPYXGYMSbBXvdBAf5NnXE=w720",
+    "https://play-lh.googleusercontent.com/ydHFTbjWtfOU4o1joh8ER5V1NnVnxb0iMewnh8n6VYlACQL28DqWJRRF2pF64BVKcwrL5QMWjfd0FEtZPzVp=w720"
+   ],
+   "descricao": "",
+   "video": "at3RgV56FIo"
   },
   {
    "id": "jp.konami.pesam",
@@ -817,7 +1354,16 @@
    ],
    "controle": "j",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/fQlvdAHuL8xH1mkOjErJD_yGrOvvGZ1yuIPpZATVoD_TTzkN1IcnV_0oM9UmwAgHR7W0BpqIWd6FDliuHBQ0Rw=w720"
+   "capa": "https://play-lh.googleusercontent.com/fQlvdAHuL8xH1mkOjErJD_yGrOvvGZ1yuIPpZATVoD_TTzkN1IcnV_0oM9UmwAgHR7W0BpqIWd6FDliuHBQ0Rw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/fQlvdAHuL8xH1mkOjErJD_yGrOvvGZ1yuIPpZATVoD_TTzkN1IcnV_0oM9UmwAgHR7W0BpqIWd6FDliuHBQ0Rw=w720",
+    "https://play-lh.googleusercontent.com/wv9C5mFP1wbSB7fFTjPSjPI8ZKv1knCDATzxfIWylZw01lxVi7Ag9YCAJd8_3WpEil0TIHxod_FcsvR0cTIMTA=w720",
+    "https://play-lh.googleusercontent.com/xnT1S1IstOTLQtePxiXC9UN-1X4agYXS9tPdJWU6El6W0ufnuSY8dz0X0yUvT9wFoOLj2yiDGjzLCuGl4WPC=w720",
+    "https://play-lh.googleusercontent.com/Ii-cqZOK_iVK1CABJUpFi9SHxga3fa_RHz6kNNRlSj1s5RYO36iCHlaQSq_wO1F8I4-nw9fUjV0uepeAdhSH=w720",
+    "https://play-lh.googleusercontent.com/mPGLSsz6J3oyy72-tnzAL0F3PSHrsR_RwewayIm68uocyV-fmAl71g84ESpNbZCYJox5hSJjlLjuxmgAi0us5w=w720"
+   ],
+   "descricao": "",
+   "video": "qvhrgECFN2w"
   },
   {
    "id": "com.t2ksports.myteam2k26v2",
@@ -830,7 +1376,16 @@
    ],
    "controle": "t",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/rKhtPbMNkt-0uvmg8aXYr7LbwgzuRvCOQ-onoz9iVaUDCUsCnmZxy4b7Rf5ng1_5H6VAHjCaCG5mvFja9oYx7g=w720"
+   "capa": "https://play-lh.googleusercontent.com/rKhtPbMNkt-0uvmg8aXYr7LbwgzuRvCOQ-onoz9iVaUDCUsCnmZxy4b7Rf5ng1_5H6VAHjCaCG5mvFja9oYx7g=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/rKhtPbMNkt-0uvmg8aXYr7LbwgzuRvCOQ-onoz9iVaUDCUsCnmZxy4b7Rf5ng1_5H6VAHjCaCG5mvFja9oYx7g=w720",
+    "https://play-lh.googleusercontent.com/pqUTXEVWSKWTUGMxiAFXb53uTSgJ2x4k3padyskwHQjnlN2PDqZXIiR_uXLBPXskJ2RvD6v17GGXwrDvmd9Kmg=w720",
+    "https://play-lh.googleusercontent.com/S0RmyhWW9HGFbrGttJAhUpkQxRNBjPxCoOkWV95pPSQ8psymIQbVx5-Tky7xrdjPmVcVpzMIm_oH6NcvKZAxeg=w720",
+    "https://play-lh.googleusercontent.com/ozcjpkqbacqg_LkCTUGJgTV_00i5Ho5AyIDP3KVFgtP8GhQNzvv9RlHrnBVMF40sV7TFxOgV2zFFznVyCiFPXA=w720",
+    "https://play-lh.googleusercontent.com/RaGOflTUS91cOxIBfJ9Z3IqenQzUaMUzq-Bw0-GLIU9j4oo-F1dCS3auHy55ttBGslX0FcoTVO1cTjdc4vbv=w720"
+   ],
+   "descricao": "",
+   "video": "ON2bIxoLrQ4"
   },
   {
    "id": "com.ea.gp.maddennfl21mobile",
@@ -843,7 +1398,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/7rzal7m68_-wQt0ZESGGx-ExGQS5UHKW1oXvVQIaNgdmKOkIh9NpAOB2ISNDPoRjRGlQdykgcjkZkJQRnCKA=w720"
+   "capa": "https://play-lh.googleusercontent.com/7rzal7m68_-wQt0ZESGGx-ExGQS5UHKW1oXvVQIaNgdmKOkIh9NpAOB2ISNDPoRjRGlQdykgcjkZkJQRnCKA=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/7rzal7m68_-wQt0ZESGGx-ExGQS5UHKW1oXvVQIaNgdmKOkIh9NpAOB2ISNDPoRjRGlQdykgcjkZkJQRnCKA=w720",
+    "https://play-lh.googleusercontent.com/rFF92sgYy_kuGgvwNmlNatIdcFvRzTLOBHkcaLE39WFOXXFarPb82kjrdfZrD8V_z7tkRGAImpHtMD5UZI5Olg=w720",
+    "https://play-lh.googleusercontent.com/BGVKgTBwR76BEciHvL4r6msovE4wFWybsHnpDCXxO6jGPLnd_s5Dn8YuBYrtI-ayRjESH9AxoMbS21lV5JhZwA=w720",
+    "https://play-lh.googleusercontent.com/8GHAC-ot7HF4cOh89X06ozyjVXySdaoYFmGaaq-PPwDQ76N7SV_L1n3XYsju7SiL78ktbkVeLC2u_R1U9FXu3g4=w720",
+    "https://play-lh.googleusercontent.com/bjC-2oFhMH2ZxmAcQLW93nu-fJcwXP2Wa2AN7ifkwwlmPpHuCUqclIDR2Jm3RqnMxek_DB7EWTauL1RdZ_O1tQ=w720"
+   ],
+   "descricao": "",
+   "video": "N4cxrXdoH4k"
   },
   {
    "id": "air.com.ubisoft.brawl.halla.platform.fighting.action.pvp",
@@ -857,7 +1421,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/LgkxEKkieI2WXvJCVUtmwy6d4a3Lj0i35YMCVYu5df42B8EJDg3lDfJ6bzdUKP9UkgFdXaAPDbo5_Ngl0JnuCQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/LgkxEKkieI2WXvJCVUtmwy6d4a3Lj0i35YMCVYu5df42B8EJDg3lDfJ6bzdUKP9UkgFdXaAPDbo5_Ngl0JnuCQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/LgkxEKkieI2WXvJCVUtmwy6d4a3Lj0i35YMCVYu5df42B8EJDg3lDfJ6bzdUKP9UkgFdXaAPDbo5_Ngl0JnuCQ=w720",
+    "https://play-lh.googleusercontent.com/eBYxkXUd6jhaOd2xBMyZ5cDX1lAP0bPgKVzQpgGODKSUIjO-Kv8_-FEFHOShj28cy9QD0JfhTYeS3n9eG3jsyh0=w720",
+    "https://play-lh.googleusercontent.com/rrnqztODUu7Cs5WMlPOOkv0i8WUkavU4WTIbGmKLOL1VtPyDWXHeT7xZbtdxjEtDE2gu4BaOrwFbkLYfxCeD6kE=w720",
+    "https://play-lh.googleusercontent.com/lnB75dqC5ajPOLtAeRBvBv8-2iFMu9PoGWl-72fRmsLJI8HGjjJ---NfDQezgNUkLpBm3uSodP7FMi-qWNcg=w720",
+    "https://play-lh.googleusercontent.com/Xjdj-42JDeGqpuChfa0cn7_XARlT2A5wntbrOAqL3Lng2AZOEwF7F2pnFAkc5ltNndjmL3-VNiEs4MOQhis17vU=w720"
+   ],
+   "descricao": "",
+   "video": "DJf8BQT8vLg"
   },
   {
    "id": "jp.co.capcom.sf4ce",
@@ -869,7 +1442,16 @@
    ],
    "controle": "j",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/uSimyngfpKMgl2vHbiiTSFjFqbpqoxKE3qHU9sgiqxgeuCdwcB-UPLg6LrIgVrOoHt3m37-HDpKC-xrY0dUZqQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/uSimyngfpKMgl2vHbiiTSFjFqbpqoxKE3qHU9sgiqxgeuCdwcB-UPLg6LrIgVrOoHt3m37-HDpKC-xrY0dUZqQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/uSimyngfpKMgl2vHbiiTSFjFqbpqoxKE3qHU9sgiqxgeuCdwcB-UPLg6LrIgVrOoHt3m37-HDpKC-xrY0dUZqQ=w720",
+    "https://play-lh.googleusercontent.com/nb2qcYomm1h7Fs5kcxvMzmuZuWSGpg1EgWFZjr8o9FdNBV2_T6QiGp8xf47PTuPEGrvYGsgcFH1A0zCnFU89bg=w720",
+    "https://play-lh.googleusercontent.com/6GVs2Uh88n037Wnzl_ZPsZgc2lLTujLdGzqOmvW0qyjKbqaZBd6d2Bn0Td46XA0IbXtjrsWDxcE6atw8wXZQ0g=w720",
+    "https://play-lh.googleusercontent.com/z6WSc4DqYHsgLJieTzrej904E7_g47VNgR6sLk8Caw28XsGDyRjdBFXTqtt-fqCQ9gsXQ-vwlxs320_JClZD=w720",
+    "https://play-lh.googleusercontent.com/sB4Hg8jeYEFfjZxWvTkFs-K7QcAFpQH1eGAUy6_ce0JQqP7_-t0-Hd-8DUPDEMg5mpWk7rIdbbiFTJwMVZgM=w720"
+   ],
+   "descricao": "",
+   "video": "g8HF5h9Yz0I"
   },
   {
    "id": "com.netmarble.mherosgb",
@@ -883,7 +1465,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/vl72hF_zVPPHd70F5m-mKuPgkcOpn644_m5t3uw-hB2XGKesydilL8S4mUtdn-aWEG9JlVM6nzziMO9A5kLpZc4=w720"
+   "capa": "https://play-lh.googleusercontent.com/vl72hF_zVPPHd70F5m-mKuPgkcOpn644_m5t3uw-hB2XGKesydilL8S4mUtdn-aWEG9JlVM6nzziMO9A5kLpZc4=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/vl72hF_zVPPHd70F5m-mKuPgkcOpn644_m5t3uw-hB2XGKesydilL8S4mUtdn-aWEG9JlVM6nzziMO9A5kLpZc4=w720",
+    "https://play-lh.googleusercontent.com/VoyDQ5H0Gs-EbKH4IeTgIJcgf7XUmJ-OQ8YEe1Qz92Gc2iSqs4zbojF24j0KnnxIY0sVfKp79GoqPmT4u1H-kA=w720",
+    "https://play-lh.googleusercontent.com/aEUHlTia4UndcLR_OJ71T6IM3_WAQyFyT9CfSk5BNE2WfhrlV95Z0PGRbgoYFBY_Ewr8X7odjIJGKyzg1eLY5A=w720",
+    "https://play-lh.googleusercontent.com/5OnjrBwaiWPlxPP6Dir56QMbWuz3aLJxghV59mLF1B-b-4zX3q0wJVz4sroHgeFEseidHNfj_UoaTE_NAgTSn6U=w720",
+    "https://play-lh.googleusercontent.com/ZEsq3EwnXoBxK6UqcNj0FSfY5RjYmim2E3DOhA6g8iJ5FMLNtMcj1frUBso8rloYlxPmkHCxi6QDPmE2Uuy7Zg=w720"
+   ],
+   "descricao": "",
+   "video": "FvTK7jbI1-Q"
   },
   {
    "id": "com.playstack.balatro.android",
@@ -896,7 +1487,16 @@
    ],
    "controle": "t",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/r0fKmNlDR-8vqvt8M6ssDtP9IRT-rZca5jSmfIBsR-K4Z0ujyDOAlJHfuSiFyP_1lYjookr8mixbQiLi8Vos=w720"
+   "capa": "https://play-lh.googleusercontent.com/r0fKmNlDR-8vqvt8M6ssDtP9IRT-rZca5jSmfIBsR-K4Z0ujyDOAlJHfuSiFyP_1lYjookr8mixbQiLi8Vos=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/r0fKmNlDR-8vqvt8M6ssDtP9IRT-rZca5jSmfIBsR-K4Z0ujyDOAlJHfuSiFyP_1lYjookr8mixbQiLi8Vos=w720",
+    "https://play-lh.googleusercontent.com/YaCHeWO4nphgVYaAPBxOmnBn5SyqhpTiybg1fkTmuOgFIr-kY7C-6jt4PdkeFB4l7rJhqq2WCxHQeP9QRdH1=w720",
+    "https://play-lh.googleusercontent.com/Jm0AHqLs0VswyXCRcngQhBILJRkikgFsO0huEVrIksnHnGEAZi6B3GIzvcu3poQg-HbG0N35WLcJFKVxEbBIvA=w720",
+    "https://play-lh.googleusercontent.com/_43TLlM0fYDI6Hh33bhsHvrPlcg8ImHVrO96_hX0d2Vs9gd07TsTsgDkCt9lnxSK-3bw-wlq61jlwRfSZgeQ=w720",
+    "https://play-lh.googleusercontent.com/a7J68ZeeTJXEu_CwwGbqVuahb3XJsTafKFD-UL5s4KnYtmSKasF7Th0WkUhe0TZsgh2wHn6gGWaRgQv2B9n0j9Q=w720"
+   ],
+   "descricao": "",
+   "video": "RENXLxk54Sc"
   },
   {
    "id": "com.poncle.vampiresurvivors",
@@ -910,7 +1510,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/-6c-SPoEtnnbNi86OzsLh7bugovK3n6Gp-Z2Xm_x-oPd-Jxc1tNeQIFogVjM2EuIK6tRdfdP9oF9FA896r3mo8E=w720"
+   "capa": "https://play-lh.googleusercontent.com/-6c-SPoEtnnbNi86OzsLh7bugovK3n6Gp-Z2Xm_x-oPd-Jxc1tNeQIFogVjM2EuIK6tRdfdP9oF9FA896r3mo8E=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/-6c-SPoEtnnbNi86OzsLh7bugovK3n6Gp-Z2Xm_x-oPd-Jxc1tNeQIFogVjM2EuIK6tRdfdP9oF9FA896r3mo8E=w720",
+    "https://play-lh.googleusercontent.com/VxaGaIC1W6sLDjRN0A9MI_cwlgxWIYRMZDwWGmZqjhBKI8cT2rB-amLuy8Gn1ckL5VrqdarSj1OEvA79CmUK=w720",
+    "https://play-lh.googleusercontent.com/EAJJ_XdGmA7G-PDzJbS4A4FeXdihJXaN16f_D-Rak9WD0GSY8eJk-0EL5-mWV9j4HEa_MATgm1lB4jZ3W7WNH_g=w720",
+    "https://play-lh.googleusercontent.com/wfeRXj3SJ1Lm3iib-T2JTUrRfZ7gQRjeJoOLZkIO0prhJKO5II4BuWxvr2_c5L7jJ5urIQ-YMIJD1dyhCIlKyQ=w720",
+    "https://play-lh.googleusercontent.com/m93bjc59qBRCsCih5VO0HbjhVswc19AocvDqLkVoUG1ymDI8oqqxc6cCDrpdKoSqp0LpHubjV_ffu-QKuDDE2hw=w720"
+   ],
+   "descricao": "",
+   "video": "CQhpFux_ROc"
   },
   {
    "id": "com.brotato.shooting.survivors.games.paid.android",
@@ -924,7 +1533,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/iYbrYDlbMaMn18YKHRYDXxf8ZZau7ykxBZz7jXEuyISCLXjJcJMNswnsqUT26X2hfi8Xhc4nngqbXQFgn1ni=w720"
+   "capa": "https://play-lh.googleusercontent.com/iYbrYDlbMaMn18YKHRYDXxf8ZZau7ykxBZz7jXEuyISCLXjJcJMNswnsqUT26X2hfi8Xhc4nngqbXQFgn1ni=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/iYbrYDlbMaMn18YKHRYDXxf8ZZau7ykxBZz7jXEuyISCLXjJcJMNswnsqUT26X2hfi8Xhc4nngqbXQFgn1ni=w720",
+    "https://play-lh.googleusercontent.com/y8h0u94tn9bzShfZT77V3QigC6zkeqtrNGLot5jfctxCfz26K1qyT8xWZC9yZaEUbegxGI25vu83ua19FfoCnQ=w720",
+    "https://play-lh.googleusercontent.com/zwrZpmqxqH-koBvcMpzMkOFeUXT9xXvVK6exPEVi2A3d1ITNRZ1hoAm5gDYhuueWMjlAraowgI5O4NmyCPSQwA=w720",
+    "https://play-lh.googleusercontent.com/qXzhyzR_kNlyIT7hzrgRwEt202YUN9Hm4-a_3GagLcV6kEByIxyO572tPVKVrizgqT5hqc4UsKzGwoN95ZAf=w720",
+    "https://play-lh.googleusercontent.com/0MZQDqrFSBa9d51hM-AwSkaU7EIiH82DIuiz_V0oJnA38e9XLl5vRYcZiwpat_hJN6brc2_TOHB5GGfcq17Y=w720"
+   ],
+   "descricao": "",
+   "video": "tGKGmtxURJE"
   },
   {
    "id": "com.RedNexusGamesInc.Peglin",
@@ -937,7 +1555,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/CvsHD91TlogNKTZuyrB9L_KTU47smjxSFP0O198USoHcGnVro6a3thy4kvy9NrACeUMLlJIWlPdsqOOzTt-iTQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/CvsHD91TlogNKTZuyrB9L_KTU47smjxSFP0O198USoHcGnVro6a3thy4kvy9NrACeUMLlJIWlPdsqOOzTt-iTQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/CvsHD91TlogNKTZuyrB9L_KTU47smjxSFP0O198USoHcGnVro6a3thy4kvy9NrACeUMLlJIWlPdsqOOzTt-iTQ=w720",
+    "https://play-lh.googleusercontent.com/jgSZPLryeJKUnihjU4DtyKCe7zP_WnFsTA-_7fa6L7QZ7DoMdyuH9wizY7N4nZwONgGpTC8WrKIhttmtszdJUA=w720",
+    "https://play-lh.googleusercontent.com/2VLJES9wiz0NvqBxL6Ggwz84pcmCrwweJfjw5ynRaThATWTSRaZs427dchHCX_zGmrydjLRrvAk5n4XcpvbjFw=w720",
+    "https://play-lh.googleusercontent.com/e0E5QqoHbql2r0dSfmvfrKto5u_8Aphq-uxHu18_pePZAj9e5NfAh1fnZn_JBXQu8-qWSkSLS5rwMEvT69nYdJE=w720",
+    "https://play-lh.googleusercontent.com/GpOk44mf6NFqFT-YLZG0ya7uPmNZg76Z2hdzHkhQWwGk7BtfgXaDlMJHZlAM3Pfm7uGMOPZzu14IT_nSN_6yFQ=w720"
+   ],
+   "descricao": "",
+   "video": "hoSRP-w-5K0"
   },
   {
    "id": "com.playdigious.sparklite",
@@ -950,7 +1577,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/plGOvVfPsDxTblK7CaiCuyPDwHeSpw4bFt3ifo2g-iRQAKwbA_NjTQ4nPn4fPuIjEhNjG5IoohKQw7-dRI7l5Q=w720"
+   "capa": "https://play-lh.googleusercontent.com/plGOvVfPsDxTblK7CaiCuyPDwHeSpw4bFt3ifo2g-iRQAKwbA_NjTQ4nPn4fPuIjEhNjG5IoohKQw7-dRI7l5Q=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/plGOvVfPsDxTblK7CaiCuyPDwHeSpw4bFt3ifo2g-iRQAKwbA_NjTQ4nPn4fPuIjEhNjG5IoohKQw7-dRI7l5Q=w720",
+    "https://play-lh.googleusercontent.com/SmQdGi2UTLo8isdh2TCPQOIq_UbbgCG-dWdMrouSple0B4rXfiBigYL7TQUxdSvLaNWg34yEN8dR3GYYzv0L=w720",
+    "https://play-lh.googleusercontent.com/i0jnw9Uuk1GrVPmWm5U4_RzZhbsMicmMOTWN0aPnjToabHXFX3SNHbc70wDNKaASrTw4ikcM24402qwN5rbVDEk=w720",
+    "https://play-lh.googleusercontent.com/pyDqdJlzi2IHBen8PVJ4GmWIiO6QD_j7zRZvpVyI9dn0SzLAT5ke2PEAUI1UU50rJiLkED9P-IN2OUwL5blZAtM=w720",
+    "https://play-lh.googleusercontent.com/m-YStWZ1gb3EYr3SY9M3Nm1OW2PkfIxJ_n7I7lZaz2EeojQJQzYcLkS382qx-IikIkxLSa1wADteBO5h75hP0DM=w720"
+   ],
+   "descricao": "",
+   "video": "ml9ye1Y_e64"
   },
   {
    "id": "com.ChillyRoom.DungeonShooter",
@@ -965,7 +1601,16 @@
    ],
    "controle": "s",
    "bloco": 3,
-   "capa": "https://play-lh.googleusercontent.com/FIakAGV1DJnlf0qaiITiIKdRAkIxxAxsxOWKIwD_LtGdVKIrflg50vdcmkWI8EfcYm2ZLj-9KSh8PU1d8-FcoFc=w720"
+   "capa": "https://play-lh.googleusercontent.com/FIakAGV1DJnlf0qaiITiIKdRAkIxxAxsxOWKIwD_LtGdVKIrflg50vdcmkWI8EfcYm2ZLj-9KSh8PU1d8-FcoFc=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/FIakAGV1DJnlf0qaiITiIKdRAkIxxAxsxOWKIwD_LtGdVKIrflg50vdcmkWI8EfcYm2ZLj-9KSh8PU1d8-FcoFc=w720",
+    "https://play-lh.googleusercontent.com/LiFGksRIBXVh7ipIzjaR1Bihro7whrHnOZrSbdFxPolyen4EY1COpZCWS1a9gDnUJYDi3j__CNn7JdgAgkAxDg=w720",
+    "https://play-lh.googleusercontent.com/to95JfRypiBhMEe6RLP-toanfFEl5WKvBsvq4l4xx3Z5vZyMBF8uNq-jNDCCN6TSHM8S8rH8pDcuvwu_GGaOsFo=w720",
+    "https://play-lh.googleusercontent.com/YeiEzxVcfGJ9cCaJtQGhBMt49W39Bmqw3M3gPEkOTFgYHaQT-uW82wQKx2F9Tx5r76VCcF5vfo-jeV7Z1zs_h5U=w720",
+    "https://play-lh.googleusercontent.com/8Ft6SdNy5f9PHwT5vgXKYyPh-gqNDyJLXMBZGbodmT3HNGUQ-Zu1Lu8SEhZ-bjDD2eXEQHs9pGt3ZXF6AALhsms=w720"
+   ],
+   "descricao": "",
+   "video": "I-X-uZcfoXo"
   },
   {
    "id": "com.innersloth.spacemafia",
@@ -979,7 +1624,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/uEPCzWv0NzazyK4CQ9uc_UVKuGkoSPgc4iBEOYSaX7ba3PwNcLOo90bERqdJFbNrIiUvwDJre3Hyg6gMikifXg=w720"
+   "capa": "https://play-lh.googleusercontent.com/uEPCzWv0NzazyK4CQ9uc_UVKuGkoSPgc4iBEOYSaX7ba3PwNcLOo90bERqdJFbNrIiUvwDJre3Hyg6gMikifXg=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/uEPCzWv0NzazyK4CQ9uc_UVKuGkoSPgc4iBEOYSaX7ba3PwNcLOo90bERqdJFbNrIiUvwDJre3Hyg6gMikifXg=w720",
+    "https://play-lh.googleusercontent.com/ggnEAOMe9T8IphSBQpkjzXLXG2dUWnBdX8-xfxahYFaaS5HuDLrBK_5NX5tUAoYHKy_2LpYXdeipeX7xEdGLh-4=w720",
+    "https://play-lh.googleusercontent.com/ggjYpmC8kW45RsCB-y7LndlYYTChMICygjRbOXHDtPlz25RwZa0gGwuk2vUtaoI5rvzbR5G_BowtBsRocGKJhTk=w720",
+    "https://play-lh.googleusercontent.com/dqHy_C8bRYGZe6jqok59XKcgwOxWk9r4saBFTUjZQku57UoZ-VjFY6eehN-BRIwlDH2DHbdkn2QLdk0ErhaxJA=w720",
+    "https://play-lh.googleusercontent.com/FOkMPDmENUT2t9iSy5henVECMRWtlKZW8il6wuc7x6mp6mvbwvb_9F6gRn1rVF54zahRkNJ7Zf2p5WMf2yyHcSY=w720"
+   ],
+   "descricao": "",
+   "video": "8QSyEOICYSo"
   },
   {
    "id": "com.kitkagames.fallbuddies",
@@ -993,7 +1647,16 @@
    ],
    "controle": "s",
    "bloco": 4,
-   "capa": "https://play-lh.googleusercontent.com/Rrpl3mIWs6aQQQ57O0q_fJewR9MKjnbN0zLu71ziLpLLx3liDwuCCfxq5WHosgmYQccSvBAyI2SVpnL7phJi4Q=w720"
+   "capa": "https://play-lh.googleusercontent.com/Rrpl3mIWs6aQQQ57O0q_fJewR9MKjnbN0zLu71ziLpLLx3liDwuCCfxq5WHosgmYQccSvBAyI2SVpnL7phJi4Q=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/Rrpl3mIWs6aQQQ57O0q_fJewR9MKjnbN0zLu71ziLpLLx3liDwuCCfxq5WHosgmYQccSvBAyI2SVpnL7phJi4Q=w720",
+    "https://play-lh.googleusercontent.com/g6ZLJ5zzKtpLFrL3_KSLb0FpBt22pMFsc5Gge9SIB_FEJ9HHm2BBqYkqhlGD3qbNRTxhxBFf6PizpZl4km16Dg=w720",
+    "https://play-lh.googleusercontent.com/hMA6zbIofPwkkJJVvLT_qnnHs0oVo0GkA6VyJuMjEkhs-iWIAmweFle8crOSYlVNdobe5UGe2VtGKZAqb5zeVA=w720",
+    "https://play-lh.googleusercontent.com/hmY__htYlUpiegyFGqjbq42nMUMUQjzgnpo0doQjqu4DBLB9vRCef9C-euzNI8QZe0ZMXDki7wGTHyubbxeHjg=w720",
+    "https://play-lh.googleusercontent.com/xLbfPTyDrsBW4hcwUfnsPUwGEs0AKHZLEz7BggxJOG6ShgP2CuQYmwtZglDQBv20lcmbkQXG8Tzi8WJyAkBA=w720"
+   ],
+   "descricao": "",
+   "video": "djjUsUvK-Xg"
   },
   {
    "id": "com.roblox.client",
@@ -1007,7 +1670,16 @@
    ],
    "controle": "j",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/bf3ssNNSQ0qaZJxp_71NZlKzEPkGbJyC8QhPbZ8XfpYy2kpFUbN3yBseOnedd3dvH3pq-ddBJHuXhjmliXTQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/bf3ssNNSQ0qaZJxp_71NZlKzEPkGbJyC8QhPbZ8XfpYy2kpFUbN3yBseOnedd3dvH3pq-ddBJHuXhjmliXTQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/bf3ssNNSQ0qaZJxp_71NZlKzEPkGbJyC8QhPbZ8XfpYy2kpFUbN3yBseOnedd3dvH3pq-ddBJHuXhjmliXTQ=w720",
+    "https://play-lh.googleusercontent.com/gWqS8zWE7Sm2qBfoS0TxZENSbeuO6BDEKp2v5CqdHmfitNd1XlwZkqSGp2l3V7KP0oe7v8p_rHQLC6IXcd_EiA=w720",
+    "https://play-lh.googleusercontent.com/G4Jfh9nB2cKSui5zxXcJGjmvSNVUfaVV5GTouQGet1tUf6xxTcgCI2cU7QXQLkMSx3uWCuP_jGzy8ubNL7G0=w720",
+    "https://play-lh.googleusercontent.com/4yXLfRJpbriKqmzRCNqFguqo2M4a-DbXzg0KHCcidgVMQ98Qh65Whtdfm9sf02w4Rpb3u2uprVEv4pQJBxYnZtM=w720",
+    "https://play-lh.googleusercontent.com/MY2zq-UppTxdZz1_P0e-phr5kX4amhj_KaKy6fp3_3CFfVCBXn92F30MDRYgUsn4KwUjiUWan8DU5mVXDpbU=w720"
+   ],
+   "descricao": "",
+   "video": "W4E2JGkvB8E"
   },
   {
    "id": "com.frogmind.badland",
@@ -1022,7 +1694,16 @@
    ],
    "controle": "s",
    "bloco": 4,
-   "capa": "https://play-lh.googleusercontent.com/flmz9tlMxuOIWpZkCFrnKv2mH80CCAazcyurarvSeX-SBUKFoS7h81BCTUPfdsy4DpTfCP3RRMFLDLdLTfnOmA=w720"
+   "capa": "https://play-lh.googleusercontent.com/flmz9tlMxuOIWpZkCFrnKv2mH80CCAazcyurarvSeX-SBUKFoS7h81BCTUPfdsy4DpTfCP3RRMFLDLdLTfnOmA=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/flmz9tlMxuOIWpZkCFrnKv2mH80CCAazcyurarvSeX-SBUKFoS7h81BCTUPfdsy4DpTfCP3RRMFLDLdLTfnOmA=w720",
+    "https://play-lh.googleusercontent.com/YmWcn0Ya3aR5-zO-8nKFNrioCrKOEebk2ZBtZEfPGsL-1QIoL3jTO8eT0oFrPaXJFiV8mmQf9cMItpDzzoHYvg=w720",
+    "https://play-lh.googleusercontent.com/RYJfUnBFmpvkpAcAwbmvR9jD7k-wuPTPy7bNzpwVay6-As6Ky5HvPbIxkHfnUS_9c-RkUuo8bFtvsrSfFq8Djjs=w720",
+    "https://play-lh.googleusercontent.com/QKmFGtnzBR3HHh570dmXZmlN2KtpeEon67xIy0_IbP4CHsrTbGDlSCjOQd0ulSiRKOjfbNbdj-kXG4fS2EP90g=w720",
+    "https://play-lh.googleusercontent.com/C8EFw5A2IMIQUD4R8lwO5FpXriyRoT4D12s1LwfMEj6n7JIzkqa3mWCItXkJSGv49ObUrLpDfVifUSxt-mlxILA=w720"
+   ],
+   "descricao": "",
+   "video": "FjysXld6GvI"
   },
   {
    "id": "com.leosfortune",
@@ -1035,7 +1716,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/4Vc_ioY1NVJbBCCDZfmlWFeIME14wsqY6DiYO4r_XdNoysTQz0RklW1a2SN9-m0KDpnorrRtqzVQbDzBNPYmONw=w720"
+   "capa": "https://play-lh.googleusercontent.com/4Vc_ioY1NVJbBCCDZfmlWFeIME14wsqY6DiYO4r_XdNoysTQz0RklW1a2SN9-m0KDpnorrRtqzVQbDzBNPYmONw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/4Vc_ioY1NVJbBCCDZfmlWFeIME14wsqY6DiYO4r_XdNoysTQz0RklW1a2SN9-m0KDpnorrRtqzVQbDzBNPYmONw=w720",
+    "https://play-lh.googleusercontent.com/pgzkXjvDh8rHZXEtCmH9UbWwIrk8G9WSCaY6IMKTWUgBt7zs1Ve138z2KpOW5rAQQGIg8-EQOrrjrzcOtwHyhD4=w720",
+    "https://play-lh.googleusercontent.com/s6ioLWEmg30fn4SaxyVzWu3Es1KhTS-agslEhqqbHnNZ53eUqKw68uhwYvsrWy88hXzMm0Ev4QlzrCNnLBxs=w720",
+    "https://play-lh.googleusercontent.com/Sbg6Xeh4_YDMqmivFjGPaipD-TUFTCu08nnmPay1Ep-DX76ioH-wAQQ0D0N1yoJEk4Yo_iYPOydrrd0PUqpxbA=w720",
+    "https://play-lh.googleusercontent.com/OrYRCsNempLHEDy1YYlrWmOjy42bn_qmdklIkvkLHsNokpbqrVBWXlXll8Vl9Sb37S5Cg_GaXXJRsAI6WTQF=w720"
+   ],
+   "descricao": "",
+   "video": "H0sozQb0_CY"
   },
   {
    "id": "com.FDGEntertainment.Oceanhorn.gp",
@@ -1049,7 +1739,16 @@
    ],
    "controle": "s",
    "bloco": 4,
-   "capa": "https://play-lh.googleusercontent.com/1W3oXhIJhZtB5YjxAPCvOb_G08QqEOiNbfQj6ClavQhS1GsN9nk_jxtHvvyjGg4tZhSM9Y2s9IEcEenEfavSROs=w720"
+   "capa": "https://play-lh.googleusercontent.com/1W3oXhIJhZtB5YjxAPCvOb_G08QqEOiNbfQj6ClavQhS1GsN9nk_jxtHvvyjGg4tZhSM9Y2s9IEcEenEfavSROs=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/1W3oXhIJhZtB5YjxAPCvOb_G08QqEOiNbfQj6ClavQhS1GsN9nk_jxtHvvyjGg4tZhSM9Y2s9IEcEenEfavSROs=w720",
+    "https://play-lh.googleusercontent.com/ASgtDo_6WQdvy5QF6PSw47ae3v0kxqxSAbcyDkK9Cxf0451J7A4d8eROeQv0Dv_IQ76_8pOH9H46wOFyAgHPOA=w720",
+    "https://play-lh.googleusercontent.com/meblrkGhKUJ9P7KrGEAbLCHyVoGeB2VJHFfMJ1ecZVg-RFCgr2pYzfg2LYQ53YV52PNIL0QJbArhi6hlVzMIGg=w720",
+    "https://play-lh.googleusercontent.com/bxAuxihGhMcfFMgzK8TAfikfShJlmop__ndwqx8-JSZFkBkrfyysCbPVHQZBXeHakOygaEDQosTH38GjxzvrmA=w720",
+    "https://play-lh.googleusercontent.com/pcMQMoRFh7eijccmOVP7gphdG_MVoHd1P56dIXay68_yiRph6jzHLVXLqF0rV6sOXEXGgtYoXnK74EsGYcerxLk=w720"
+   ],
+   "descricao": "",
+   "video": "12STRb6nT3k"
   },
   {
    "id": "com.maslonlabs.islandpilot",
@@ -1062,7 +1761,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/5idHpJ9e5NgOoDnAXYpjtWEiH713E7hPILWE0uJpRmP6_pg-rxKF9yPk7UqHopgOYTbeRREY65ttI9T3xG9jmw=w720"
+   "capa": "https://play-lh.googleusercontent.com/5idHpJ9e5NgOoDnAXYpjtWEiH713E7hPILWE0uJpRmP6_pg-rxKF9yPk7UqHopgOYTbeRREY65ttI9T3xG9jmw=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/5idHpJ9e5NgOoDnAXYpjtWEiH713E7hPILWE0uJpRmP6_pg-rxKF9yPk7UqHopgOYTbeRREY65ttI9T3xG9jmw=w720",
+    "https://play-lh.googleusercontent.com/pDWHYDoA8Mu4p4DlASc8kskL86AW032CrjMAEqkCCee2EKWp2vmQ4YqC3reQgk3JvhwFiIgHZs68YzRHAmdS=w720",
+    "https://play-lh.googleusercontent.com/WJWOQelBzNN1Z9rp8PahgJz3-WHrhRv2eBebv1Vn-kqcNXeJc_v3dyNRTrSZoWSim8anSvz9g9SOfJSsxU44=w720",
+    "https://play-lh.googleusercontent.com/-nRRlMbfTZsSWTIQfxPZ_BAnfQxozBUNBydeTLlTqtbL3o1RTwCnjIco82yn31g9LSdHYJe0OGIti4Rd_0tsvA=w720",
+    "https://play-lh.googleusercontent.com/BWObOfaIcTvCaVV2KJmQFu1r6GtTmPv2P8x-teQOsSewmckt1GBIPJe7NdWHKlklfEzv3Qh3H-mbNQpiIS15YzI=w720"
+   ],
+   "descricao": "",
+   "video": "odtWOa9yIVA"
   },
   {
    "id": "com.rockstar.maxpayne",
@@ -1076,7 +1784,14 @@
    ],
    "controle": "s",
    "bloco": 4,
-   "capa": "https://play-lh.googleusercontent.com/AWOFYaY7AMm4PsQ9pEgMEZh1KxJ8kq7ODL0SvNGKsbwUV6KVoNfH7k3HdoMvF-osbeCiZjx5UdtLde70goZF8SA=w720"
+   "capa": "https://play-lh.googleusercontent.com/AWOFYaY7AMm4PsQ9pEgMEZh1KxJ8kq7ODL0SvNGKsbwUV6KVoNfH7k3HdoMvF-osbeCiZjx5UdtLde70goZF8SA=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/AWOFYaY7AMm4PsQ9pEgMEZh1KxJ8kq7ODL0SvNGKsbwUV6KVoNfH7k3HdoMvF-osbeCiZjx5UdtLde70goZF8SA=w720",
+    "https://play-lh.googleusercontent.com/KD1MDHwNnOAKmjUb1VbpRqyff8pICInMdinOqLWthP1ZQKLv8UGuV_ccgiElR4PR22FKcoLAbksIC5eJS70I=w720",
+    "https://play-lh.googleusercontent.com/j5yb6wiTBMv2zcITVybS7iiMarToxFulMRM1i-fV7rlGB2xfHRh6sKvExgmuXWaZWOl0l9s6FhL0olI36WHbTvw=w720"
+   ],
+   "descricao": "",
+   "video": "Qsx6ZMfcPUs"
   },
   {
    "id": "com.rockstargames.bully",
@@ -1090,7 +1805,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/AEVHJigdyOEacRmiCYKUJeIBg-OZLQWv0j2QS9Uu8xQBo0GcYOm6Wv8WoocyMtPNbbIlt59Xe64SUNFU1G-FwJ0=w720"
+   "capa": "https://play-lh.googleusercontent.com/AEVHJigdyOEacRmiCYKUJeIBg-OZLQWv0j2QS9Uu8xQBo0GcYOm6Wv8WoocyMtPNbbIlt59Xe64SUNFU1G-FwJ0=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/AEVHJigdyOEacRmiCYKUJeIBg-OZLQWv0j2QS9Uu8xQBo0GcYOm6Wv8WoocyMtPNbbIlt59Xe64SUNFU1G-FwJ0=w720",
+    "https://play-lh.googleusercontent.com/OgKfPxYwBNJnpaUM-awghzhyOBOeYHMlygFslKRoUNhnUYXzcIyhVf8F8I4mxmCn9LiLY-XRMTFICUOa4myX=w720",
+    "https://play-lh.googleusercontent.com/wLDTJsGHuf59PgNQ7CUYmFWU9IxoV8yUWju-rfexXvNXPA2rla9F8wXPulwsp9f1PWM34uWryfW4Z8Vsk-jw5g=w720",
+    "https://play-lh.googleusercontent.com/CWxw_dVPFPjxjORqTGuiPucEfJseLAoVkHrL_YM4zR_GJbXuMqyDQO4ON4QcQD2gR4qJp2BRi1mkwCXi5M0VqA=w720",
+    "https://play-lh.googleusercontent.com/uxuD4vmpF2btNrSHeBEV3GpVFtf4w-Zu58MMkyMJ6zWr43PYpb0wPgXGkEMNPyy0O6bsUU-g26zXSHTRcXeB0P0=w720"
+   ],
+   "descricao": "",
+   "video": "tqLMoW7oEbA"
   },
   {
    "id": "com.oddworld.Stranger",
@@ -1104,7 +1828,16 @@
    ],
    "controle": "s",
    "bloco": 4,
-   "capa": "https://play-lh.googleusercontent.com/y632OWV57UpDeEgLBDV5TqF24Pgh7mTDVKY7eZ0tEM6JdxIgW3PNqojcuOqYn8BNUczVwsoJ7JStE9jG4svJ=w720"
+   "capa": "https://play-lh.googleusercontent.com/y632OWV57UpDeEgLBDV5TqF24Pgh7mTDVKY7eZ0tEM6JdxIgW3PNqojcuOqYn8BNUczVwsoJ7JStE9jG4svJ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/y632OWV57UpDeEgLBDV5TqF24Pgh7mTDVKY7eZ0tEM6JdxIgW3PNqojcuOqYn8BNUczVwsoJ7JStE9jG4svJ=w720",
+    "https://play-lh.googleusercontent.com/QXFsG0la8ERS_YMAQKoap_qcD0IPxVmAq3WbxmgE6eskg2-QOYUJvbWFG7WaMyXdH3wTHXDSDScaXVCgqh0Yb7Q=w720",
+    "https://play-lh.googleusercontent.com/-8zEAS5SJoJHVV6QVE-DftUWEzZDygiPlvwSQsA9hTJKRMQsuIfexbsrQa9PUy15tjS2gTME1d7FVAi1iAMQ=w720",
+    "https://play-lh.googleusercontent.com/k9Zz_MiUWAu6jUi-bz4X41Sn2JXNnUDSb9EPYABZrwZwFV-r8zzv_gRCGTMiApSWPODbMnBqI5egDIxd0s13=w720",
+    "https://play-lh.googleusercontent.com/5CZkr9rU9XTp3EFcostYMkQZTvZCd1VIbvG3O9DtD6mJxwsITYmJ54eGwMExp1AuY72Upqst57nwi2OXo92omw=w720"
+   ],
+   "descricao": "",
+   "video": "GkW1oeoQTL0"
   },
   {
    "id": "com.interplay.baldursgate.darkalliance",
@@ -1117,7 +1850,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/1j9_YG4lJhNr3Lj0kj5nLQL3gBK2lAg97mN8w1IagpYSq7Yi7UpAzr9BjztIA5pX_B1k_fXd7EKyljyavTK-0g=w720"
+   "capa": "https://play-lh.googleusercontent.com/1j9_YG4lJhNr3Lj0kj5nLQL3gBK2lAg97mN8w1IagpYSq7Yi7UpAzr9BjztIA5pX_B1k_fXd7EKyljyavTK-0g=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/1j9_YG4lJhNr3Lj0kj5nLQL3gBK2lAg97mN8w1IagpYSq7Yi7UpAzr9BjztIA5pX_B1k_fXd7EKyljyavTK-0g=w720",
+    "https://play-lh.googleusercontent.com/sOUWU8yG-STnWvvI1diFAIHb1IM0BfZq_3py0QVdwwbibjgp1ROJzUrOv6R0ENtw8k-Vztq98F7OR7cyje0kNg=w720",
+    "https://play-lh.googleusercontent.com/DyKKHw6Nqoo4VEjhm8NWMX5Z-PyApUaHmX7gtlCvAS6n_L6M-5yEf9gegTGvib67KKQtKA7TM0tJwoL91RiCBdI=w720",
+    "https://play-lh.googleusercontent.com/s-qpNWshgkvvgaCZh9OmKV4HAKWxrPHdeY76b6k6KwQRwwKYYSuYi6FybdE8awRz6O0AsraJaJf2X_DWqz_t7Q=w720",
+    "https://play-lh.googleusercontent.com/RsVZMmuRBHOuGZfbZ-rwQrXGSy-0CWzsLSYsnOo6cr9zatYvFwvCP8fUHzz5JbJBSo_iS1eZ705_Q-POwVfyOw=w720"
+   ],
+   "descricao": "",
+   "video": "9oH1Bp0PtTg"
   },
   {
    "id": "com.tipsworks.android.pascalswager.google",
@@ -1131,7 +1873,16 @@
    ],
    "controle": "s",
    "bloco": 4,
-   "capa": "https://play-lh.googleusercontent.com/BDZSGvW2Tvf3LZsju1Phmzac1mb-TEZSt487FnKHnRBhzj9_43gkT5_4L6NjLIuENxXP8tWesV6_bpyFqSS7gQ=w720"
+   "capa": "https://play-lh.googleusercontent.com/BDZSGvW2Tvf3LZsju1Phmzac1mb-TEZSt487FnKHnRBhzj9_43gkT5_4L6NjLIuENxXP8tWesV6_bpyFqSS7gQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/BDZSGvW2Tvf3LZsju1Phmzac1mb-TEZSt487FnKHnRBhzj9_43gkT5_4L6NjLIuENxXP8tWesV6_bpyFqSS7gQ=w720",
+    "https://play-lh.googleusercontent.com/oZHP_x4k5va4sEYQbJUeNxoKQcqxV56C_a3y2r2wJQ9IOwiEMCPRKn7l7TY2Na24rFHqDUkPfjl4Rwqkr7vrFA=w720",
+    "https://play-lh.googleusercontent.com/dzccnNomFqV19NFLVH8U_Xrhaz58IDOzkjoEi8lvxl_EtALlZGpqY8_dozklJYNqxe8yLWbxvKjDPoIiUdlr=w720",
+    "https://play-lh.googleusercontent.com/sAFlhaQ0py7yGrYGkaUFVwzN9B2EdQl7i8n-hBAWYEyTgF-BHkqiHKyKo62HtrNrWVFPr2gI0j_6mHe2yNmCiQ=w720",
+    "https://play-lh.googleusercontent.com/AyGjTicH_ixRuRerOtKZidSq7mUkep_JKPYajooYgZy8WgKXTp3P5P2Qlj-rTZCepps5wbm8D9QjnjbTtf5RbA=w720"
+   ],
+   "descricao": "",
+   "video": "hRvkEN29haM"
   },
   {
    "id": "com.dotemu.wonderboy.dragonstrap",
@@ -1145,7 +1896,16 @@
    ],
    "controle": "s",
    "bloco": 0,
-   "capa": "https://play-lh.googleusercontent.com/-bQk90A44zJy0AUXLhlAc3H_9GgdhfBhvqf71HYFWVVnpgkNdoFDYQcnq3RnJ05tHOu93Q5fhZ0FstSOWZfxvog=w720"
+   "capa": "https://play-lh.googleusercontent.com/-bQk90A44zJy0AUXLhlAc3H_9GgdhfBhvqf71HYFWVVnpgkNdoFDYQcnq3RnJ05tHOu93Q5fhZ0FstSOWZfxvog=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/-bQk90A44zJy0AUXLhlAc3H_9GgdhfBhvqf71HYFWVVnpgkNdoFDYQcnq3RnJ05tHOu93Q5fhZ0FstSOWZfxvog=w720",
+    "https://play-lh.googleusercontent.com/UN9McFUs6FQves4D-lG2Zo_Z-08g9GF3xCcI8MZrGRqwt6SCg1NBfppgnqHV61fIE2WT5mmn2fP4xdSFZTekedQ=w720",
+    "https://play-lh.googleusercontent.com/HqEjzcz8fyEo-5gzryqA8hI_01s3t0AsZDbGA5xs2J9pqshq6iPDXhH_qy-cvjG4dOOZqXjEilVtJR5pZp6WQg=w720",
+    "https://play-lh.googleusercontent.com/iBFWH6RDT35miNjwBOQ24TmC-0Sq0Do79ozY0GP3zz8dMz9bLXcxmu0h7Lx-nx1a-bvsdWw1NfejNAfEVYK-Ag=w720",
+    "https://play-lh.googleusercontent.com/GMgfqVpQZGsndwqnoSMcCi9mkkg_h3yTwJHPNpSj7LD_SBDfJdiIC7Vkl2Uth6kHkgjaQnEtgrI36_RHf4_Jrg=w720"
+   ],
+   "descricao": "",
+   "video": "L7yXg3wUfl0"
   },
   {
    "id": "com.bscotch.levelhead",
@@ -1158,7 +1918,16 @@
    ],
    "controle": "s",
    "bloco": 4,
-   "capa": "https://play-lh.googleusercontent.com/YpwxDaxjHoVz3QH14zR8hOAi0JzXJy5fz9a3e0uEv4IX48vfjJeYkTgEC3uYdDoj3BkDhXz0XloH4WvCP7vE=w720"
+   "capa": "https://play-lh.googleusercontent.com/YpwxDaxjHoVz3QH14zR8hOAi0JzXJy5fz9a3e0uEv4IX48vfjJeYkTgEC3uYdDoj3BkDhXz0XloH4WvCP7vE=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/YpwxDaxjHoVz3QH14zR8hOAi0JzXJy5fz9a3e0uEv4IX48vfjJeYkTgEC3uYdDoj3BkDhXz0XloH4WvCP7vE=w720",
+    "https://play-lh.googleusercontent.com/VPl1pRGbglrpaC-NlwsMzk3zXRIf5RWCom-u2ZYiWDy4m2Zukk8YY1ICIfoafF2ltEeeRp_zlGEI9YbQqZR_zg=w720",
+    "https://play-lh.googleusercontent.com/CulNVB2cy9Optx4q-dhTatX4yYAGRkqDcmEkEROtSJkacg42hLdUEPlUbc1m8NWOB3mMXrq2eb5-w_Aajl_5=w720",
+    "https://play-lh.googleusercontent.com/s-iwaeUA4na9zUnGZdn3f5_6yqxZ3zREEaOwjpe2w9lgSoY0ZKbZUtUSBTyM47eti36T6-raq2nZSbLw4GDxCw=w720",
+    "https://play-lh.googleusercontent.com/icf7SvSP7MJTf4kupt-1C_X8jzsGGlUUTRg4IzHwc_3LFw4nY-TMhUipFQIuxLKuKStRkfs04OXiNDIY64lvmhg=w720"
+   ],
+   "descricao": "",
+   "video": "Nj9vejC5jQo"
   },
   {
    "id": "com.noodlecake.drtc",
@@ -1173,7 +1942,16 @@
    ],
    "controle": "s",
    "bloco": 1,
-   "capa": "https://play-lh.googleusercontent.com/bfGfw4qjQacuSeUg1ufQae5Zu7M1ipvcwwcZPpu7tXRuxY0deBnp7MXtll61Oah1MeG_3oU1T4kYYDEiaKEhag=w720"
+   "capa": "https://play-lh.googleusercontent.com/bfGfw4qjQacuSeUg1ufQae5Zu7M1ipvcwwcZPpu7tXRuxY0deBnp7MXtll61Oah1MeG_3oU1T4kYYDEiaKEhag=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/bfGfw4qjQacuSeUg1ufQae5Zu7M1ipvcwwcZPpu7tXRuxY0deBnp7MXtll61Oah1MeG_3oU1T4kYYDEiaKEhag=w720",
+    "https://play-lh.googleusercontent.com/nh67PIUndNC_owWmi5Bdz12cG_eLPQAGm8Byxla-ttcu7-lcHfLp_5ipygiG10J2QzNMm60ttsqexVanPTatWA=w720",
+    "https://play-lh.googleusercontent.com/xtU3iHNNyv-JzArXqwPUkR0SAB0wluRYA5mq5CkNGHo4TiFI9M8tvdtTSetojHlyHkJbfXT9tLcVSJPwBrpLxw=w720",
+    "https://play-lh.googleusercontent.com/KMnjuAxGsUgdLnoWayUs0knKNBqeY2wjfIw3xWY6lF6ewahVbY1ISe_6tqGv7KsYGsPRBSxblT-vd0_vAIy_jw=w720",
+    "https://play-lh.googleusercontent.com/VtErdOIo3FmlEjhGXe3qkRubNURFAlNoVYI9JW6Svs0J0B7KOTM7aus0WtgyIMvcqReNm6gX91OgjoQkx8valQ=w720"
+   ],
+   "descricao": "",
+   "video": "hOoB64QuOWA"
   },
   {
    "id": "com.dts.freefireth",
@@ -1183,7 +1961,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZToJS1phSABBP-JgwUuycN7DdK1vkeVQ60RzWJZgXr4Fk9UXCTxszy43r-oQy8QSIG-pimWg--bQ7_1J7ysG_1P1V-FkIB=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphY7NAJ1_3ggvP7uapnXDZ2nW4rsus3TPFMby9iW7mLrO1Zzi_7LeydnwpnfW4lATVIynWL5Q27gsKmkUHeE1WdMjLq96qtS=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaB63xt1alIllpGxzJ25GTQtuHJCIsUp1O00feX4A0BhfB8C7wnOPFk4QM4QJmzlBns1nAZ-2Oqwa4531ayoj8X6er1eMLZ=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecpha_hEv-HIkBfEVzd-xFmR0x3P2iHycHG5JlTP4H-aHnmA5vxhRAEpyRvpW3vrwvyUN5Y154nPvEGF-MR4X_Il37Cw0ih4Qx=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaJU__B1JxlkeSRKY7qL4VL1EfT01crfe6w5CFFKRTwS7n8vmpAJrwDh7oKio0NRONUHIDNZ--xRo1ZUShxzUhhFE00vg=w720"
+   ],
+   "descricao": "",
+   "video": "5bgK4xvgjZo"
   },
   {
    "id": "com.tencent.ig",
@@ -1193,7 +1980,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/JXiwFuXIhnbaSGRXUYa2JNeL4x3DuN5l5wK0R4UYZoEviLL7kH7O8ynoooZPbD_U_kLbk0T77XpoCr6OJVJgbw=w720",
+    "https://play-lh.googleusercontent.com/6_ktuLjgCsC4PESJNNXiaO3jagFxUOh8-wG8hLbZimAW9I1mep-w6JjflnaNbLBlzyEfNBlrPoqSLCdf9T8R=w720",
+    "https://play-lh.googleusercontent.com/9-AZAfh_0fF_Ju5aPMkq8Rq-p-BSp8kj1tUBo7-ZgrHWonSBt5S6UOMqjk3AIe71JYE0kbTsEo9iEO7gutex=w720",
+    "https://play-lh.googleusercontent.com/Ir9ofbvbB3FsGYGYzUaq46BZ8mxJ1dLzMpFLPpNgY_dbVcITEE7wq-fCiIMvPmwQWTzDqL_esMShhilK7PCzhw=w720",
+    "https://play-lh.googleusercontent.com/wWsfoa_5gz1yo28pWh7Gbp3lBaBjHwV6EGV6r8nW1-YRLv2uju7_pM-m2C1_ZCcCuI1wKlvveBtPW5S_5pGn=w720"
+   ],
+   "descricao": "",
+   "video": "fZFRwwWkOA4"
   },
   {
    "id": "com.mobile.legends",
@@ -1203,7 +1999,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb0l7lm0htAZ0Ogd1lfZB_om0tF2_Mu1YZoct_s4H6jDw7-XLYTcUQcclnDWLtjV6-3121em_p3rds7-kSzNjJ7IviL3g=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZGiZfzzTpdMb-oSaK1rXjRMmSl1wwlW7GBnulwpx1duJdcuFd2W2ayxyDJ7sy6-freP-_FiSWxIpE_AGQd9K9RKS6WHcWX=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYwN_bri5JxWVbr5IpaTI-aYioPIfv7BGxt73nX04fDazm2CqnXojaIl_I78WEHHeqRe2o043ogg6t63qPIAOGHclZzeg=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZyUqV4hapylUY8RdUjTxvMOkYI0-fHIh2XP523JTIDcVuICP6Rb3E0Vps1dmBXIO06GPVL19ZhJUpw01EAIP8vIsbA7A=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYfWadRhsehamQJSrWK1t9l-SSxlqvIARjlGQJOV6lYH6-Xx2VuDa-3jA-43PTl1Xh4yKGfsuODusJNVqy0Qkf0-EurKEc=w720"
+   ],
+   "descricao": "",
+   "video": "ZPoyh-7dYCs"
   },
   {
    "id": "com.supercell.brawlstars",
@@ -1213,7 +2018,14 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/mS-qCmkdgrAjNyuC0_hpJ0MBqWkSr0U2VsDK3QmnygMAmJ9d1e6zQZ7wwPNm_AE3QSrsiih0ucTs5MuVlgo=w720",
+    "https://play-lh.googleusercontent.com/NCTf1Y52jCI7T_i4rc1P6SiiUZLbYSLIYtdlsS3LYUxi6iFNCrTNpx_LYUxGlhBRolwEFUI7UB_rTiZ1G-eO=w720",
+    "https://play-lh.googleusercontent.com/hD7e3uLDWo5eDWNQBUlobryiJ_3gfRVN9cbOIZCgEBvVNoQYQBSJBTXUWdfrXjq1GegEgiwsWUf3lWzoQvs4jg=w720"
+   ],
+   "descricao": "",
+   "video": "vuAhNH2UL1Y"
   },
   {
    "id": "com.ea.gp.fifamobile",
@@ -1223,7 +2035,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/uAqqQQjx-fLhEAaVG4GO_eTruO5IiQwQIG88y_7FfPa9cZaJVwLAPd99baHqUlOKMK0TFEJlgG90VxZ01Ee5RQ=w720",
+    "https://play-lh.googleusercontent.com/cyBdhPcqKCiL7G_qymKScVaEzDG5nkvuQJpMxLw9Zxp-Y8fASAZaPUTrwEdXZIgzbE6LsV2eqsth05nh8Gun5g=w720",
+    "https://play-lh.googleusercontent.com/aTr-wQaer08rz3XqESO7Bd7tIG6GP5kLR1S7tWb-XvtCyieRQQoJVvLmDmDqsOxw4DDUt2Ozg2WgsKhoBR4F=w720",
+    "https://play-lh.googleusercontent.com/9bedL58qHfYct_qkV2UMaCjsLVgz85MehXmo5ZVwcR4ncX_rMN8-IRuJzegbS-UN_vcmJZX-wK9_JfRfeRhY=w720",
+    "https://play-lh.googleusercontent.com/01FIxWFOIFXdxWAoh5ZWnKw5NHMRNyvbxAGl7aDxsSthKjgSQG-6vv9yti9DJButI7eJusFLZQkWTwcWYGE0bQ=w720"
+   ],
+   "descricao": "",
+   "video": "N4cxrXdoH4k"
   },
   {
    "id": "com.proxima.dfm",
@@ -1233,7 +2054,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/8BfHjpf0DlSMzkicOrlrRXRMY8pKP9as0w1loUWYf8lx6RmZtD9m10GLEFzSVld60psic2xh89vRFUjlv8cX=w720",
+    "https://play-lh.googleusercontent.com/tPyOZyib9RINbgtPgfsS98O6FetggJa2i0Ad-zSdUtbgUDfKwI13qDOo4RjxEsaBkqoJ_pBaEdlF3OQ1cTv3qE0=w720",
+    "https://play-lh.googleusercontent.com/gXpxYSR1FvHVeadFs1EMDVosjSvmKQWwCwLIn4teSoRE6GdndU_y8n2IdAv-vPMpcCK8U1eKizDzGI8_whpA=w720",
+    "https://play-lh.googleusercontent.com/GLMNRQQoedZ9eImKHLQiadTPevJVTxJSzo3qYuEKJ0AeYguymRkIGm2DeKePAPe-cEJno-mTu99ABUgA3SWAbQ=w720",
+    "https://play-lh.googleusercontent.com/HCh-utrXNj3_8Xar1Twqr67lMcRIQWkKpgRzJuwdVwQjcRnvXAIZ3fDnUkZFJaGy1b5eUM_5HqsQVN00a36XEQ=w720"
+   ],
+   "descricao": "",
+   "video": "5HZm9OjZWHE"
   },
   {
    "id": "jp.pokemon.pokemonunite",
@@ -1243,7 +2073,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/VUX9Up3tkGOSkasmMpX6S9NluBlRyb3yS4gDkCuQzbFhMGJks_MqdPhxxZfxXnWcr9bkO05XS5Wh1cZICl0A=w720",
+    "https://play-lh.googleusercontent.com/TcLO_hlCqcT6_gzGK4Xi-35w96LqHRzn1H0pY0tk5y5CSuW0Ze7Uo3xs8-JcNUQxzw_3qZUgUcyFnj9vAxIBYNw=w720",
+    "https://play-lh.googleusercontent.com/oAKYBBnj4gCwai8FxPfOLp2C-cDXetl8XYhxg0InWZornISN7TzKbfPTEuNLb7N4PU4Hg5TV8zG7eTld4F2H=w720",
+    "https://play-lh.googleusercontent.com/NjcWhNHTVoHjKVFm9vKZCD8Nkk4aoDJfleng5GGJs_-1Sj60zWJAnzhH8r6moYt6hwmWf_j3cq_iXKSdgEyIqck=w720",
+    "https://play-lh.googleusercontent.com/b9e_81WK1sfjOywlMe59QLyHgxgCNHzoaPVG9rKlFX_mph_nF5r8n0xvwOremttsx53-YQcn5zzTeU60LdNSmg=w720"
+   ],
+   "descricao": "",
+   "video": "EUbBD3w9rSc"
   },
   {
    "id": "com.kiloo.subwaysurf",
@@ -1253,7 +2092,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/0WDSfcGVkNLrbllx6z5GaNVA5ubkuBy5xBxfD8se188KrSqO2c-AJMRguiJMyacj5nx58-sIlJU7IXbYz18CyA=w720",
+    "https://play-lh.googleusercontent.com/LR8_LkjuVSenDQi1AIhZQVpNXXvdWb5eRWoza8OrpxM0I4iT6-MH7GeZA9_k1ngB7j8wEZaoT76Lsh4nA4CaYw=w720",
+    "https://play-lh.googleusercontent.com/r1EF2Yo2IQUeXIvAB-ZQe6-7PNGc_sIEeUKMhcpGi7AUpvtiZruKU5EVoSQj0JeAZ5nt4AXAp5J692rX1qS54A=w720",
+    "https://play-lh.googleusercontent.com/J_f57RMIePk00kPk314eu71k2Orz9aCU6QnKyksO0j9PjikecNjGmRPUvm2QBi7aNteCuLcXDpePgInLrtYL=w720",
+    "https://play-lh.googleusercontent.com/78jx66c3X3FrETBI9HegaXUHEHaK1cdEEmrkl15FHcMKIZfwVE9A-uIEc78bgd4nOf80RN4LHriANXEHkcwU=w720"
+   ],
+   "descricao": "",
+   "video": "2r_RsOVh1oc"
   },
   {
    "id": "com.king.candycrushsaga",
@@ -1263,7 +2111,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/kVvG7zam6e-QMA-mJgFI3PHsUFKZ0chsfLdwPogL0aOwXje6le0yuK4GIOcsNDlbVD3gMSRkmE2FkQceVN0ktg=w720",
+    "https://play-lh.googleusercontent.com/jKbkPo2Ztfj4PC-7EZc3K6BnQP1wyiNiocUNCW6dl-uuOwbfnjPwLl1VhAIHwjCl2OWHhPRSL4r0Gyl7amnusw=w720",
+    "https://play-lh.googleusercontent.com/ifeXmKAUMzuOeeUbY7Ua2fnf_eABS1vTLmnp_5F7qgHvwp3Cez0KeAaGDgC7pGu1MAET_5UDq4nEFa4X3SAr1w=w720",
+    "https://play-lh.googleusercontent.com/U0qsvraZ_P0Wswq_tDiKMvG0ACPWfdVNtzK1mjDE7xNLz_PEuxh9q59yV7n09BdtFIglcfQdKyf-O0KAjG3ZDA=w720",
+    "https://play-lh.googleusercontent.com/xHbHQen9VsBsFEk3jztWo0GUmuvzmLAuBgeIYWb0_brburOLASIAP0wWO293A-WMCnwjVvGhh38aL7KYJpLeyA=w720"
+   ],
+   "descricao": "",
+   "video": "4aUAlLsXiYU"
   },
   {
    "id": "com.supercell.clashroyale",
@@ -1273,7 +2130,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/q73YdurRbc0O5h4L9cPruHY_v9Zw-e-Us_DC55Mb3gF6XZ23_37dEDuU2zyLQOeOOg39Qo756olu718NQdy5-4c=w720",
+    "https://play-lh.googleusercontent.com/vkU14BoW0ZPwBsfdTcPZkO9WnhPcKv4y1zsb3ol1Bp2IAtGLqQJN2fu2NDI5u6PPmNTN7_RGJn-ROiYzmsI0=w720",
+    "https://play-lh.googleusercontent.com/3kmP79ypEf06MWl_HRDq0y3OlTbqhrWbDrDBdcEFat5I3JOMWLfZxKvjNAXXI3G49ds4Iq4TdgMEXiq7Ago2Pg=w720",
+    "https://play-lh.googleusercontent.com/bxsGDUqsUk159mbGFCq61Y6_cpOf9YBO4Rr_YDr3FHS1QZnBCaC7dyocLO5uViMkZ1GNr5FdqZady4PvXcpk=w720",
+    "https://play-lh.googleusercontent.com/Qd9d_zz5UDPMSutBFCnID_Y-OG9xm9xbFxCBg5tNraNE22oEyJPYftEoWN85xkQig7jWdb6yXWfHyDeDnfI9CNE=w720"
+   ],
+   "descricao": "",
+   "video": "fIvP3j1zfO4"
   },
   {
    "id": "com.ludo.king",
@@ -1283,7 +2149,16 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/ODYAnRdNqJduH8ZAckodyUM6nFnainP-XIrEpj00WtxC4GRLVUrcxEIHSBauPXmsVxNIsvzHk9jRMvzzoSuffw=w720",
+    "https://play-lh.googleusercontent.com/Hol88hRJGlef8T-Kxxa0tTLO0WqbkVtU4OfGcHfpIm6PUESiKe9ioegfRxItCmuMOg8bDmtyfyCtFWTbV4SX9w=w720",
+    "https://play-lh.googleusercontent.com/Dbzn2oswL_4Af8JsMetpxkxgNHWmWryEHw3dqvIXDAxLaCQGeLsS7nlLv3uoD78G3RQZPeRKgc-FzSkXy8UVVw=w720",
+    "https://play-lh.googleusercontent.com/ze9vKvhu4UD5AFlMyYLEQ6qAZaoLGYQysbB2qDLj0eU8UUcm9JltZwC3f--HDOKVCO6irfgFg-J0wakW7QBC_w=w720",
+    "https://play-lh.googleusercontent.com/juQYFe1-7Eds53L7jzmJZnKFmpIGAI3BGK6HLjdaNjmi6gKQmUgCBem6u2eY600kVo4QzoxmRpV9_YyNL7f41g=w720"
+   ],
+   "descricao": "",
+   "video": "K-sLNleAup0"
   },
   {
    "id": "com.miniclip.eightballpool",
@@ -1293,7 +2168,44 @@
    "cats": [],
    "controle": "",
    "popular": true,
-   "bloco": 0
+   "bloco": 0,
+   "telas": [
+    "https://play-lh.googleusercontent.com/Fto3PVMUTGH7PtDuWzJlDyDAWzbf7ThNKQuCeomanubIggPp1Z_qkk19QHRWVeh2rBiyToB2hTyD04XVliDsT5U=w720",
+    "https://play-lh.googleusercontent.com/h47FZaYPKAyVN9-TZmElXxvx5lG4r46Zr586-0xD9VxX08iJDb7uT8yf_GCUFyoqSyd1WYs4sILbUUBcBf32beY=w720",
+    "https://play-lh.googleusercontent.com/VH8O2YBxZNw4QJj3RLZKORX-j1dB3SKD8v0kfQr4767bHaMc8_gZHGJ8hE0gEhHKsfh85JxWSxR1FBw5B6jecLY=w720",
+    "https://play-lh.googleusercontent.com/qJHrs6Cf5iQPlA7JhjgR6TLEGjnnkxFAiKBDzbXmHndoPnYmPWGKU75bF122KPNSp5iB9MqRc15DBWA1hqnEQ6M=w720",
+    "https://play-lh.googleusercontent.com/_FmvxR42FpeDOxl9PrFV6Nd18mTmIl061oBN8LdJjLnhqCjeATnCjjXDXR_sxs43j4WHIVHpCSL6tOuI7fWbdg=w720"
+   ],
+   "descricao": "",
+   "video": "HLjE97F82CA"
+  }
+ ],
+ "extras": [
+  {
+   "id": "com.libraniumtech.caverna_race",
+   "nome": "Caverna Race",
+   "icone": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/icon.webp",
+   "gratis": true,
+   "cats": [
+    "corrida",
+    "casual"
+   ],
+   "controle": "",
+   "popular": true,
+   "bloco": 0,
+   "nosso": true,
+   "junto": "com.fingersoft.hillclimb",
+   "link": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/beta/",
+   "capa": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/print_corrida.webp",
+   "video": "",
+   "telas": [
+    "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/print_corrida.webp",
+    "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/print_asa_delta.webp",
+    "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/print_cacamba.webp",
+    "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/print_gelo.webp",
+    "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/print_oficina.webp"
+   ],
+   "descricao": "Corrida 2D com um homem das cavernas: suba morros no carrinho de troncos, voe de asa-delta e melhore o carro na oficina. Jogado no toque."
   }
  ],
  "controles": [
