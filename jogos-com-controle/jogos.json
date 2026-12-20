@@ -1212,29 +1212,9 @@
  ],
  "controles": [
   {
-   "nome": "Controle Bluetooth estilo Xbox",
-   "descricao": "O mais comum, confortável para corrida e ação.",
-   "link": ""
-  },
-  {
-   "nome": "Controle Bluetooth estilo PlayStation",
-   "descricao": "Para quem prefere os dois analógicos embaixo.",
-   "link": ""
-  },
-  {
-   "nome": "Controle telescópico",
-   "descricao": "O celular fica no meio, como um portátil.",
-   "link": ""
-  },
-  {
-   "nome": "Controle com suporte para celular",
-   "descricao": "Prende o telefone em cima do controle.",
-   "link": ""
-  },
-  {
-   "nome": "Mini controle de bolso",
-   "descricao": "Pequeno e leve, para levar na mochila.",
-   "link": ""
+   "nome": "Controle X5 Lite USB-C",
+   "descricao": "O celular fica no meio. Analógicos Hall Effect. Para Android e iPhone 15/16.",
+   "link": "https://s.shopee.com.br/AAJecg2QUl"
   }
  ]
 }
