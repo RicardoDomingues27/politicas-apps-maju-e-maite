@@ -2217,7 +2217,8 @@
    "tags": [
     "Bluetooth",
     "Com suporte"
-   ]
+   ],
+   "claro": true
   },
   {
    "nome": "Gamepad Bluetooth extensível",
@@ -2227,7 +2228,8 @@
    "tags": [
     "Bluetooth",
     "Recarregável"
-   ]
+   ],
+   "claro": true
   },
   {
    "nome": "Gamepad extensível com bateria de 350mAh",
@@ -2237,7 +2239,8 @@
    "tags": [
     "Bluetooth",
     "Recarregável"
-   ]
+   ],
+   "claro": true
   },
   {
    "nome": "Controle X5 Lite USB-C",
@@ -2247,7 +2250,8 @@
    "tags": [
     "USB-C",
     "Hall Effect"
-   ]
+   ],
+   "claro": true
   },
   {
    "nome": "GameSir X5 Lite (preto ou verde)",
