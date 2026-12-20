@@ -1298,23 +1298,26 @@
  ],
  "controles": [
   {
-   "nome": "GameSir X5 Lite (preto ou verde)",
-   "descricao": "USB-C, o celular fica no meio. Analógicos Hall Effect. Para Android e iPhone 15/16.",
-   "link": "https://s.shopee.com.br/6L6w3oldXD",
-   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/gamesir-x5-lite.jpg",
-   "claro": true
+   "nome": "Gamepad Bluetooth extensível",
+   "descricao": "Sem fio e recarregável, o celular encaixa no meio. Para Android e iOS.",
+   "link": "https://s.shopee.com.br/5VXp4Aa2Nn",
+   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/bluetooth-cores.jpg",
+   "preco": "Cerca de R$ 80"
   },
   {
    "nome": "Controle X5 Lite USB-C",
    "descricao": "O celular fica no meio. Analógicos Hall Effect. Para Android e iPhone 15/16.",
    "link": "https://s.shopee.com.br/AAJecg2QUl",
-   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/x5-lite.jpg"
+   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/x5-lite.jpg",
+   "preco": "Cerca de R$ 150"
   },
   {
-   "nome": "Controle Bluetooth azul e vermelho",
-   "descricao": "Sem fio, o celular encaixa no meio.",
-   "link": "https://s.shopee.com.br/5VXp4Aa2Nn",
-   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/bluetooth-cores.jpg"
+   "nome": "GameSir X5 Lite (preto ou verde)",
+   "descricao": "USB-C, o celular fica no meio. Analógicos Hall Effect. Para Android e iPhone 15/16.",
+   "link": "https://s.shopee.com.br/6L6w3oldXD",
+   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/gamesir-x5-lite.jpg",
+   "claro": true,
+   "preco": "Cerca de R$ 170"
   }
  ]
 }
