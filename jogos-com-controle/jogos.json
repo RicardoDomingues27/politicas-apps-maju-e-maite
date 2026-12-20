@@ -2213,26 +2213,42 @@
    "nome": "Controle X3 com suporte para celular",
    "descricao": "O celular vai preso em cima. Bluetooth; o anúncio também cita PC, TV Box e PS3.",
    "link": "https://s.shopee.com.br/5LEOtVPvNG",
-   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/x3-suporte.jpg"
+   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/x3-suporte.jpg",
+   "tags": [
+    "Bluetooth",
+    "Com suporte"
+   ]
   },
   {
    "nome": "Gamepad Bluetooth extensível",
    "descricao": "Sem fio e recarregável, o celular encaixa no meio. Para Android e iOS.",
    "link": "https://s.shopee.com.br/5VXp4Aa2Nn",
-   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/bluetooth-cores.jpg"
+   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/bluetooth-cores.jpg",
+   "tags": [
+    "Bluetooth",
+    "Recarregável"
+   ]
   },
   {
    "nome": "Controle X5 Lite USB-C",
    "descricao": "O celular fica no meio. Analógicos Hall Effect. Para Android e iPhone 15/16.",
    "link": "https://s.shopee.com.br/AAJecg2QUl",
-   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/x5-lite.jpg"
+   "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/x5-lite.jpg",
+   "tags": [
+    "USB-C",
+    "Hall Effect"
+   ]
   },
   {
    "nome": "GameSir X5 Lite (preto ou verde)",
    "descricao": "USB-C, o celular fica no meio. Analógicos Hall Effect. Para Android e iPhone 15/16.",
    "link": "https://s.shopee.com.br/6L6w3oldXD",
    "imagem": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/jogos-com-controle/img/gamesir-x5-lite.jpg",
-   "claro": true
+   "claro": true,
+   "tags": [
+    "USB-C",
+    "Hall Effect"
+   ]
   }
  ]
 }
