@@ -2322,5 +2322,10 @@
    ],
    "claro": true
   }
+ ],
+ "banners": [
+  {
+   "id": "com.libraniumtech.nova_chronicles"
+  }
  ]
 }
