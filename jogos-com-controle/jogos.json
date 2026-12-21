@@ -2195,7 +2195,6 @@
    "bloco": 0,
    "nosso": true,
    "junto": "com.fingersoft.hillclimb",
-   "link": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/beta/",
    "capa": "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/print_corrida.webp",
    "video": "",
    "telas": [
@@ -2206,6 +2205,54 @@
     "https://libraniumtech.com.br/politicas-apps-maju-e-maite/caverna-race/assets/print_oficina.webp"
    ],
    "descricao": "Corrida 2D com um homem das cavernas: suba morros no carrinho de troncos, voe de asa-delta e melhore o carro na oficina. Jogado no toque."
+  },
+  {
+   "id": "com.majuemaite.colorir",
+   "nome": "Colorir Infantil: Maju e Maitê",
+   "icone": "https://play-lh.googleusercontent.com/pcsb/AEecphY_2-jlhX8ijhxipCFNp5rhGSKNpqjY3jkf_-nyJsZ8D5uaRzDxf0H5yFlfR_HoHMbXRWFrZJza0oyi3Ylra4poPUE52Dk=s144",
+   "gratis": true,
+   "cats": [
+    "casual"
+   ],
+   "controle": "",
+   "popular": true,
+   "bloco": 0,
+   "nosso": true,
+   "junto": "com.playstack.balatro.android",
+   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphZyKhX3Dy8zGTZVnhB4QB73y5j6C9dpL3M7bBlsnUChRV6v-SDmlYDQAHV46TgxUAc3RCCQ1AiVLzXAJfo5Nfi691U5kkE=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZyKhX3Dy8zGTZVnhB4QB73y5j6C9dpL3M7bBlsnUChRV6v-SDmlYDQAHV46TgxUAc3RCCQ1AiVLzXAJfo5Nfi691U5kkE=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZuXO4J2ISlIMt-wALHgAUyaZrWH0hZqrMSzqPAjmyxpU313eJXiLKNQ8v1C91z9OVyuD51MomyKIySCWqxyXXEirVQCA=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZklz9R0AJ_zw1s56jsSnFyBiikBzseFQcyKtHLy1zoY4A59BZ4k_tj8n4bGJ1hf7ZsnreArtdyMcEGlr3GHuGtWF7bc_Q=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphat-U3XBtLYqAhUI6teeYDZUPYT32QvuYDsvyJ5K3L51_JCoYYUkKwOkp1_YGQuxJmYc7gGNhPQwUCk4EwCBUOfDRLGJA=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbBpXS_w9AvNCFqoFQPL724SGzADy_uev0bP7meCPDoO5h9YHADO-HdZle3AujnoD3fWWGe7NcEhCIlUGIJWP7b1-YjB2Pc=w720"
+   ],
+   "video": "",
+   "descricao": "Desenhos para colorir de dinossauros, animais e princesas. Sem anúncios."
+  },
+  {
+   "id": "com.majuemaite.jogodavelha",
+   "nome": "Jogo da Memória Infantil",
+   "icone": "https://play-lh.googleusercontent.com/DTll68cxyF309cKa2LgoqyH6CgOBh03h-LoXK3ARIKgB0k4LIB5fDfEhrVr1t9JoOsHnoUn4boPzn7FkBhxvQw=s144",
+   "gratis": true,
+   "cats": [
+    "casual"
+   ],
+   "controle": "",
+   "popular": true,
+   "bloco": 0,
+   "nosso": true,
+   "junto": "com.innersloth.spacemafia",
+   "capa": "https://play-lh.googleusercontent.com/pcsb/AEecphbv26GSrdzSO1McxAhOLdtDFj6wqKXfmg7l-Njvy2jM90RK3iRA41gQYGgaf8hBCm3XFHDYMrASLbGu-E9Cwk24LsKaGQ=w720",
+   "telas": [
+    "https://play-lh.googleusercontent.com/pcsb/AEecphbv26GSrdzSO1McxAhOLdtDFj6wqKXfmg7l-Njvy2jM90RK3iRA41gQYGgaf8hBCm3XFHDYMrASLbGu-E9Cwk24LsKaGQ=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphaVIkxJrZZFSkMtzgUifkg0wWy0ck53kO0SopnnGRMXhkff_JT5c_dwAJRLUoP28zkmZQtrKIUZUHNyvuxc521LpUOaAXQ=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphb_N0Q5GoPSprLaQM1JDAgBb3uXkujn6ThbCZG4WQYDIaOuV7WsbSe1toGkZloUMG-W-QcFg-1ouzoTg3ZNIPoqM_a1qJM=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphYbYUj8xQZKC9DSSM6VVRponaBJyfffrPWnNBA7JNAahbw8BtuWvKEiLgTDRsGRUxVt62FLqZ04N8vppFnc1ueoDCEOnQ=w720",
+    "https://play-lh.googleusercontent.com/pcsb/AEecphZ10_oNoikGeXfiFqjznvPwhJRMuuRZmwnAlxLZKJ8WyddsylIaH7YkWC-A3q10L1tIiPnaFFjqxAUJz26l6cNlr_idrA0=w720"
+   ],
+   "video": "",
+   "descricao": "Jogo da memória, jogo da velha, sombras e contar para crianças. Sem anúncios."
   }
  ],
  "controles": [
